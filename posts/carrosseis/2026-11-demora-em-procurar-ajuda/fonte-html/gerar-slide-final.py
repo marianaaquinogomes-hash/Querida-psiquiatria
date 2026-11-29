@@ -9,12 +9,15 @@ def card(ic,tag,tit,linhas):
 <div><div class="P" style="font-size:22px;letter-spacing:.08em;text-transform:uppercase;color:#9B506E;font-weight:700">{tag}</div>
 <div class="R" style="font-size:42px;margin:2px 0 4px">{tit}</div>
 <div class="P" style="font-size:27px;line-height:1.3">{linhas}</div></div></div>'''
-html=page('creme',f'''
+html=page('creme',f'''<style>.semlinha>div{{border-bottom:0!important}}</style>
 <div class="a" style="left:80px;top:120px;width:380px;height:520px;border-radius:190px 190px 26px 26px;background:#F4C3BE;transform:translate(22px,22px)"></div>
 <div class="ph" style="left:80px;top:120px;width:380px;height:520px;border-radius:190px 190px 26px 26px"><img src="{FOTO}" style="object-position:50% 18%;filter:saturate(.9) brightness(1.03)"></div>
 <div class="a" style="left:500px;right:40px;top:120px;height:520px;display:flex;align-items:center;justify-content:center"><img src="{LOGO}" style="width:480px;display:block"></div>
 <div class="a" style="left:90px;right:90px;top:675px">
-{card(pin,"quartas-feiras · Zona Sul","Largo do Machado","Clínica Humanae Vitae<br>Largo do Machado, 39, sala 8, 4º andar")}
+<div style="display:grid;grid-template-columns:1fr 2px 1fr;column-gap:26px;border-bottom:2px solid rgba(74,28,46,.25)">
+<div class="semlinha">{card(pin,"quartas-feiras · Zona Sul","Largo do Machado","Clínica Humanae Vitae<br>Largo do Machado, 39,<br>sala 8, 4º andar")}</div>
+<div style="background:rgba(74,28,46,.35);margin:18px 0"></div>
+<div class="semlinha">{card(pin,"Zona Sul","Botafogo","SPIA · IPUB-UFRJ<br>Av. Venceslau Brás, 71<br>Campus da Praia Vermelha")}</div></div>
 {card(pin,"sábados quinzenais","Barra da Tijuca","Clínica Almada · Shopping Vogue Square<br>Av. das Américas, 8585, sala 484")}
 {card(tela,"on-line","Teleatendimento","Consultas por vídeo")}
 </div>
