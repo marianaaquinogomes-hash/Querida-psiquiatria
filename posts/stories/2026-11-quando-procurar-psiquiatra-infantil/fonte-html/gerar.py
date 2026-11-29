@@ -39,7 +39,7 @@ for k,v in Q.items():
     v=re.sub(r'<div class="a P" style="left:50%;transform:translateX\(-50%\);top:1425px([^>]*)>toque para continuar →</div>',r'<div class="a P" style="left:50%;transform:translateX(-50%);top:1560px\1>toque para continuar →</div>',v)
     hdr=f'<div class="a c P" style="left:0;right:0;top:262px;font-size:25px;letter-spacing:.06em;color:{cor};z-index:40"><b>DRA. MARIANA AQUINO</b> · PSIQUIATRIA INFANTIL</div>'
     ftr=f'<div class="a c P" style="left:0;right:0;top:{1680 if k==5 else 1715}px;font-size:24px;line-height:1.45;color:{cor};z-index:40">'+('Médica pediatra · Pós-graduada em Psiquiatria Infantil<br>' if k==5 else '')+'CRM 52-1253247 · RQE 59.816</div>'
-    tq=f'<div class="a P" style="left:50%;transform:translateX(-50%);top:1560px;font-size:30px;background:{"#FCC8BF" if k!=3 else "#FCC8BF"};color:#4a1c2e;border-radius:40px;padding:8px 30px 12px;white-space:nowrap">{k}/5 · toque para continuar →</div>'
+    tq=f'<div class="a P" style="left:50%;transform:translateX(-50%);top:1560px;font-size:30px;background:{"#FCC8BF" if k!=3 else "#FCC8BF"};color:#4a1c2e;border-radius:40px;padding:8px 30px 12px;white-space:nowrap">toque para continuar →</div>'
     v=re.sub(r'<div class="a P" style="left:50%;transform:translateX\(-50%\);top:1560px[^>]*>toque para continuar →</div>','',v)
     v=v.replace('<div class="tex"></div>',(hdr if k==1 else '')+(ftr if k==5 else '')+(tq if k<5 else '')+'<div class="tex"></div>',1)
     open(S+'qp/s%d.html'%k,'w').write(v)

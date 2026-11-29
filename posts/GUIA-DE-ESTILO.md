@@ -3,7 +3,7 @@
 ## Identidade
 - Nome nas artes e textos: **Dra. Mariana Aquino** (nunca "Freire").
 - Rodapé das artes: `DRA MARIANA AQUINO | PSIQUIATRIA INFANTIL`.
-- **Sequência de stories (uma postagem):** cabeçalho com o nome só no 1º; "n/total · toque para continuar →" do 1º ao penúltimo; formação + CRM/RQE só no último.
+- **Sequência de stories (uma postagem):** cabeçalho com o nome só no 1º; "toque para continuar →" (sem numeração) do 1º ao penúltimo; formação + CRM/RQE só no último.
 - Cabeçalho de stories: só "DRA. MARIANA AQUINO · PSIQUIATRIA INFANTIL". "Médica pediatra · Pós-graduada em Psiquiatria Infantil" aparece **só no último slide/story**, junto com CRM e RQE.
 - Pediatra com pós-graduação em psiquiatria infantil. Atendimento presencial na **Zona Sul** e na **Barra da Tijuca**.
 - Agendamento: "fale com a minha equipe pelo link da bio".
