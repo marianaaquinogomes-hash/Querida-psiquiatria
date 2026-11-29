@@ -11,8 +11,8 @@ Q[1]=story('creme',f'''
 pil=lambda its,fs=38:"".join(f'<div class="pil" style="font-size:{fs}px;padding:12px 34px 16px;line-height:1.2">{t}</div>' for t in its)
 Q[2]=story('rosa',f'''
 <div class="a c R" style="left:40px;right:40px;top:330px;font-size:92px;line-height:1.05;letter-spacing:.01em">SINAIS QUE<br>MERECEM UM<br>OLHAR ATENTO</div>
-<div class="ph" style="left:240px;right:240px;top:680px;height:290px;border-radius:30px"><img src="{m(0)}" style="object-position:50% 52%"></div>
-<div class="a" style="left:0;right:0;top:1010px;display:flex;flex-direction:column;align-items:center;gap:6px">{cards(["Medos intensos ou choro frequente","Mudança de comportamento<br>que dura semanas","Queda na escola ou recusa de ir","Sono que piorou","Isolamento ou dificuldade com amigos"],36)}</div>''')
+<div class="ph" style="left:340px;right:340px;top:660px;height:400px;border-radius:30px"><img src="{m(0)}" style="object-position:50% 50%"></div>
+<div class="a" style="left:0;right:0;top:1090px;display:flex;flex-direction:column;align-items:center;gap:6px">{cards(["Medos intensos ou choro frequente","Mudança de comportamento<br>que dura semanas","Queda na escola ou recusa de ir","Sono que piorou","Isolamento ou dificuldade com amigos"],36)}</div>''')
 Q[3]=story('vinho',f'''
 <div class="a c P" style="left:80px;right:80px;top:380px;font-size:40px;color:#F7EFEA">Chegou um irmão. Trocou de escola.<br>Os pais se separaram. Houve uma perda.</div>
 <div class="a c R" style="left:40px;right:40px;top:560px;font-size:100px;line-height:1.05">Mudanças grandes<br>mexem com<br>{cur("todo mundo.","#FCC8BF")}</div>
