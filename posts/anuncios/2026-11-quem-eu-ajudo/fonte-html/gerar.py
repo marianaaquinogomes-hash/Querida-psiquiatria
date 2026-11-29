@@ -31,7 +31,7 @@ Q[3]=fix(story('vinho',f'''
 <div class="a" style="left:470px;right:60px;top:1000px">
 <div class="R" style="font-size:58px;line-height:1.05;color:#F7EFEA;-webkit-text-stroke:1.5px #F7EFEA">Vamos<br>entender<br>juntos?</div>
 <div class="P" style="font-size:30px;color:#F7EFEA;margin-top:22px;line-height:1.35">Fale com a minha equipe<br>pelo <b>WhatsApp</b></div></div>
-<div class="a c P" style="left:40px;right:40px;top:1340px;font-size:28px;color:#F7EFEA;line-height:1.4">Largo do Machado · Botafogo · Barra da Tijuca · <b>teleatendimento</b></div>
+<div class="a c P" style="left:40px;right:40px;top:1340px;font-size:28px;color:#F7EFEA;line-height:1.4">Largo do Machado · Barra da Tijuca · <b>teleatendimento</b></div>
 <div class="a c P" style="left:40px;right:40px;top:1420px;font-size:24px;color:#F7EFEA;line-height:1.4">Pós-graduada em Psiquiatria da Infância e Adolescência<br><b>CRM 52-1253247 · RQE 59.816</b></div>''','#F7EFEA'),'#F7EFEA').replace('<div class="rod" style="color:#F7EFEA">Dra Mariana Aquino | <b>Psiquiatria Infantil</b></div>','')
 import re
 for k,v in Q.items():
