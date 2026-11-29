@@ -38,6 +38,6 @@ for k,v in Q.items():
     cor='#F7EFEA' if k==3 else '#4a1c2e'
     v=re.sub(r'<div class="rod"[^>]*>Dra Mariana Aquino \| <b>Psiquiatria Infantil</b></div>','',v)
     hdr=f'<div class="a c P" style="left:0;right:0;top:262px;font-size:25px;letter-spacing:.06em;color:{cor};z-index:40"><b>DRA. MARIANA AQUINO</b> · MÉDICA PEDIATRA · PSIQUIATRIA INFANTIL</div>'
-    ftr=f'<div class="a c P" style="left:0;right:0;top:1530px;font-size:26px;color:{cor};z-index:40">Em caso de emergência, ligue <b>192 (SAMU)</b></div>'
+    ftr=f'<div class="a c P" style="left:0;right:0;top:1715px;font-size:26px;color:{cor};z-index:40">Em caso de emergência, ligue <b>192 (SAMU)</b></div>'
     v=v.replace('<div class="tex"></div>',('' if k==3 else hdr)+ftr+'<div class="tex"></div>',1)
     open(S+'qa/q%d.html'%k,'w').write(v)
