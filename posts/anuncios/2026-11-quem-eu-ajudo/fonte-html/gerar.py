@@ -6,9 +6,7 @@ def fix(h,cor='#4a1c2e'):
 cards=lambda its,fs=40:"".join(f'<div class="P c" style="border:2.5px solid #4a1c2e;background:rgba(255,255,255,.35);font-size:{fs}px;line-height:1.15;padding:14px 34px 18px;transform:rotate({r}deg) translateX({x}px)">{t}</div>' for t,r,x in zip(its,[-2,2,-1.5,2.5,-2],[-50,40,-20,30,0]))
 Q={}
 Q[1]=fix(story('rosa',f'''
-<div class="a c P" style="left:0;right:0;top:270px;font-size:38px;letter-spacing:.04em">CRIANÇAS QUE EU COSTUMO AJUDAR</div>
-<div class="a c R" style="left:40px;right:40px;top:330px;font-size:96px;line-height:1.03">quando as emoções<br>parecem</div>
-<div class="a c C" style="left:0;right:0;top:520px;font-size:120px">grandes demais:</div>
+<div class="a c R" style="left:40px;right:40px;top:300px;font-size:100px;line-height:1.05;letter-spacing:.01em">CRIANÇAS QUE<br>EU COSTUMO<br>AJUDAR</div>
 <div class="ph" style="left:240px;right:240px;top:680px;height:300px;border-radius:30px"><img src="{m(13)}" style="object-position:50% 45%"></div>
 <div class="a" style="left:0;right:0;top:1015px;display:flex;flex-direction:column;align-items:center;gap:6px">{cards(["Irritabilidade fora do normal","Choro frequente","Birras intensas","Crises de agressividade com<br>potencial dano a terceiros"],38)}</div>
 {toque()}'''))
