@@ -12,15 +12,12 @@ def card(ic,tag,tit,linhas):
 html=page('creme',f'''
 <div class="a" style="left:80px;top:120px;width:380px;height:520px;border-radius:190px 190px 26px 26px;background:#F4C3BE;transform:translate(22px,22px)"></div>
 <div class="ph" style="left:80px;top:120px;width:380px;height:520px;border-radius:190px 190px 26px 26px"><img src="{FOTO}" style="object-position:50% 18%;filter:saturate(.9) brightness(1.03)"></div>
-<div class="a" style="left:530px;top:120px;width:470px"><img src="{LOGO}" style="width:420px;display:block"></div>
-<div class="a" style="left:535px;top:390px;width:470px">
- <div class="R" style="font-size:70px;line-height:1.02">Onde a gente<br>pode se</div>
- <div class="C" style="font-size:92px;color:#9B506E;-webkit-text-stroke:1.6px #9B506E;margin-top:4px">encontrar:</div></div>
+<div class="a" style="left:500px;right:40px;top:120px;height:520px;display:flex;align-items:center;justify-content:center"><img src="{LOGO}" style="width:480px;display:block"></div>
 <div class="a" style="left:90px;right:90px;top:690px">
 {card(pin,"quartas-feiras · Zona Sul","Largo do Machado","Clínica Humanae Vitae<br>Largo do Machado, 39, sala 8, 4º andar")}
 {card(pin,"sábados quinzenais","Barra da Tijuca","Clínica Almada · Shopping Vogue Square<br>Av. das Américas, 8585, sala 484")}
 {card(tela,"on-line","Teleatendimento","Consultas por vídeo")}
 </div>
 <div class="a pil" style="left:50%;transform:translateX(-50%);top:1250px;white-space:nowrap;font-size:30px;padding:10px 40px 14px;display:none">Agende pelo link da bio</div>''')
-html=html.replace('<div class="rod" style="color:#4a1c2e">Dra Mariana Aquino | <b>Psiquiatria Infantil</b></div>','<div class="rod" style="color:#4a1c2e">CRM 52-1253247 · RQE 59.816 &nbsp;|&nbsp; <b>Agende pelo link da bio</b></div>')
+html=html.replace('<div class="rod" style="color:#4a1c2e">Dra Mariana Aquino | <b>Psiquiatria Infantil</b></div>','<div class="rod" style="color:#4a1c2e"><b>CRM 52-1253247 · RQE 59.816</b></div>')
 open(S+'dem/s11.html','w').write(html)
