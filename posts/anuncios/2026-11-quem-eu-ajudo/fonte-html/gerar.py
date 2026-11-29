@@ -19,8 +19,8 @@ Q[2]=fix(story('creme',f'''
 {toque()}'''))
 pil=lambda its:"".join(f'<div class="pil" style="font-size:36px;padding:10px 30px 14px">{t}</div>' for t in its)
 Q[3]=fix(story('vinho',f'''
-<div class="a c P" style="left:0;right:0;top:335px;font-size:38px;color:#F7EFEA">E quando o corpo e a rotina</div>
-<div class="a c R" style="left:0;right:0;top:385px;font-size:104px">dão {cur("sinais:","#FCC8BF")}</div>
+<div class="a c P" style="left:0;right:0;top:300px;font-size:38px;color:#F7EFEA">E quando o corpo e a rotina</div>
+<div class="a c R" style="left:0;right:0;top:355px;font-size:104px">dão {cur("sinais:","#FCC8BF")}</div>
 <div class="a" style="left:80px;right:80px;top:515px;display:flex;flex-direction:column;align-items:center;gap:10px">
 <div class="pil" style="font-size:38px;background:#FCC8BF;color:#4a1c2e;padding:10px 34px 14px">Sono desregulado</div>
 <div class="pil" style="font-size:38px;background:#FCC8BF;color:#4a1c2e;padding:10px 34px 14px">Xixi na cama</div>
@@ -39,5 +39,5 @@ for k,v in Q.items():
     v=re.sub(r'<div class="rod"[^>]*>Dra Mariana Aquino \| <b>Psiquiatria Infantil</b></div>','',v)
     hdr=f'<div class="a c P" style="left:0;right:0;top:262px;font-size:25px;letter-spacing:.06em;color:{cor};z-index:40"><b>DRA. MARIANA AQUINO</b> · MÉDICA PEDIATRA · PSIQUIATRIA INFANTIL</div>'
     ftr=f'<div class="a c P" style="left:0;right:0;top:1530px;font-size:26px;color:{cor};z-index:40">Em caso de emergência, ligue <b>192 (SAMU)</b></div>'
-    v=v.replace('<div class="tex"></div>',hdr+ftr+'<div class="tex"></div>',1)
+    v=v.replace('<div class="tex"></div>',('' if k==3 else hdr)+ftr+'<div class="tex"></div>',1)
     open(S+'qa/q%d.html'%k,'w').write(v)
