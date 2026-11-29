@@ -3,16 +3,16 @@ S='/tmp/claude-0/-home-user-Querida-psiquiatria/dd765379-9e4a-53e2-ba7e-a1a50ea7
 src=open(S+'ads.py').read(); exec(src[:src.index('A={}')])
 cards=lambda its,fs=40:"".join(f'<div class="P c" style="border:2.5px solid #4a1c2e;background:rgba(255,255,255,.35);font-size:{fs}px;line-height:1.15;padding:14px 34px 18px;transform:rotate({r}deg) translateX({x}px)">{t}</div>' for t,r,x in zip(its,[-2,2,-1.5,2.5,-2],[-40,40,-20,30,0]))
 Q={}
-Q[1]=story('rosa',f'''
+Q[1]=story('creme',f'''
 <div class="a c R" style="left:40px;right:40px;top:400px;font-size:100px;line-height:1.05">Quando procurar<br>um psiquiatra<br>{cur("infantil?")}</div>
 <div class="a c P" style="left:100px;right:100px;top:740px;font-size:40px">Toda criança tem dias difíceis.<br>Três perguntas ajudam a separar:</div>
 <div class="a" style="left:0;right:0;top:900px;display:flex;flex-direction:column;align-items:center;gap:8px">{cards(["Com que <b>frequência</b> acontece?","Há <b>quanto tempo</b> dura?","Está <b>atrapalhando</b> a vida dela?"],44)}</div>
 {toque()}''')
 pil=lambda its,fs=38:"".join(f'<div class="pil" style="font-size:{fs}px;padding:12px 34px 16px;line-height:1.2">{t}</div>' for t in its)
-Q[2]=story('creme',f'''
-<div class="a c R" style="left:40px;right:40px;top:370px;font-size:104px;line-height:1.02">Sinais que<br>merecem um<br>{cur("olhar atento:")}</div>
-<div class="a" style="left:70px;right:70px;top:760px;display:flex;flex-direction:column;align-items:center;gap:12px">{pil(["Sofrimento visível: medos intensos,<br>choro frequente, ansiedade constante","Mudança de comportamento<br>que dura semanas","Queda na escola ou recusa de ir","Sono que piorou","Isolamento ou dificuldade<br>com os amigos"],36)}</div>
-<div class="a c P" style="left:100px;right:100px;top:1400px;font-size:30px;font-style:italic">Um sinal isolado não é diagnóstico.</div>''')
+Q[2]=story('rosa',f'''
+<div class="a c R" style="left:40px;right:40px;top:330px;font-size:92px;line-height:1.05;letter-spacing:.01em">SINAIS QUE<br>MERECEM UM<br>OLHAR ATENTO</div>
+<div class="ph" style="left:240px;right:240px;top:680px;height:290px;border-radius:30px"><img src="{m(0)}" style="object-position:50% 52%"></div>
+<div class="a" style="left:0;right:0;top:1010px;display:flex;flex-direction:column;align-items:center;gap:6px">{cards(["Medos intensos ou choro frequente","Mudança de comportamento<br>que dura semanas","Queda na escola ou recusa de ir","Sono que piorou","Isolamento ou dificuldade com amigos"],36)}</div>''')
 Q[3]=story('vinho',f'''
 <div class="a c P" style="left:80px;right:80px;top:380px;font-size:40px;color:#F7EFEA">Chegou um irmão. Trocou de escola.<br>Os pais se separaram. Houve uma perda.</div>
 <div class="a c R" style="left:40px;right:40px;top:560px;font-size:100px;line-height:1.05">Mudanças grandes<br>mexem com<br>{cur("todo mundo.","#FCC8BF")}</div>
