@@ -98,7 +98,7 @@ P[9]=page('creme',f'''
 <div class="a c P" style="left:100px;right:100px;top:1040px;font-size:38px;color:#F7EFEA">Não é preciso esperar que ela piore.<br><b>Nem que a família chegue à exaustão.</b></div>''','#F7EFEA')
 # 10
 P[10]=page('vinho',f'''
-<div class="a c R" style="left:0;right:0;top:300px;font-size:130px">Avaliar cedo<br>não é {cur("definir.","#FCC8BF")}</div>
+<div class="a c R" style="left:0;right:0;top:300px;font-size:130px">Avaliar cedo<br>não é {cur("enquadrar.","#FCC8BF")}</div>
 <div class="a" style="left:300px;right:300px;top:640px;height:3px;background:#FCC8BF"></div>
 <div class="a c P" style="left:120px;right:120px;top:700px;font-size:46px;color:#F7EFEA;line-height:1.35">É ampliar a chance de <b>cuidado, compreensão e intervenção</b> no tempo certo.</div>''','#F7EFEA')
 for k,v in P.items(): open(S+'dem/s%02d.html'%k,'w').write(v)
