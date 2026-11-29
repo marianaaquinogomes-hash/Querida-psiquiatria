@@ -32,12 +32,12 @@ Q[3]=fix(story('vinho',f'''
 <div class="R" style="font-size:58px;line-height:1.05;color:#F7EFEA;-webkit-text-stroke:1.5px #F7EFEA">Vamos<br>entender<br>juntos?</div>
 <div class="P" style="font-size:30px;color:#F7EFEA;margin-top:22px;line-height:1.35">Fale com a minha equipe<br>pelo <b>WhatsApp</b></div></div>
 <div class="a c P" style="left:40px;right:40px;top:1340px;font-size:28px;color:#F7EFEA;line-height:1.4">Largo do Machado · Barra da Tijuca · <b>teleatendimento</b></div>
-<div class="a c P" style="left:40px;right:40px;top:1420px;font-size:24px;color:#F7EFEA;line-height:1.4">Pós-graduada em Psiquiatria da Infância e Adolescência<br><b>CRM 52-1253247 · RQE 59.816</b></div>''','#F7EFEA'),'#F7EFEA').replace('<div class="rod" style="color:#F7EFEA">Dra Mariana Aquino | <b>Psiquiatria Infantil</b></div>','')
+<div class="a c P" style="left:40px;right:40px;top:1420px;font-size:24px;color:#F7EFEA;line-height:1.4">Médica pediatra · Pós-graduada em Psiquiatria Infantil<br><b>CRM 52-1253247 · RQE 59.816</b></div>''','#F7EFEA'),'#F7EFEA').replace('<div class="rod" style="color:#F7EFEA">Dra Mariana Aquino | <b>Psiquiatria Infantil</b></div>','')
 import re
 for k,v in Q.items():
     cor='#F7EFEA' if k==3 else '#4a1c2e'
     v=re.sub(r'<div class="rod"[^>]*>Dra Mariana Aquino \| <b>Psiquiatria Infantil</b></div>','',v)
-    hdr=f'<div class="a c P" style="left:0;right:0;top:262px;font-size:25px;letter-spacing:.06em;color:{cor};z-index:40"><b>DRA. MARIANA AQUINO</b> · MÉDICA PEDIATRA · PSIQUIATRIA INFANTIL</div>'
+    hdr=f'<div class="a c P" style="left:0;right:0;top:262px;font-size:25px;letter-spacing:.06em;color:{cor};z-index:40"><b>DRA. MARIANA AQUINO</b> · PSIQUIATRIA INFANTIL</div>'
     ftr=f'<div class="a c P" style="left:0;right:0;top:1715px;font-size:26px;color:{cor};z-index:40">Em caso de emergência, ligue <b>192 (SAMU)</b></div>'
     v=v.replace('<div class="tex"></div>',('' if k==3 else hdr)+ftr+'<div class="tex"></div>',1)
     open(S+'qa/q%d.html'%k,'w').write(v)
