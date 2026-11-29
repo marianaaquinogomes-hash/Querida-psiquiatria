@@ -41,14 +41,14 @@ P[3]=page('vinho',f'''
 <div class="a c C" style="left:60px;right:60px;top:950px;font-size:84px;line-height:1.15;-webkit-text-stroke:1.5px #FCC8BF">“Será que estou fazendo<br>alguma coisa errada?”</div>''','#F7EFEA')
 # 4
 tags=['“Ele é muito<br>sensível.”','“Ela é muito<br>apegada.”','“Ele sempre<br>foi agitado.”','“É o jeito<br>dela.”']
-pos=['left:110px;top:520px;transform:rotate(-3deg)','right:100px;top:525px;transform:rotate(4deg)','left:80px;top:810px;transform:rotate(3deg)','right:110px;top:800px;transform:rotate(-4deg)']
+pos=['left:70px;top:540px;transform:rotate(-3deg)','right:70px;top:600px;transform:rotate(4deg)','left:80px;top:880px;transform:rotate(3deg)','right:80px;top:900px;transform:rotate(-4deg)']
 P[4]=page('creme',f'''
 <div class="a c P" style="left:0;right:0;top:170px;font-size:40px">Então, a família tenta</div>
 <div class="a c R" style="left:0;right:0;top:230px;font-size:104px">explicar de<br>outro {cur("jeito.")}</div>
-<div class="ph" style="left:150px;right:150px;top:560px;height:330px"><img src="{m(0)}" style="object-position:50% 40%"></div>
+<div class="ph" style="left:190px;right:190px;top:520px;height:470px"><img src="{m(0)}" style="object-position:50% 52%"></div>
 {"".join(f'<div class="a P c" style="{p};z-index:6;background:#FCC8BF;color:#4a1c2e;font-size:34px;line-height:1.1;padding:10px 24px 14px;border-radius:14px">{t}</div>' for t,p in zip(tags,pos))}
-<div class="a c P" style="left:100px;right:100px;top:1000px;font-size:40px">E pode ser mesmo.</div>
-<div class="a c R" style="left:0;right:0;top:1065px;font-size:64px">Mas, às vezes, existe {cur("algo além.","#9B506E","1.1em")}</div>''')
+<div class="a c P" style="left:100px;right:100px;top:1045px;font-size:40px">E pode ser mesmo.</div>
+<div class="a c R" style="left:0;right:0;top:1110px;font-size:64px">Mas, às vezes, existe {cur("algo além.","#9B506E","1.1em")}</div>''')
 # 5
 it=['no sono,','na irritabilidade,','nas dores físicas,','no isolamento,','na dificuldade de aprender,','nas mudanças de comportamento.']
 cells="".join(f'<div class="P c" style="font-size:40px;padding:16px 0 18px;{"" if k>=4 else "border-bottom:2px solid #4a1c2e"}">{x}</div>' for k,x in enumerate([it[0],it[3],it[1],it[4],it[2],it[5]]))
