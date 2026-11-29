@@ -8,7 +8,7 @@ Q={}
 Q[1]=fix(story('rosa',f'''
 <div class="a c R" style="left:40px;right:40px;top:300px;font-size:100px;line-height:1.05;letter-spacing:.01em">CRIANÇAS QUE<br>EU COSTUMO<br>AJUDAR</div>
 <div class="ph" style="left:240px;right:240px;top:680px;height:300px;border-radius:30px"><img src="{m(13)}" style="object-position:50% 45%"></div>
-<div class="a" style="left:0;right:0;top:1015px;display:flex;flex-direction:column;align-items:center;gap:6px">{cards(["Irritabilidade fora do normal","Choro frequente","Birras intensas","Crises de agressividade com<br>potencial dano a terceiros"],38)}</div>
+<div class="a" style="left:0;right:0;top:1015px;display:flex;flex-direction:column;align-items:center;gap:6px">{cards(["Irritabilidade fora do normal","Choro frequente","Birras intensas","Crises de agressividade com potencial<br>dano a terceiros ou a si mesmo"],38)}</div>
 {toque()}'''))
 barras=lambda its:"".join(f'<div class="P c" style="background:#4a1c2e;color:#F7EFEA;font-size:38px;line-height:1.2;padding:20px 30px 24px;margin-top:14px">{t}</div>' for t in its)
 Q[2]=fix(story('creme',f'''
