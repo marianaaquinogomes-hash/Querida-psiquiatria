@@ -5,6 +5,11 @@
 - Rodapé das artes: `DRA MARIANA AQUINO | PSIQUIATRIA INFANTIL`.
 - Pediatra com pós-graduação em psiquiatria infantil. Atendimento presencial na **Zona Sul** e na **Barra da Tijuca**.
 - Agendamento: "fale com a minha equipe pelo link da bio".
+- **Locais (para slide final de contato, não para legendas):**
+  - Largo do Machado (quartas-feiras): Clínica Humanae Vitae, Largo do Machado, 39, sala 8, 4º andar.
+  - Barra da Tijuca (sábados quinzenais): Clínica Almada, Shopping Vogue Square, Av. das Américas, 8585, sala 484.
+  - Teleatendimento: consultas por vídeo.
+- Foto oficial e logo: `posts/marca/`. Slide final de contato: modelo em `posts/carrosseis/2026-11-demora-em-procurar-ajuda/slide-12.png`.
 - No site há a escala SNAP-IV (triagem de TDAH) para pais e professores.
 - Também atua no **serviço público** (fato fornecido por ela; pode ser citado quando fizer sentido).
 - Não é mãe: nunca escrever como mãe nem citar vida familiar.
