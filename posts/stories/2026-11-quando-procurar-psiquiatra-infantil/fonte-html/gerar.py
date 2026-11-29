@@ -4,8 +4,7 @@ src=open(S+'ads.py').read(); exec(src[:src.index('A={}')])
 cards=lambda its,fs=40:"".join(f'<div class="P c" style="border:2.5px solid #4a1c2e;background:rgba(255,255,255,.35);font-size:{fs}px;line-height:1.15;padding:14px 34px 18px;transform:rotate({r}deg) translateX({x}px)">{t}</div>' for t,r,x in zip(its,[-2,2,-1.5,2.5,-2],[-40,40,-20,30,0]))
 Q={}
 Q[1]=story('rosa',f'''
-<div class="a c P" style="left:0;right:0;top:370px;font-size:40px;letter-spacing:.04em">QUANDO PROCURAR UM PSIQUIATRA INFANTIL?</div>
-<div class="a c R" style="left:40px;right:40px;top:440px;font-size:120px;line-height:1">É fase ou<br>é {cur("sinal?")}</div>
+<div class="a c R" style="left:40px;right:40px;top:400px;font-size:100px;line-height:1.05">Quando procurar<br>um psiquiatra<br>{cur("infantil?")}</div>
 <div class="a c P" style="left:100px;right:100px;top:740px;font-size:40px">Toda criança tem dias difíceis.<br>Três perguntas ajudam a separar:</div>
 <div class="a" style="left:0;right:0;top:900px;display:flex;flex-direction:column;align-items:center;gap:8px">{cards(["Com que <b>frequência</b> acontece?","Há <b>quanto tempo</b> dura?","Está <b>atrapalhando</b> a vida dela?"],44)}</div>
 {toque()}''')
