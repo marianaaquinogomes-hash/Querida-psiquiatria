@@ -28,6 +28,7 @@
 - Alternar fundos (rosa, creme, vinho) e misturar slides só de texto com slides com meme ou foto.
 - Pasta de memes no Drive: https://drive.google.com/drive/folders/1nxEbzypMn-_Sr7YFKo7DscS0g5G5c0-4
   - Algumas imagens são **colagens**: recortar cada figurinha antes de usar.
+  - **Não repetir memes entre posts.** Consultar e atualizar `posts/referencias/memes-usados.md` a cada post. Quando a pasta ganhar fotos novas, atualizar a biblioteca do editor.
 - Quando o conteúdo usar referências, terminar o carrossel com o slide **"Fontes + cartão"** (selo rosa com as referências e o cartão com foto, CRM 52-1253247 e RQE 59.816).
 - Slide de fontes **oficial**: o vídeo-modelo `posts/modelos-video/fontes-template.mp4` (1080×1350, 5 s, com áudio). Recolorir o selo para o **rosa da paleta (#F4C3BE)** e o título "Fontes:" para ameixa (#9B506E). Escrever as referências abaixo de "Fontes:", centralizadas, na fonte Inter, em **vinho (#4A1C2E)**, com o título da obra em itálico. O cartão do modelo diz "Aguino"; corrigir para "Aquino".
 - Carrosséis prontos ficam em `posts/carrosseis/AAAA-MM-tema/` (slides, ZIP e `legenda.md`).
