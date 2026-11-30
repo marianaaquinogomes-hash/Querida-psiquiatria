@@ -60,3 +60,5 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 1eSSMR2LgNhPoWs04FIWL4utFATB-YZqE | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
 | 116EPSvfs05wixapCYKRerLj0GssDE1Nw | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
 | 1lzZCqC1BUa7YW3piQgoICMTv-sAwQLYg | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 1V5n6e2n5t-dS2dhtK-FH-g_Hx2vhH_EB (time de futebol) | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 19AnTpOZ2vcJVed_-bvD5PwFRcOcQTZzR (cesta azul) | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
