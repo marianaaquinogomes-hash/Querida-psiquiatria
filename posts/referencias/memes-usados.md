@@ -27,3 +27,26 @@ Regra: **não repetir memes** entre posts. Antes de escolher um meme, conferir e
 | 1t1u9sgrzL7OyxZFuiRSz8ews32lEXGxe | fofa | 2026-11-tem-coisa-que-eu-prescrevo |
 | 1n8sqP7-NCLMTpt3I6htNfcXg8f917uiu | fofa | 2026-11-dor-de-barriga-escola, 2026-11-tem-coisa-que-eu-prescrevo |
 | 1-OK02n6h0qwu0EINiRQSzWR3UKY-LgKC | rotina | 2026-11-demora-em-procurar-ajuda, 2026-11-stories-procurar-ajuda, 2026-11-tem-coisa-que-eu-prescrevo |
+
+## Fotos novas (pasta, 30/11)
+
+| Arquivo (ID no Drive) | Usado em |
+|---|---|
+| 1vCI03RdM3_J-fBF7hBDgzC7lbHiH058T | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1D_VOBkSS7JFn5eFkURKnNjbww77jaIX_ | 2026-11-tem-coisa-que-eu-prescrevo |
+| 15F2j7er9VTNL1OBhCJYlDAhOvYh0TnUy | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1XkeqUb3JplWcOtQTQoSgkl8fABPQwrxg | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1suTB71PB6JfMVTNe2saz-eiNIcHl-xVQ | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1KA8rHynZm1Fb7s4NDL-XqyF2Z-48lNcy | 2026-11-tem-coisa-que-eu-prescrevo |
+| 165bKDHX-HdP-VDQFvSBBGo42oYV43muN | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1RtxtyPWAZhY94Cl548xNY6FiRXXsC05m | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1jw8uaJLnvT50xrwNE6xFjh3AhJILF3cY | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1SR2Qb7VDf0Npmq2PdRrkN-rudfnnZ017 | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1G7JiHNV9y5WuwkjMCEhUD0MFbf8WCU22 | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1lsQBF47_0KawYwOa2ytrFvINYnNxE1TU | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1pf01DTL1hVQ7aqPBhHm_mYF457YPYnR9 | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1E32p8ph01YeGJkZRVPilRYy1jPZtMm1F | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1UE75T6U1RfzoDTJK07-biOdyX0Zm48gb | 2026-11-tem-coisa-que-eu-prescrevo |
+| 1PQ-90ylj9e2lm363AJztwaKG77diF_NS | 2026-11-tem-coisa-que-eu-prescrevo |
+
+Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao-com-memes-antigos) foi descartada; os memes antigos dela continuam marcados acima por segurança.
