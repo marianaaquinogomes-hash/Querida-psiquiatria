@@ -50,3 +50,13 @@ Regra: **não repetir memes** entre posts. Antes de escolher um meme, conferir e
 | 1PQ-90ylj9e2lm363AJztwaKG77diF_NS | 2026-11-tem-coisa-que-eu-prescrevo |
 
 Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao-com-memes-antigos) foi descartada; os memes antigos dela continuam marcados acima por segurança.
+| 1Yr5WiXmcnkmOnHO_ZowXKD6XMBECUQ3T | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 1bhlSTaqAWJSeZXS8lyP7LzEta42Z5N2Z | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 1jTGH5ju75FZQsOYyvjyWrjDXOlhzZ6hU | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 1TZUdzFc3yns8tj6Q6pR2Y07wUk9KWzbJ | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 1t58bfRlRIHrQXZ-ubmdn39E4X2KwL4AH | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 1_WFoIXeuxpp4rzK4RSvvBu77NVM6wdIo | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 1w79lJ4WCHWrzBHmkgx84XtE5kl2buMb2 | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 1eSSMR2LgNhPoWs04FIWL4utFATB-YZqE | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 116EPSvfs05wixapCYKRerLj0GssDE1Nw | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 1lzZCqC1BUa7YW3piQgoICMTv-sAwQLYg | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
