@@ -62,3 +62,4 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 1lzZCqC1BUa7YW3piQgoICMTv-sAwQLYg | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
 | 1V5n6e2n5t-dS2dhtK-FH-g_Hx2vhH_EB (time de futebol) | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
 | 19AnTpOZ2vcJVed_-bvD5PwFRcOcQTZzR (cesta azul) | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
+| 1xEkYwZ-4OiNyTqgH_iDDUfNvZgjFydzq (crianças no banho) | 2026-12-tem-coisa-que-eu-prescrevo-v2 |
