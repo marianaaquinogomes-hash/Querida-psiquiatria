@@ -25,6 +25,9 @@
 - Preferir **carrosséis claros**: alternar rosa e creme; usar vinho só de vez em quando. Letras sem ficar grudadas (o editor já usa espaçamento mais aberto).
 - **Slides de referência:** `posts/referencias/slides/` (designer) e `posts/referencias/estruturas-outros-perfis/` (estruturas de outros perfis aprovadas: faixa de foto + título gigante, três quadros + cursiva, foto em cima e bloco colorido embaixo, tabela em duas colunas com fita, recortes ovais, foto inteira com título e linhas). Usar só a paleta e as fontes da Dra. (Roca, Cretina, Poppins). Variar a estrutura de slide para slide.
 - **Capas de referência:** antes de criar uma capa, consultar `posts/referencias/capas/` (imagens e `LEIA-ME.md` com o que observar em cada uma).
+- **Tipografia oficial:** títulos Roca Two · subtítulos Poppins Bold · texto Poppins Regular · detalhes Cretina.
+- **Paleta oficial (6):** ameixa #9B506E, sálvia #D1DCCC, creme #F0EBE7, rosa pêssego #F4C3BE, rosé #B36978, vinho #421E28.
+- **Slides de foto inteira:** etiqueta de tema no canto superior direito (rosa pêssego, Poppins Bold vinho), traço sálvia sob o título, estrelinhas rosa pêssego/sálvia, seta ao lado da frase (nunca por cima do texto).
 - Alternar fundos (rosa, creme, vinho) e misturar slides só de texto com slides com meme ou foto.
 - Pasta de memes no Drive: https://drive.google.com/drive/folders/1nxEbzypMn-_Sr7YFKo7DscS0g5G5c0-4
   - Algumas imagens são **colagens**: recortar cada figurinha antes de usar.
