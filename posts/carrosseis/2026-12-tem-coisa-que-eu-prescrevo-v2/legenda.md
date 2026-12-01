@@ -1,9 +1,13 @@
-Quando uma família sai do consultório, a receita costuma ter muito mais do que remédio. Tem horário de dormir, colo, conversa e presença.
+Muitas famílias chegam ao consultório com medo de que psiquiatria infantil seja só remédio. Mas o receituário costuma ser bem mais longo.
 
-Algumas ideias para começar: deixe perto da porta uma mochila só para sair, com massinha, giz, bloquinho, carrinho e um livro de figuras. Brinquedo que só aparece fora de casa vira novidade de novo, e a espera fica mais fácil sem tela. Em casa, peça ajuda de verdade: os pequenos colocam os guardanapos e regam a planta, os maiores põem a mesa, e o adolescente pode escolher e cozinhar um prato do almoço de domingo. E, uma vez por semana, um programa juntos, com o celular guardado: praça, piquenique na sala, jogo de tabuleiro.
+Tem sono, rotina, brincar com alguém por perto, menos tela e mais céu. Tem acolher a emoção antes de corrigir o comportamento. Tem escola conversando com a família. E tem cuidado com quem cuida.
 
-Quando o remédio é indicado, ele entra nessa mesma receita, com avaliação e acompanhamento. Não no lugar dela.
+Quando o remédio é indicado, ele entra nessa mesma lista. Não no lugar dela. Pode ser uma parte importante do tratamento, e é sempre acompanhado de perto.
 
-Escolha uma dessas receitas e comece pela que parecer mais possível hoje. Qual vai ser a primeira aí na sua casa?
+Cada criança precisa de uma combinação diferente. Descobrir qual faz parte da avaliação.
 
-#SaúdeMentalInfantil #RotinaInfantil #OrientaçãoParental
+E dá para começar pequeno: uma mochila de brinquedos perto da porta para as esperas, uma tarefa por dia do tamanho da idade, um programa por semana com o celular guardado.
+
+Qual dessas receitas é a mais difícil de manter aí na sua casa?
+
+#PsiquiatriaInfantil #SaúdeMentalInfantil
