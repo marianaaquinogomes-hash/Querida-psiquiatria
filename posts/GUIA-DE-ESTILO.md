@@ -27,7 +27,7 @@
 - **Capas de referência:** antes de criar uma capa, consultar `posts/referencias/capas/` (imagens e `LEIA-ME.md` com o que observar em cada uma).
 - **Tipografia oficial:** títulos Roca Two · subtítulos Poppins Bold · texto Poppins Regular · detalhes Cretina.
 - **Paleta oficial (6):** ameixa #9B506E, sálvia #D1DCCC, creme #F0EBE7, rosa pêssego #F4C3BE, rosé #B36978, vinho #421E28.
-- **Slides de foto inteira:** etiqueta de tema no canto superior direito (rosa pêssego, Poppins Bold vinho), traço sálvia sob o título, estrelinhas rosa pêssego/sálvia, seta ao lado da frase (nunca por cima do texto).
+- **Slides de foto inteira:** sem etiqueta de tema; traço sálvia sob o título, estrelinhas rosa pêssego/sálvia, seta ao lado da frase (nunca por cima do texto).
 - Alternar fundos (rosa, creme, vinho) e misturar slides só de texto com slides com meme ou foto.
 - Pasta de memes no Drive: https://drive.google.com/drive/folders/1nxEbzypMn-_Sr7YFKo7DscS0g5G5c0-4
   - Algumas imagens são **colagens**: recortar cada figurinha antes de usar.

@@ -22,7 +22,7 @@ def slide(img,pos,tag,t1,t2,ty,ax='d',fonte='',dk=False,spk='right'):
 <div class="ph" style="inset:0"><img src="{s}" style="object-position:{pos};filter:saturate(.85) sepia(.12) brightness(1.02)"></div>
 <div class="a" style="inset:0;background:{PESSEGO};mix-blend-mode:soft-light;opacity:.55"></div>
 <div class="a" style="inset:0;background:{veil}"></div>
-<div class="a P" style="right:0;top:70px;z-index:9;background:{PESSEGO};color:{VINHO};font-weight:700;font-size:28px;letter-spacing:.06em;padding:10px 34px 12px 30px">{tag}</div>
+
 {sp}
 <div class="a w" style="left:100px;right:100px;{anchor};z-index:7;display:flex;flex-direction:column">
  <div class="R" style="font-size:96px;line-height:1;-webkit-text-stroke:1.5px {tc}">{t1}</div>
