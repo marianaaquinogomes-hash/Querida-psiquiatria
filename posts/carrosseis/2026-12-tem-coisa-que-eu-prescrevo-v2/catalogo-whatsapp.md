@@ -1,35 +1,32 @@
-# Item do catálogo – WhatsApp Business
+# Item do catálogo – WhatsApp Business (versão criativa)
 
-**Nome do item**
-Avaliação em psiquiatria infantil
+## Nome do item (escolha um)
+1. Kit Receita Que Não Tem na Farmácia
+2. Caixinha de Receitas da Família
+3. Receituário Mágico da Rotina
 
-**Preço**
-(deixar em branco ou "Sob consulta")
+## Descrição
+Um kit para famílias que querem entender melhor seus filhos. 🧸
 
-**Descrição**
-Muitas famílias chegam com medo de que psiquiatria infantil seja só remédio. Mas o cuidado costuma ser bem mais amplo.
+Dentro da caixinha:
+• 1 avaliação sem pressa, com a criança e a família
+• 1 olhar para o sono, a rotina, o brincar, as telas e a escola
+• 1 receita feita sob medida para a sua casa
+• Doses generosas de escuta e acolhimento
 
-Na avaliação, a gente olha para a criança por inteiro: sono, rotina, brincar, telas, escola, emoções e a dinâmica da família. A partir disso, montamos juntos as orientações que fazem sentido para a sua casa.
+Modo de usar: uma receita por vez, todos os dias, com os adultos no mesmo time.
 
-Quando o remédio é indicado, ele entra nesse mesmo plano, com acompanhamento de perto. Não no lugar das outras orientações.
+Quando o remédio é indicado, ele entra na mesma caixinha, com acompanhamento de perto. Nunca sozinho.
 
-Atendo crianças e adolescentes com dificuldades de comportamento, ansiedade, TDAH, TEA, alterações de sono, birras intensas, entre outras questões.
+Indicado para crianças e adolescentes com birras intensas, ansiedade, desatenção, alterações de sono, dificuldades na escola e outras questões do dia a dia.
 
 📍 Largo do Machado · Barra da Tijuca · Teleatendimento
 
-Dra. Mariana Aquino
-Médica pediatra · Pós-graduada em Psiquiatria Infantil
+Dra. Mariana Aquino · Médica pediatra · Pós-graduada em Psiquiatria Infantil
 CRM 52-1253247 · RQE 59.816
 
-Para agendar, é só responder esta mensagem.
+Para agendar, é só responder esta mensagem. 💌
 
-**Imagens sugeridas (em ordem)**
-1. slide-01 (capa)
-2. slide-02 (rotina)
-3. slide-04 (limite com motivo)
-4. slide-05 (adultos na mesma língua)
-5. slide-06 (preciso da sua ajuda)
-6. slide-09 (combinado de telas)
-7. slide-11 (uma história por noite)
-8. slide-12 (e o remédio?)
-9. slide-13 (agende uma avaliação)
+## Código do item
+RX-AFETO-01
+(alternativas: KIT-ROTINA-01 · CAIXA-RECEITA-01)
