@@ -7,7 +7,7 @@ def bolha(html,l,t,w,rot=0,bg='#fff'):
 V['f']=pg('creme',f'''{HDR}
 <div class="a" style="left:80px;right:80px;top:140px">{CONF(fs=58)}{TIT(fs=66)}</div>
 <div class="a" style="left:80px;top:440px;width:440px;background:#fff;border-radius:26px;box-shadow:0 14px 34px rgba(66,30,40,.16);padding:18px 18px 20px">
- <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px"><div style="width:46px;height:46px;border-radius:50%;background:url({FOTO}) 50% 18%/cover;border:2px solid {ROSE}"></div><div class="P" style="font-size:21px;font-weight:700;color:#262626">queridapsiquiatria</div></div>
+ <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px"><div style="width:52px;height:52px;border-radius:50%;background:url(file://{S}perfil.png) 50% 50%/cover;border:2px solid {ROSE}"></div><div class="P" style="font-size:21px;font-weight:700;color:#262626">queridapsiquiatria</div></div>
  <div style="width:404px;height:606px;border-radius:14px;overflow:hidden"><img src="{FOTO}" style="width:100%;height:100%;object-fit:cover;{FLT}"></div>
  <div style="display:flex;gap:16px;margin-top:14px">{heart}<svg viewBox="0 0 24 24" style="width:34px;height:34px"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5A8.4 8.4 0 1 1 21 11.5z" fill="none" stroke="#555" stroke-width="1.8"/></svg></div></div>
 {bolha(COM(fs=25),560,500,440,-2)}

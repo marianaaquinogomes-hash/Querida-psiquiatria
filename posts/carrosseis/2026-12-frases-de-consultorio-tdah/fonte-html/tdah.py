@@ -30,11 +30,12 @@ def frase(n,img,pos,fr,tit,resp,fonte):
  <div class="R" style="font-size:54px;line-height:1.08;color:{VINHO};-webkit-text-stroke:1px {VINHO}">{tit}</div>
  <svg viewBox="0 0 300 14" style="width:240px;height:14px;margin:12px 0 14px"><path d="M4 9 C 70 3, 150 12, 296 5" fill="none" stroke="{SALVIA}" stroke-width="8" stroke-linecap="round"/></svg>
  <div class="P" style="font-size:30px;line-height:1.38;color:#3f3536;letter-spacing:-.01em">{resp}</div>
+ <div class="P" style="font-size:19px;line-height:1.3;color:#8a7478;margin-top:14px;font-style:italic">Fonte: {fonte}</div>
 </div>
 {sp('right:60px;top:150px',PESSEGO,58)}{sp('right:130px;top:200px',SALVIA,30)}
 <div class="a" style="left:0;right:0;bottom:30px;display:flex;justify-content:center"><img src="{LOGO}" style="width:150px"></div>''')
 D=[
- ('n003','50% 42%','Mas no videogame ele fica horas concentrado!','O videogame é o professor mais divertido do mundo.','Jogo e tela dão recompensa rápida e o tempo todo. No TDAH, o difícil é sustentar a atenção no que é monótono e demora a recompensar: lição, leitura, banho. <b>Prestar atenção na tela não exclui TDAH.</b>','Aula Dra. Naique Dellai Campos; Faraone et al., Nat Rev Dis Primers, 2015.'),
+ ('n003','50% 42%','Mas no videogame ele fica horas concentrado!','O videogame é o professor mais divertido do mundo.','Jogo e tela dão recompensa rápida e o tempo todo. No TDAH, o difícil é sustentar a atenção no que é monótono e demora a recompensar: lição, leitura, banho. <b>Prestar atenção na tela não exclui TDAH.</b>','Faraone et al., Nat Rev Dis Primers, 2015.'),
  ('n008','50% 40%','No consultório ele ficou um anjo. Então não é nada, né?','Comigo eles sempre se comportam. É um talento meu.','O consultório é calmo, novo e tem um adulto só pra criança. Muita criança consegue segurar ali. Por isso o diagnóstico junta o que pais, cuidadores e escola veem no dia a dia, <b>em mais de um ambiente.</b>','Wolraich et al. (AAP), Pediatrics, 2019.'),
  ('n080','50% 30%','TDAH não é doença da moda? No meu tempo não tinha isso.','Tinha. Só usava outro nome.','Já era descrito em 1798 e chegou a se chamar “disfunção cerebral mínima”. Hoje atinge cerca de 5 a 6% das crianças e adolescentes: mais ou menos 1 aluno por turma. <b>Não aumentou de repente, a gente só aprendeu a reconhecer.</b>','Lange et al., 2010; Faraone et al. (consenso da World Federation of ADHD), 2021.'),
  ('nMM','50% 15%','Ele é desligado igualzinho ao pai. Normal, né?','Às vezes o diagnóstico chega pro filho e a ficha cai pro pai.','Quando o Maurício Meirelles contou ao pai que tinha TDAH, o pai achou que era um carro, tipo Jeep, e perguntou se ele estava chateado porque os outros tinham HB20. A gente ri, mas a cena diz muito: muitos pais cresceram sem nunca ouvir falar de TDAH. Como ele é muito herdável (cerca de 74% vem dos genes), o "desligado igualzinho ao pai" pode ser o mesmo jeito de funcionar passando de geração. <b>Não é culpa de ninguém.</b> E quando um adulto da casa se reconhece, ajuda muito a criança.','Faraone e Larsson, Molecular Psychiatry, 2019.'),
@@ -45,7 +46,7 @@ D=[
 ]
 P={}
 for i,d in enumerate(D,1): P[i+1]=frase(i,*d)
-P[5]=P[5].replace('height:660px','height:560px').replace('top:600px;z-index:10','top:500px;z-index:10').replace('right:80px;top:850px','right:80px;top:760px').replace('font-size:30px;line-height:1.38','font-size:27px;line-height:1.4')
+P[5]=P[5].replace('height:660px','height:560px').replace('top:600px;z-index:10','top:500px;z-index:10').replace('right:80px;top:850px','right:80px;top:745px').replace('font-size:30px;line-height:1.38','font-size:26px;line-height:1.4')
 # capa
 P[1]=page2(f'''
 <div class="a" style="right:70px;top:640px;width:470px;height:620px;border-radius:235px 235px 26px 26px;background:{PESSEGO};transform:translate(16px,16px)"></div><div class="ph" style="right:70px;top:640px;width:470px;height:620px;border-radius:235px 235px 26px 26px"><img src="{F5}" style="object-position:50% 18%"></div>

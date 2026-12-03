@@ -11,4 +11,3 @@
 7. Layton TJ, Barnett ML, Hicks TR, Jena AB. Attention deficit–hyperactivity disorder and month of school enrollment. *New England Journal of Medicine*. 2018;379(22):2122-2130. (slide 7)
 8. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders*, 5th ed., text revision (DSM-5-TR). 2022. (slide 8)
 9. Shaw P, Eckstrand K, Sharp W, et al. Attention-deficit/hyperactivity disorder is characterized by a delay in cortical maturation. *PNAS*. 2007;104(49):19649-19654. (slide 9)
-10. Aula da Dra. Naique Dellai Campos. (slide 2)
