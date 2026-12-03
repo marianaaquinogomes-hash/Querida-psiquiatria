@@ -13,8 +13,8 @@ def m(cls,tit,sub,img,w,h,top,pos='50% 40%',pill=''):
 {pill}
 {sp(f'right:{l-50}px;top:{top-60}px',CREME if cls=='rosa' else PESSEGO,60)}{sp(f'right:{l-80}px;top:{top+20}px',SALVIA,30)}{sp(f'left:{l-40}px;top:{top+h-60}px',CREME if cls=='rosa' else ROSE,44)}''')
 V={}
-V['r1']=m('rosa','“Você tá diferente”','a médica ajustou<br>a dose do meu remédio','gata-cafe',900,730,440,'50% 45%')
-V['r2']=m('creme','POV: você começou o tratamento','eu sou muito bonita<br>pra chorar do nada','gata-coroa',900,720,450,'50% 30%')
+V['r1']=m('rosa','“Você tá diferente”','meu filho agora<br>dorme antes das dez','gata-cafe',900,730,440,'50% 45%')
+V['r2']=m('creme','POV: o bilhete da escola era um elogio','eu sempre soube<br>que ele era incrível','gata-coroa',900,720,450,'50% 30%')
 V['r3']=m('rosa','Nossa, você tá tão tranquila ultimamente',None,'cachorro-flores',780,700,320,'50% 45%',
  f'<div class="a" style="left:0;right:0;top:1085px;display:flex;justify-content:center"><div class="R" style="background:{VINHO};color:#FCC8BF;font-size:48px;padding:14px 46px 20px;border-radius:60px;transform:rotate(-2deg);box-shadow:0 12px 26px rgba(66,30,40,.2);white-space:nowrap">“A escola parou de me ligar”</div></div>')
 for k,v in V.items(): open(S+f'meme/{k}.html','w').write(v)
