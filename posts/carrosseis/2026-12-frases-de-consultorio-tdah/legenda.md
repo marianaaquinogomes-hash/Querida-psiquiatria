@@ -1,59 +1,59 @@
 # Legendas – Frases de consultório sobre TDAH (4 opções)
 
-Trechos marcados com [REVISAR] trazem afirmações médicas para conferir antes de publicar. Apagar a marcação na versão final.
+Versão 2: sem repetir o conteúdo dos slides e com foco em gerar curiosidade.
 
 ---
 
-## Opção 1 – Frases do dia a dia + pergunta nos comentários
+## Opção 1 – Aquele parente
 
-Essas frases aparecem muito no consultório. Às vezes vêm da avó, às vezes da escola, às vezes da própria cabeça dos pais, tentando entender o que está acontecendo com o filho.
+Tem frase sobre TDAH que chega ao consultório antes da criança. Vem no almoço de domingo, no grupo da escola, na conversa da pracinha. E, de tanto ouvir, muitos pais começam a duvidar do que estão vendo em casa.
 
-Nenhuma delas é boba. Cada uma tem um pedaço de verdade e um pedaço de mito, e por isso juntei neste post o que a ciência responde hoje. [REVISAR]
+Separei as que eu mais escuto e o que a ciência tem a dizer sobre cada uma. Algumas respostas surpreendem até quem já leu bastante sobre o assunto. Arrasta pro lado e tenta adivinhar antes de ler.
 
-Se o seu filho fica horas no videogame mas não termina o dever, ou se a escola conta uma coisa e em casa parece outra, vale anotar: em que situações acontece, desde quando e o quanto atrapalha a rotina. Essas observações ajudam muito na avaliação.
+Quando a frase vier de alguém da família, não precisa virar debate. Um "A gente está olhando com calma, com ajuda de quem entende" costuma encerrar o assunto com gentileza.
 
-E aí, qual dessas frases você já ouviu (ou já disse)? Conta aqui nos comentários.
+Salve para reler, ou para mandar para aquele parente.
 
 #TDAH #PsiquiatriaInfantil #SaúdeMentalInfantil
 
 ---
 
-## Opção 2 – Abrindo com a história do Maurício Meirelles
+## Opção 2 – Teste antes de arrastar
 
-O pai do Maurício Meirelles achou que TDAH era modelo de carro. A gente ri, mas muita gente cresceu sem nunca ouvir esse nome, e talvez por isso tantas frases sobre TDAH ainda circulem por aí.
+Antes de arrastar, faz um teste rápido: das frases deste post, quantas você acha que são verdade? Guarda o número e confere no final.
 
-"No videogame ele fica horas concentrado." "Na minha época não tinha isso." "Menina organizada não tem TDAH." Cada uma delas pode atrasar uma conversa importante.
+Tem resposta que muda bastante a forma de olhar para o próprio filho. E uma delas envolve um humorista famoso, um dinossauro e um carro que nunca existiu.
 
-Se alguma já morou aí na sua casa, um bom começo é observar sem rótulo: como a criança se sai na escola, em casa e com outros adultos. Perguntar à professora "Como ele se sai quando a atividade é longa ou pouco interessante?" ajuda a enxergar o quadro inteiro. [REVISAR]
+Se alguma resposta mexer com você, anota qual foi. Ela pode ser um ótimo ponto de partida para levar à consulta, junto com exemplos reais do dia a dia, de casa e da escola.
 
-Salve o post para reler com calma e mande para quem vive repetindo uma dessas frases.
+Me conta nos comentários quantas você acertou.
 
-#TDAH #SaúdeMentalInfantil #OrientaçãoParental
-
----
-
-## Opção 3 – Tirando a culpa da conversa
-
-Quando o TDAH entra na conversa, muitas famílias perguntam primeiro de quem é a culpa. Da tela, da escola, de quem deu limite de menos. A resposta da ciência é mais leve: o TDAH tem um forte componente genético e não nasce de uma criação errada. [REVISAR]
-
-Isso não quer dizer que a rotina não importe. Tarefas curtas, uma etapa de cada vez e combinados visuais ajudam muito no dia a dia. Frases como "Vamos fazer só essa parte agora" costumam funcionar melhor do que "Você nunca presta atenção". [REVISAR]
-
-E quando um adulto da casa se reconhece nessas características, a criança ganha alguém que entende o jeito dela de funcionar.
-
-Se alguma dessas frases anda pesando por aí, esse pode ser um bom ponto de partida para a nossa conversa. O link para agendar está na bio.
-
-#TDAH #PsiquiatriaInfantil #SaúdeMentalInfantil
+#TDAH #PsiquiatriaInfantil #OrientaçãoParental
 
 ---
 
-## Opção 4 – Curta, com a SNAP-IV
+## Opção 3 – O que existe por trás de cada frase
 
-Ficar horas no videogame, se comportar como um anjo no consultório, ser organizada. Nada disso, sozinho, descarta TDAH. E nada disso, sozinho, confirma.
+Por trás de quase toda frase sobre TDAH existe uma preocupação. A avó que diz que é fase quer proteger o neto. A professora que avisa que em sala ele não para está pedindo ajuda. E os pais que repetem tudo isso só querem entender o próprio filho.
 
-O diagnóstico é clínico: junta o que pais, escola e cuidadores observam em mais de um ambiente, ao longo do tempo. Exame de imagem não confirma o TDAH, mas alguns exames ajudam a investigar outras causas, como sono, visão e audição. [REVISAR]
+Neste post, eu respondo às frases que mais escuto, com carinho e com ciência. Algumas vão te fazer rir. Outras podem mudar o jeito como você enxerga a sua casa.
 
-Para organizar o que vocês observam, pais e professores podem preencher a escala SNAP-IV, disponível no meu site. Ela não faz diagnóstico, mas ajuda muito a começar a conversa. [REVISAR]
+Da próxima vez que alguém soltar uma dessas, experimente perguntar: "O que te faz pensar isso?" Muitas vezes a frase esconde uma observação valiosa.
 
-Qual dessas frases você mais escuta por aí?
+Se esse tema anda rondando por aí, esse pode ser um bom ponto de partida para a nossa conversa.
+
+#TDAH #SaúdeMentalInfantil #PsiquiatriaInfantil
+
+---
+
+## Opção 4 – Curta e com spoiler
+
+Tem frase que a gente ouve tanto que passa a acreditar sem perceber. Sobre TDAH, então, a lista é longa.
+
+Escolhi as que mais aparecem no consultório e coloquei cada uma ao lado do que a ciência responde. Spoiler: a resposta quase nunca é um simples sim ou não.
+
+Se for mandar este post para alguém da família, vá com uma mensagem leve, tipo "Vi isso e lembrei da nossa conversa". Ajuda a abrir o assunto sem clima de briga.
+
+Compartilhe com quem precisa ler até o último slide.
 
 #TDAH #PsiquiatriaInfantil #SaúdeMentalInfantil
