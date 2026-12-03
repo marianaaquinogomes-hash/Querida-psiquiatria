@@ -1,6 +1,6 @@
 S='/tmp/claude-0/-home-user-Querida-psiquiatria/dd765379-9e4a-53e2-ba7e-a1a50ea79544/scratchpad/'
 src=open(S+'tdah.py').read(); exec(src[:src.index('def frase(')])
-PH={'f1':S+'capas/18248f14.jpg','f3':S+'capas/9fd7796b.jpg','f4':S+'capas/5f26b1b8.jpg','f5':S+'capas/9793ee0b.jpg','f6':S+'capas/54de3f55.jpg'}
+PH={'f1':S+'capas/18248f14.jpg','f3':S+'capas/9fd7796b.jpg','f4':S+'capas/5f26b1b8.jpg','f5':S+'capas/9793ee0b.jpg','f6':S+'capas/54de3f55.jpg','nova':S+'capas/nova.jpg'}
 def top():
     return f'''{HDR}
 <div class="a" style="left:80px;top:130px">
@@ -21,4 +21,5 @@ C[5]=page2(top()+sub(500,600)+f'<div class="a" style="right:60px;top:610px;width
 C[6]=page2(top()+sub(470,775)+f'<div class="a" style="right:60px;top:610px;width:460px;height:460px;border-radius:50%;background:{PESSEGO};transform:translate(14px,14px)"></div><div class="ph" style="right:60px;top:610px;width:460px;height:460px;border-radius:50%"><img src="file://{PH["f5"]}" style="object-position:50% 20%;transform:scale(1.7);transform-origin:50% 22%"></div>'+sp('right:470px;top:1000px',PESSEGO,56)+sp('right:540px;top:1050px',SALVIA,28)+arr('left:80px;bottom:200px')+logo())
 C[7]=page2(top()+sub(470,775)+f'<div class="a" style="right:60px;top:610px;width:460px;height:460px;border-radius:50%;background:{PESSEGO};transform:translate(14px,14px)"></div><div class="ph" style="right:60px;top:610px;width:460px;height:460px;border-radius:50%"><img src="file://{PH["f3"]}" style="object-position:50% 30%;transform:scale(2.4);transform-origin:52% 36%"></div>'+sp('right:470px;top:1000px',PESSEGO,56)+sp('right:540px;top:1050px',SALVIA,28)+arr('left:80px;bottom:200px')+logo())
 C[8]=page2(top()+sub(470,775)+f'<div class="a" style="right:60px;top:610px;width:460px;height:460px;border-radius:50%;background:{PESSEGO};transform:translate(14px,14px)"></div><div class="ph" style="right:60px;top:610px;width:460px;height:460px;border-radius:50%"><img src="file://{PH["f6"]}" style="object-position:50% 18%;transform:scale(1.8);transform-origin:52% 20%"></div>'+sp('right:470px;top:1000px',PESSEGO,56)+sp('right:540px;top:1050px',SALVIA,28)+arr('left:80px;bottom:200px')+logo())
+C[9]=page2(top()+sub(470,775)+f'<div class="a" style="right:60px;top:610px;width:460px;height:460px;border-radius:50%;background:{PESSEGO};transform:translate(14px,14px)"></div><div class="ph" style="right:60px;top:610px;width:460px;height:460px;border-radius:50%"><img src="file://{PH["nova"]}" style="object-position:50% 30%;transform:scale(1.05);transform-origin:50% 30%"></div>'+sp('right:470px;top:1000px',PESSEGO,56)+sp('right:540px;top:1050px',SALVIA,28)+arr('left:80px;bottom:200px')+logo())
 for k,v in C.items(): open(S+'tdc/c%d.html'%k,'w').write(v)
