@@ -66,7 +66,7 @@ P[10]=page2(f'''
  <div class="R" style="font-size:74px;line-height:1.04;color:{VINHO};-webkit-text-stroke:1.4px {VINHO};margin-top:6px">Qual dessas frases já morou aí na sua casa?</div>
  <svg viewBox="0 0 300 14" style="width:260px;height:14px;margin-top:16px"><path d="M4 9 C 70 3, 150 12, 296 5" fill="none" stroke="{SALVIA}" stroke-width="8" stroke-linecap="round"/></svg></div>
 <div class="a" style="left:80px;top:470px;width:470px;height:705px;border-radius:30px;background:{PESSEGO};transform:translate(18px,18px) rotate(1.5deg)"></div>
-<div class="ph" style="left:80px;top:470px;width:470px;height:705px;border-radius:30px;border:8px solid #fff;box-shadow:0 10px 30px rgba(66,30,40,.15)"><img src="file://{S}capas/5f26b1b8.jpg" style="object-fit:contain;background:#f6f3ef;filter:saturate(.9) sepia(.08) brightness(1.03)"></div>
+<div class="ph" style="left:80px;top:470px;width:470px;height:705px;border-radius:30px;border:8px solid #fff;box-shadow:0 10px 30px rgba(66,30,40,.15)"><img src="file://{S}capas/sofa.jpg" style="object-fit:contain;background:#f6f3ef;filter:saturate(.95) sepia(.06) brightness(1.05)"></div>
 <div class="a" style="left:610px;right:60px;top:560px">
  <div class="P" style="font-size:29px;line-height:1.4;color:#3f3536"><b>Conta aqui nos comentários!</b><br><span style="font-style:italic">(sem julgamento, eu também já ouvi todas)</span></div>
  <div class="P" style="font-size:28px;line-height:1.4;color:#3f3536;margin-top:26px">Se alguma delas pesa no dia a dia do seu filho, <b>vale uma avaliação com calma.</b></div>
