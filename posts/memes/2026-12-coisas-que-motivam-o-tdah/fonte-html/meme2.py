@@ -7,7 +7,7 @@ html=page('creme',f'''
  <div class="C" style="font-size:52px;color:{AMEIXA};-webkit-text-stroke:.8px {AMEIXA}">coisas que</div>
  <div class="R" style="font-size:72px;line-height:1.02;color:{VINHO};-webkit-text-stroke:1.4px {VINHO}">motivam o TDAH</div></div>
 <div class="a" style="left:200px;top:255px;width:680px;height:402px;border-radius:34px;background:{PESSEGO};transform:translate(16px,16px) rotate(1.5deg)"></div>
-<div class="ph" style="left:200px;top:255px;width:680px;height:402px;border-radius:34px;border:8px solid #fff"><img src="file://{S}meme/menina.jpg" style="object-position:50% 40%;filter:saturate(.9) sepia(.1) brightness(1.06)"></div>
+<div class="ph" style="left:200px;top:255px;width:680px;height:402px;border-radius:34px;border:8px solid #fff"><img src="file://{S}meme/m035.jpg" style="object-position:50% 38%;filter:saturate(.9) sepia(.1) brightness(1.06)"></div>
 <div class="a" style="left:200px;top:255px;width:680px;height:402px;border-radius:34px;background:{PESSEGO};mix-blend-mode:soft-light;opacity:.45"></div>
 <div class="a" style="left:60px;right:60px;top:695px;text-align:center">{pills}</div>
 {sp('right:130px;top:210px',PESSEGO,60)}{sp('right:100px;top:290px',SALVIA,32)}{sp('left:120px;top:590px',ROSE,44)}

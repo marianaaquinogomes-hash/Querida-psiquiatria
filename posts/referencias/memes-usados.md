@@ -70,3 +70,4 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 12hDBORfxTcAOlWjyYOuIOrSThdwx5AO5 | 2026-12-frases-de-consultorio-tdah |
 | 1DzJWKLZ7BRGXJhOAkbeh6X6A50EnFnoA | 2026-12-frases-de-consultorio-tdah |
 | 1nCZwYEqF4GLqAOOkyv3yU_xgfiRF06JX | 2026-12-frases-de-consultorio-tdah |
+| 1xwt7ja8FYwPR7Jyb7BG4sB_Gjv4MWQnd | 2026-12-coisas-que-motivam-o-tdah (meme) |
