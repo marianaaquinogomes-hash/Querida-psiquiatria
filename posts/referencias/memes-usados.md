@@ -67,7 +67,7 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 1gSQAyluQbdFjLmUqtvheCxVjXG8lr_A8 | 2026-12-frases-de-consultorio-tdah |
 | 1WUHDNAyVaW8UbK98Mj3bSGDybsB__vb8 | 2026-12-frases-de-consultorio-tdah |
 | 1BiHFIR6P5i8delbww9ZqmvrTuz-kMGLD | 2026-12-frases-de-consultorio-tdah |
-| 1xMv50WQI5dlwXf9tpFF4Etpgmjm7L7bR | 2026-12-frases-de-consultorio-tdah |
+| 118z75ZfI5G4j8FQ27CI-61DRzUhwJORC | 2026-12-frases-de-consultorio-tdah |
 | 12hDBORfxTcAOlWjyYOuIOrSThdwx5AO5 | 2026-12-frases-de-consultorio-tdah |
 | 1DzJWKLZ7BRGXJhOAkbeh6X6A50EnFnoA | 2026-12-frases-de-consultorio-tdah |
 | 1nCZwYEqF4GLqAOOkyv3yU_xgfiRF06JX | 2026-12-frases-de-consultorio-tdah |
