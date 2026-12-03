@@ -73,4 +73,9 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 1xwt7ja8FYwPR7Jyb7BG4sB_Gjv4MWQnd | 2026-12-coisas-que-motivam-o-tdah (meme) |
 | 1Vy7ARctqcmIZuz-i6nte-5josfgJhADn | 2026-12-voce-ta-diferente (meme) |
 | 1lYNouK8tO3cQCeBuhDOkcoow2_Zk2op3 | 2026-12-pov-bilhete-da-escola (meme) |
-| 1gdWWoEdMFffjkmdZrzM7SqofBSc070QO | 2026-12-voce-ta-tao-tranquila (meme) |
+| 1Op0VEL25xLPG__42-A6C3Iylzen6OJbR | figurinhas pacote 1 |
+| 1Qob-LQj5PpWolo41feJUjOGKb2O89eO_ | figurinhas pacote 1 |
+| 12iL5jLkKYNzUwQVdho7MmISvLdg1e-a1 | figurinhas pacote 1 |
+| 1cjy-Lz1pqH36th-6nh9n3EBrZnKnpuJy | figurinhas pacote 1 |
+| 1DkJ4O8yp6chJQCSPFRP2gzFD18bwwXbv | figurinhas pacote 1 |
+| 1aQxVU-hVvFRTd26UjzoEd16jXy3ofi6D | figurinhas pacote 1 |
