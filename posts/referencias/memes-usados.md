@@ -79,3 +79,9 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 1cjy-Lz1pqH36th-6nh9n3EBrZnKnpuJy | figurinhas pacote 1 |
 | 1DkJ4O8yp6chJQCSPFRP2gzFD18bwwXbv | figurinhas pacote 1 |
 | 1aQxVU-hVvFRTd26UjzoEd16jXy3ofi6D | figurinhas pacote 1 |
+| 1d6JapJx2eaOBV3jhnNVctMWvt-ND8EI9 | memes pacote 1 |
+| 1nDgA3dsGCC2LS3qqWBqDu1lkeiSx3nhR | memes pacote 1 |
+| 1WJLQ8tsRvdN6dC1zBFotnfww2CIRqSGr | memes pacote 1 |
+| 1YeyeTqrQ57y3URydWicL_GGNB9JN1EGm | memes pacote 1 |
+| 16-cqp0Nk-fTq9ALmueHcjSIzW1xd65gd | memes pacote 1 |
+| 1gdWWoEdMFffjkmdZrzM7SqofBSc070QO | memes pacote 1 |
