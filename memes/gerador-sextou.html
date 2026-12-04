@@ -71,7 +71,7 @@ canvas{width:min(100%,540px);height:auto;border-radius:12px;box-shadow:0 10px 30
     </div>
     <div><label for="rodape">Rodapé</label><input type="text" id="rodape" value="DRA MARIANA AQUINO | **PSIQUIATRIA INFANTIL**"></div>
     <div><label for="legenda">Legenda do post (Instagram)</label><textarea id="legenda" rows="6"></textarea></div>
-    <div class="btns"><button id="baixar">Baixar PNG</button><button class="claro" id="copiar">Copiar legenda</button></div>
+    <div class="btns"><button id="baixar">Baixar PNG</button><button class="claro" id="copiar">Copiar legenda</button><button class="claro" id="cprompt">Copiar prompt da imagem</button></div>
   </section>
   <section class="palco">
     <canvas id="c" width="1080" height="1350"></canvas>
@@ -82,358 +82,359 @@ canvas{width:min(100%,540px);height:auto;border-radius:12px;box-shadow:0 10px 30
 // ---------- Banco de legendas (título + complemento cursivo + sugestão de foto) ----------
 const BANCO=[
 [
-"Pedi pra calçar o tênis\nàs 7h.",
-"às 7h40 ele achou um pé",
-"cachorro deitado, ignorando tudo",
-"Se a manhã aí também é uma maratona, saiba: desatenção não é desobediência. Rotina visual e comandos curtos ajudam muito.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu ouvindo: ‘ele só presta\natenção no videogame’",
+"e explicando hiperfoco pela 9ª vez",
+"de óculos, segurando um controle de videogame com cara de professor paciente",
+"Prestar atenção no que ama não exclui TDAH. Hiperfoco é justamente parte do quadro.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "11/12/2026"
 ],
 [
-"Dever de casa:\n20 minutinhos.",
-"2 horas e um choro (meu)",
-"gatinho debruçado em cima de um caderno",
-"Quando a lição de casa vira batalha todo dia, vale investigar. Pode ter algo além da “preguiça”.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a mãe diz:\n‘ele não come nada’",
+"e a lancheira tem 3 biscoitos recheados",
+"olhando de canto para uma lancheira aberta cheia de biscoitos",
+"Seletividade alimentar existe e merece cuidado. E a lancheira conta muita coisa também. 😉\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "18/12/2026"
 ],
 [
-"Natal com a família:",
-"luz, barulho e abraço de tia",
-"bicho escondido embaixo da mesa de Natal",
-"Pode respeitar o limite da criança no Natal: canto calmo, pausas e menos abraço obrigatório. Feliz Natal! 🎄\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"‘Doutora,\no Natal desregulou tudo’",
+"e eu: o Natal desregula até adulto",
+"com gorro de Natal, cara cansada ao lado de uma árvore",
+"Luz, barulho e mudança de rotina pesam. Pausas e um cantinho calmo ajudam. Feliz Natal! 🎄\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "25/12/2026"
 ],
 [
-"Ano novo,",
-"mesma fila de espera",
-"bicho com chapéu de festa, cansado",
-"Que 2027 tenha mais acesso, mais acolhimento e menos julgamento. Feliz ano novo!\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"‘Esse ano vai ser\ndiferente, doutora!’",
+"e a lista de metas tem 34 itens",
+"com chapéu de festa segurando uma lista enorme",
+"Pra 2027: menos metas, mais constância. Feliz ano novo!\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "01/01/2027"
 ],
 [
-"Férias escolares:",
-"60 dias e zero rotina",
-"bicho no meio da bagunça",
-"Nas férias, manter horários de sono e refeições ajuda a evitar o caos total.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"‘Doutora, ele vai ficar\n2 meses sem rotina’",
+"e eu montando o plano de sobrevivência",
+"de óculos de sol, segurando uma prancheta de praia",
+"Nas férias, manter sono e refeições no horário já evita boa parte do caos.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "08/01/2027"
 ],
 [
-"Diagnóstico eu ainda\nnão tenho,",
-"mas o grupo da escola tem 3",
-"cachorro de óculos, cara de especialista",
-"Opinião todo mundo tem. Avaliação é com quem conhece o desenvolvimento infantil.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando o pai diz:\n‘eu também era assim’",
+"e eu já penso em dois prontuários",
+"escrevendo em duas pranchetas ao mesmo tempo, sobrancelha levantada",
+"TDAH tem forte componente genético. Muitos pais se descobrem na consulta do filho.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "15/01/2027"
 ],
 [
-"Mudou a rotina\nno fim de semana,",
-"a segunda cobrou com juros",
-"bicho jogado no sofá, exausto",
-"Previsibilidade acalma. Pequenos ajustes no fim de semana fazem diferença na segunda.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu explicando a\nimportância do sono",
+"e ele dorme meia-noite no tablet",
+"bocejando com olheiras, tablet brilhando ao lado",
+"Sono regula humor, atenção e comportamento. Desligar telas 1 hora antes de dormir ajuda.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "22/01/2027"
 ],
 [
-"“É só tirar o celular”,\ndisse quem nunca",
-"passou uma tarde aqui em casa",
-"animal com expressão de julgamento",
-"Tela importa, sim. Mas raramente é a resposta para tudo. Cada criança tem sua história.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando dizem:\n‘é só falta de limite’",
+"e eu respiro fundo em 4 tempos",
+"de olhos fechados, respirando fundo, mãozinhas no peito",
+"Limite importa, mas nem toda dificuldade é falta de limite. Avaliação faz diferença.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "29/01/2027"
 ],
 [
-"Volta às aulas:",
-"mochila pronta, coração na mão",
-"filhote com mochila nas costas",
-"Apresentar a escola antes, conversar com a professora e mostrar fotos ajudam na adaptação.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"‘Vou mandar o\nlaudo pra escola’",
+"e a escola pede outro formulário",
+"no meio de uma pilha de formulários, com mochila",
+"Volta às aulas: conversar com a escola antes do primeiro dia faz toda a diferença.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "05/02/2027"
 ],
 [
-"Festa de aniversário\ncom criança sensível:",
-"eu comi a coxinha no carro",
-"filhote escondido embaixo da coberta",
-"Sensibilidade a barulho e luz é real, e tem manejo. Fone abafador e “plano de fuga” valem ouro.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a família chega\ncom ‘urgência’ da escola",
+"e 3 diagnósticos do Google",
+"olhando um papel gigante cheio de abas do Google",
+"O Google não conhece seu filho. Traga as dúvidas que a gente investiga com calma.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "12/02/2027"
 ],
 [
-"Na minha época\nnão tinha isso,",
-"tinha, só não tinha nome",
-"coruja olhando de lado",
-"Muitos adultos de hoje foram as crianças “impossíveis” de ontem. Nome ajuda a cuidar.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu ouvindo:\n‘pesquisei no TikTok’",
+"e preparando minha cara de paisagem",
+"com sorriso congelado e olhar parado, segurando a caneta",
+"Nem todo vídeo viral é ciência. Na dúvida, pergunta na consulta.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "19/02/2027"
 ],
 [
-"Meu currículo agora:\nTO, fono e advogada,",
-"tudo pelo YouTube",
-"cachorro de gravata na frente do notebook",
-"Pais atípicos viram especialistas na marra. Vocês não precisam saber tudo sozinhos.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a vó diz: ‘no meu\ntempo era no chinelo’",
+"e eu anotando na anamnese",
+"anotando concentrado numa prancheta, olhar sério por cima dos óculos",
+"Violência não educa. Educação respeitosa não é falta de firmeza.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "26/02/2027"
 ],
 [
-"Cardápio aprovado\npela criança:",
-"arroz, batata e esperança",
-"porquinho-da-índia comendo uma única folha",
-"Seletividade alimentar vai além da “frescura”. Se o cardápio está muito restrito, vale avaliar.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a consulta acaba e\na mãe diz: ‘só mais uma coisinha’",
+"e a coisinha tem 4 tópicos",
+"olhando para o relógio na parede, sorriso resignado",
+"Dica: anote as dúvidas antes da consulta. Assim nenhuma “coisinha” fica pra trás.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "05/03/2027"
 ],
 [
-"Terapia, fono, TO,\nnatação e psicopedagoga:",
-"sou motorista de app sem cobrar",
-"bicho sentado no banco do carro",
-"À mãe e ao pai motoristas da agenda terapêutica: a gente vê vocês. ❤️\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu explicando que\nremédio não é mágica",
+"e perguntam se até segunda resolve",
+"segurando uma varinha mágica com cara de ‘não funciona assim’",
+"Medicação, quando indicada, é uma parte do tratamento. Rotina, terapia e escola são as outras.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "12/03/2027"
 ],
 [
-"Comemorei o\n“bom dia” dele hoje",
-"como se fosse gol de Copa",
-"bicho pulando de felicidade",
-"Cada pequena conquista é enorme. Comemore todas.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando dizem:\n‘ele é muito novo pra isso’",
+"e ele já sofre há 3 anos",
+"olhar empático, mãozinha sobre um coração de pelúcia",
+"Sofrimento não tem idade mínima. Quanto antes o cuidado, melhor.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "19/03/2027"
 ],
 [
-"Ele não para quieto\nnem um segundo,",
-"eu não sento faz 6 anos",
-"esquilo no meio de um pulo",
-"Agitação que atrapalha a vida em casa e na escola merece um olhar cuidadoso.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu ouvindo:\n‘ele é preguiçoso’",
+"e vendo uma criança exausta de tentar",
+"olhar terno, ao lado de uma pilha alta de cadernos",
+"Muitas vezes a “preguiça” é uma criança que tenta muito e não consegue. Vale investigar.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "26/03/2027"
 ],
 [
-"“Mas ele não tem\ncara de autista.”",
-"autismo não tem cara",
-"cachorro sério olhando para a câmera",
-"2 de abril, Dia Mundial de Conscientização do Autismo. O espectro é amplo e cada criança é única. 💙\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando dizem: ‘mas ele\nnão tem cara de autista’",
+"e eu: autismo não tem cara",
+"sério e gentil, com laço azul no peito",
+"2 de abril, Dia Mundial de Conscientização do Autismo. O espectro é amplo e cada criança é única. 💙\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "02/04/2027"
 ],
 [
-"A reunião na escola\nfoi ótima,",
-"só expliquei o laudo 4 vezes",
-"alpaca com cara de paciência",
-"Escola e família no mesmo time fazem toda a diferença. A gente pode ajudar nessa ponte.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando os pais chegam\ncom uma pasta de exames",
+"e eu só queria saber se ele dorme",
+"segurando uma pasta enorme e transbordando de papéis",
+"Na psiquiatria infantil, a conversa e a história da criança são o exame mais importante.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "09/04/2027"
 ],
 [
-"“Isso é fase”,\ndisseram em 2021.",
-"a fase segue firme e forte",
-"tartaruga andando bem devagar",
-"Se a “fase” já dura anos e traz sofrimento, confie no seu olhar e procure avaliação.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a mãe pede\num ‘remedinho natural’",
+"e eu receito rotina, sono e brincar",
+"entregando uma receita escrita ‘brincar’ com um sorriso",
+"Rotina, sono e brincadeira são parte do tratamento, e não custam nada.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "16/04/2027"
 ],
 [
-"Sobrevivemos\na mais uma semana,",
-"sextou com amor (e café)",
-"bicho dormindo de barriga pra cima",
-"Sextou! Que o fim de semana tenha descanso pra todo mundo, inclusive pra você.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu explicando: ‘tela antes\nde dormir atrapalha’",
+"e o pai respondendo do celular",
+"de braços cruzados, olhando por cima dos óculos",
+"Criança aprende com o exemplo. Combinados de tela valem para a família toda.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "23/04/2027"
 ],
 [
-"Hora de dormir: 20h.",
-"hora que dormiu: segredo de Estado",
-"coruja de olhos arregalados",
-"Dificuldade para dormir é muito comum em crianças com TDAH e autismo. E sono também se trata.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando dizem:\n‘menina não tem TDAH’",
+"e eu com 12 meninas na agenda",
+"apontando para uma agenda cheia de nomes com corações",
+"Em meninas o TDAH costuma ser mais desatento e silencioso, e muitas vezes passa despercebido.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "30/04/2027"
 ],
 [
-"Mãe atípica\nnão tira férias,",
-"tira cópia do laudo",
-"lontra segurando uma pedrinha",
-"Quem cuida também precisa de cuidado. Feliz Dia das Mães! 💐\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando vejo as mães\nna sala de espera",
+"e queria cuidar delas também",
+"oferecendo uma xícara de chá com coração",
+"Quem cuida também precisa de cuidado. Feliz Dia das Mães! 💐\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "07/05/2027"
 ],
 [
-"A etiqueta da blusa\nincomodou.",
-"roupa nova direto pra doação",
-"gato enrolado num pano",
-"Para algumas crianças a costura incomoda de verdade. Não é manha: é processamento sensorial.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando perguntam:\n‘mas é autismo leve, né?’",
+"e eu: leve pra quem?",
+"com sobrancelha levantada e mãozinha no queixo",
+"Nível de suporte não mede o esforço da criança, nem o da família.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "14/05/2027"
 ],
 [
-"Perguntei como foi\na escola.",
-"“normal”. Fim do relatório",
-"gato com cara séria",
-"Dica: troque o “como foi?” por perguntas concretas, como “com quem você brincou no recreio?”.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu ouvindo: ‘ele é\ntímido, puxou o pai’",
+"e o pai concordando sem olhar pra ninguém",
+"espiando de lado com um sorrisinho cúmplice",
+"Timidez é traço. Quando ela impede de viver, pode ser ansiedade, e tem tratamento.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "21/05/2027"
 ],
 [
-"O plano aprovou\na terapia.",
-"só falta a vaga (em 2028)",
-"bicho olhando pela janela, esperando",
-"A espera é longa e cansa. Enquanto isso, orientação aos pais já é tratamento.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a escola pede\num laudo ‘até sexta’",
+"e a avaliação leva mais que uma semana",
+"segurando uma ampulheta com cara de paciência",
+"Avaliação cuidadosa leva tempo. Laudo apressado não ajuda ninguém.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "28/05/2027"
 ],
 [
-"“Mãe, cadê meu…?”",
-"está na sua mão, filho",
-"cachorro com o brinquedo na boca",
-"Esquecer e perder coisas o tempo todo pode ser um sinal de desatenção, e tem estratégia pra isso.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a família já chega\ncom o ‘laudo’ do chatbot",
+"e eu peço pra começar do começo",
+"olhando um notebook com cara de desconfiança",
+"Tecnologia ajuda a organizar dúvidas, mas diagnóstico é clínico.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "04/06/2027"
 ],
 [
-"Tia no almoço:\n“falta é um chinelo”.",
-"falta é a senhora ler um artigo",
-"gato revirando os olhos",
-"Julgamento não é diagnóstico. E violência não educa.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a criança entra\nno consultório",
+"e vai direto pros brinquedos",
+"sorrindo, cercado de brinquedos coloridos no tapete",
+"Brincar é a língua da criança. Muito da avaliação acontece no tapete.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "11/06/2027"
 ],
 [
-"Pedi pra guardar\nos brinquedos.",
-"ele guardou um. Com esforço",
-"filhote segurando um único brinquedo",
-"Tarefas grandes demais travam. Dividir em passos pequenos ajuda (e muito).\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a mãe fala:\n‘ele só faz birra comigo’",
+"porque com você ele se sente seguro",
+"abraçando um coração de pelúcia, olhar doce",
+"Desabar com a mãe é sinal de confiança. Mas a mãe também precisa de colo.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "18/06/2027"
 ],
 [
-"Viagem de 2 horas:",
-"47 “já chegou?” e um enjoo",
-"cachorro com a cabeça para fora da janela",
-"Antecipar a viagem, levar atividades e prever paradas deixa tudo mais leve.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu ouvindo:\n‘já tentamos de tudo’",
+"e o ‘tudo’ durou duas semanas",
+"segurando um calendário com só dois dias marcados",
+"Mudança de comportamento pede consistência. Mantenha a estratégia por algumas semanas antes de desistir.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "25/06/2027"
 ],
 [
-"Trocaram a professora\nno meio do ano.",
-"agora o ano é outro",
-"bicho com cara de susto",
-"Mudanças pegam algumas crianças de jeito. Avisar antes e conversar sobre isso ajuda.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando os pais discordam\nna frente da criança",
+"e ela me olha pedindo socorro",
+"com olhinhos arregalados entre duas almofadas",
+"Combinem as regras antes, a sós. Para a criança, previsibilidade é segurança.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "02/07/2027"
 ],
 [
-"Ele sabe tudo\nde dinossauro,",
-"mas a prova não perguntou",
-"bicho com ar de sábio",
-"Interesses intensos são uma porta de entrada. Dá pra usar a favor do aprendizado.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando dizem: ‘ele é\nagitado por causa do açúcar’",
+"e a ciência pedindo pra conversar",
+"segurando um livro grosso de ciência, sorriso paciente",
+"Açúcar não causa TDAH. Alimentação saudável importa, mas por outros motivos.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "09/07/2027"
 ],
 [
-"Hora do banho:",
-"negociação digna de ONU",
-"gato molhado e indignado",
-"Rotina de autocuidado pode ser um desafio sensorial. Paciência e previsibilidade ajudam.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu explicando\nrotina visual",
+"e a família faz uma planilha de 47 colunas",
+"olhando uma planilha gigante no computador, assustado",
+"Rotina visual boa é simples: poucas figuras, poucos passos, sempre no mesmo lugar.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "16/07/2027"
 ],
 [
-"Lendo sobre TDAH\nàs 2h da manhã",
-"e acordando às 6h com ele",
-"guaxinim acordado de madrugada",
-"Informação ajuda, mas o Google não conhece seu filho. Traga suas dúvidas para a consulta.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando o pai pergunta:\n‘doutora, isso tem cura?’",
+"e eu puxo a cadeira pra explicar",
+"puxando uma cadeira com expressão acolhedora",
+"Muitos quadros não “passam”, mas podem ser muito bem tratados. Com qualidade de vida.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "23/07/2027"
 ],
 [
-"Fiz o prato colorido\nque a nutri pediu.",
-"ele comeu a parte bege",
-"hamster com cara de desconfiança",
-"Novos alimentos precisam de muitas exposições, sem pressão. Um passo de cada vez.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a mãe diz:\n‘acho que é culpa minha’",
+"e eu desmontando essa culpa",
+"segurando a mão de outro carneirinho, olhar carinhoso",
+"Não é culpa sua. Buscar ajuda é um ato de amor.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "30/07/2027"
 ],
 [
-"Pai também cuida,\npai também cansa,",
-"pai também chora no banho",
-"cachorro grande abraçado num filhote",
-"Feliz Dia dos Pais a todos os pais presentes e cansados! 💙\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando o pai vem\nna consulta e anota tudo",
+"e eu quero dar um troféu",
+"segurando um troféu dourado, sorridente",
+"Pai presente faz toda a diferença. Feliz Dia dos Pais! 💙\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "06/08/2027"
 ],
 [
-"“Você é muito\nsuperprotetora.”",
-"sou é bem informada, obrigada",
-"gata cuidando do filhote",
-"Mãe que conhece o filho e busca ajuda não é exagerada. É atenta.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando dizem: ‘criança\nnão tem depressão’",
+"e a minha agenda discorda",
+"apontando para uma agenda, cara séria e gentil",
+"Depressão infantil existe e pode aparecer como irritabilidade. Fique atenta.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "13/08/2027"
 ],
 [
-"Fez a tarefa\nem 5 minutos.",
-"a outra metade sumiu da mochila",
-"cachorro com cara de culpado",
-"Organização é uma habilidade que se ensina. Checklist na mochila salva vidas.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu ouvindo: ‘ele só não\ngosta de escrever’",
+"e a letra dele pedindo avaliação",
+"olhando um caderno com letras tortas, lupa na mão",
+"Dificuldade persistente em escrever ou ler pode ter causa. Vale investigar.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "20/08/2027"
 ],
 [
-"No restaurante, ele\nexplicou o metrô inteiro.",
-"agora eu também sei",
-"cachorro prestando atenção",
-"Quando ele compartilha o que ama, está se conectando com você. ❤️\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando perguntam se o\nremédio ‘vai mudar ele’",
+"e eu: ele continua ele, só mais leve",
+"sorrindo tranquilo segurando um balão de coração",
+"O tratamento certo não apaga a personalidade. Ajuda a criança a ser quem ela é.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "27/08/2027"
 ],
 [
-"Domingo à noite:",
-"a segunda já chegou na barriga",
-"gatinho embaixo da coberta",
-"Dor de barriga antes da escola pode ser ansiedade. Vale prestar atenção.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a criança me corrige\nsobre dinossauros",
+"e ela está certa",
+"olhando um livro de dinossauros com cara de surpresa",
+"Interesses intensos são porta de entrada. E eu aprendo muito nas consultas. 🦕\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "03/09/2027"
 ],
 [
-"Visita surpresa\nem casa:",
-"ninguém avisou a rotina",
-"bicho espiando atrás da porta",
-"Para muitas crianças, surpresa não é presente. Antecipar evita crises.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a vó jura: ‘na\nminha casa ele não tem nada’",
+"e na casa da vó não tem regra",
+"com sorrisinho de canto segurando um pote de biscoito",
+"Vó tem passe livre. Mas combinar o básico ajuda todo mundo. 💕\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "10/09/2027"
 ],
 [
-"Laudo, relatório,\nreunião e formulário:",
-"meu sobrenome agora é Protocolo",
-"cachorro com uma pasta de documentos",
-"A burocracia cansa. Pode contar com relatórios claros para escola e terapias.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu explicando que o\ntratamento é em equipe",
+"e a família tenta agendar tudo na terça",
+"olhando uma agenda lotada só num dia, cara de espanto",
+"Psiquiatria, terapia, escola e família no mesmo time. Organizar a semana faz parte.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "17/09/2027"
 ],
 [
-"Ele dormiu na\nprimeira tentativa.",
-"fiquei com medo, confesso",
-"gato desconfiado",
-"Às vezes o dia bom chega. Aproveite sem culpa. 😄\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando dizem:\n‘é só deixar ele crescer’",
+"e o tempo passando sem ajuda",
+"olhando um relógio de parede com olhar preocupado",
+"Esperar sem acompanhamento custa caro. Avaliar não é rotular.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "24/09/2027"
 ],
 [
-"“Criança não tem\nansiedade.”",
-"tem sim, só não sabe o nome",
-"bicho escondido atrás de uma almofada",
-"Ansiedade infantil existe e aparece como dor de barriga, choro e irritação. Tem tratamento.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a mãe manda\num áudio de 7 minutos",
+"e é só o resumo da semana",
+"com fones de ouvido e celular, olhos arregalados",
+"Mães, o áudio é bem-vindo! Mas a consulta é o melhor lugar pra gente conversar com calma. 😄\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "01/10/2027"
 ],
 [
-"Dia das crianças:",
-"brinquedo ignorado, caixa amada",
-"gato dentro de uma caixa de papelão",
-"O melhor presente costuma ser tempo junto. Feliz Dia das Crianças! 🎈\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"‘Doutora,\nque presente eu dou?’",
+"e eu: tempo junto, sem tela",
+"sentado no tapete brincando de blocos coloridos",
+"O melhor presente é tempo de qualidade. Feliz Dia das Crianças! 🎈\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "08/10/2027"
 ],
 [
-"A bateria do\ntablet acabou.",
-"o mundo acabou junto",
-"bicho deitado de forma dramática",
-"Avisar antes que o tempo está acabando ajuda na transição. Timer visual funciona!\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu ouvindo: ‘ele não\npara quieto nem dormindo’",
+"e a mãe não dorme faz anos",
+"com olheiras enormes segurando uma caneca de café",
+"Quando a criança não dorme, a família toda adoece junto. Sono tem tratamento.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "15/10/2027"
 ],
 [
-"Tentei sair\n5 minutos mais cedo.",
-"ele lembrou da cartolina",
-"bicho correndo",
-"Planejamento com antecedência (e um quadro na geladeira) poupa muito estresse.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando dizem:\n‘ele entende, só não quer’",
+"e eu explicando funções executivas",
+"apontando para um quadro com desenho de cérebro",
+"Saber o que fazer é diferente de conseguir fazer. Isso tem nome: funções executivas.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "22/10/2027"
 ],
 [
-"Pediram uma reunião\n“rapidinha” na escola.",
-"nunca é rapidinha",
-"gato desconfiado olhando de lado",
-"Leve anotações e as dúvidas por escrito. Reunião produtiva é reunião preparada.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando o tio diz: ‘TDAH\né invenção da indústria’",
+"e eu tomando meu café em silêncio",
+"tomando café de uma caneca com coração, olhar sereno",
+"TDAH é um dos transtornos mais estudados da infância. Informação de qualidade importa.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "29/10/2027"
 ],
 [
-"Minha meta pra hoje:",
-"zero gritos (meus e dele)",
-"bicho de olhos fechados, meditando",
-"Regulação começa no adulto. E tudo bem não conseguir sempre.\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Eu explicando que\ncada criança é única",
+"e a família comparando com o primo",
+"segurando duas fotos diferentes com cara de ‘sério?’",
+"Comparação não ajuda ninguém. Cada criança tem o seu tempo e o seu jeito.\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "05/11/2027"
 ],
 [
-"Ninguém viu\nesse progresso,",
-"mas eu chorei no carro",
-"bicho com cara de emocionado",
-"Tem conquista que só quem acompanha de perto percebe. A gente vê. ❤️\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"Quando a criança diz:\n‘tia, você é legal’",
+"e eu ganho a semana",
+"sorrindo emocionado segurando um desenho de criança",
+"Tem coisa que nenhum diploma ensina. Obrigada pela confiança. ❤️\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "12/11/2027"
 ],
 [
-"Sextou, e o plano\nde hoje é ambicioso:",
-"eu, ele e o sofá",
-"dois bichos deitados juntinhos",
-"Às vezes o melhor programa é não ter programa. Bom fim de semana!\n\nVocê não está sozinha(o). 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
+"‘Doutora,\nbom fim de semana!’",
+"e eu ainda pensando nos pacientes",
+"deitado no sofá com mantinha, olhando o teto pensativo",
+"Sextou! Bom descanso pra vocês. Eu sigo torcendo por cada um. 💕\n\nMarca aqui quem precisa ver isso. 💕\n\n#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou",
 "19/11/2027"
 ]
 ];
+const PROMPT="Ilustração 3D fofa, estilo pelúcia realista, de um carneirinho marrom de lã cacheada usando óculos redondos de armação tartaruga, {cena}, sentado numa mesa de consultório infantil aconchegante em tons de rosa claro, com estante de livros, abajur aceso, plantinha, ursinho de pelúcia e quadro de arco-íris ao fundo, luz suave e quente, fundo levemente desfocado, proporção 1:1, sem nenhum texto.";
 const PAL={
-  rosa:{a:'#f4cbc4',b:'#f0bfb6',tit:'#431F2B',cur:'#a35a76',linha:'#cbd6c9',cor:'#b86d80',b1:'#f7f2ef',b2:'#c9d3c7',rod:'#5a2a3a'},
+  rosa:{a:'#f4cbc4',b:'#f0bfb6',tit:'#431F2B',cur:'#a35a76',linha:'#b5e3d3',cor:'#b86d80',b1:'#f7f2ef',b2:'#c9d3c7',rod:'#5a2a3a'},
   salvia:{a:'#dde5dc',b:'#cfdace',tit:'#431F2B',cur:'#8a4d63',linha:'#F6C7BF',cor:'#b86d80',b1:'#FDFFFA',b2:'#F6C7BF',rod:'#431F2B'},
   off:{a:'#FDFFFA',b:'#f3f2ec',tit:'#431F2B',cur:'#a35a76',linha:'#D3DDD2',cor:'#e8a8a0',b1:'#D3DDD2',b2:'#F6C7BF',rod:'#431F2B'}
 };
@@ -443,7 +444,7 @@ let foto=null,idx=0;
 const SERIF="'Fraunces',Georgia,serif",CUR="'Sacramento',cursive",SANS="'Nunito Sans',sans-serif";
 
 function carregar(i){idx=(i+BANCO.length)%BANCO.length;const[a,b,c,lg,dt]=BANCO[idx];$('legenda').value=lg||'';
-  $('banco').value=idx;$('t1').value=a;$('t2').value=b;$('ideia').textContent=(dt?'📅 Sexta '+dt+' · ':'')+'💡 Ideia de foto: '+c;desenhar();}
+  $('banco').value=idx;$('t1').value=a;$('t2').value=b;$('ideia').textContent=(dt?'📅 Sexta '+dt+' · ':'')+'🐑 Cena do carneirinho: '+c;desenhar();}
 
 function linhas(txt,font,maxW){ctx.font=font;const out=[];
   txt.split('\n').forEach(p=>{let l='';p.split(' ').forEach(w=>{const t=l?l+' '+w:w;if(ctx.measureText(t).width>maxW&&l){out.push(l);l=w;}else l=t;});out.push(l);});return out;}
@@ -465,8 +466,12 @@ function desenhar(){
   let y=ytop+s+(L.length-1)*s*1.13;
   // cursiva
   const t2=$('t2').value.trim();
-  if(t2){let c=104,C;do{C=linhas(t2,`${c}px ${CUR}`,860);c-=2;}while((C.length>1&&c>74)||(C.length*c*.95>200&&c>60));c+=2;
-    if(C.length>1){c=92;C=linhas(t2,`${c}px ${CUR}`,860);}
+  if(t2){let c=104,C=[t2];
+    while(c>82){ctx.font=`${c}px ${CUR}`;if(ctx.measureText(t2).width<=900)break;c-=2;}
+    ctx.font=`${c}px ${CUR}`;
+    if(ctx.measureText(t2).width>900){c=88;ctx.font=`${c}px ${CUR}`;const w=t2.split(' ');let best=null;
+      for(let i=1;i<w.length;i++){const l1=w.slice(0,i).join(' '),l2=w.slice(i).join(' '),m=Math.max(ctx.measureText(l1).width,ctx.measureText(l2).width);if(!best||m<best[0])best=[m,[l1,l2]];}
+      C=best?best[1]:[t2];while(best&&best[0]>920&&c>60){c-=2;ctx.font=`${c}px ${CUR}`;best[0]=Math.max(...C.map(l=>ctx.measureText(l).width));}}
     ctx.font=`${c}px ${CUR}`;ctx.fillStyle=P.cur;C.forEach((l,i)=>ctx.fillText(l,W/2,y+c*.95+i*c*.85));y+=c*.95+(C.length-1)*c*.85+c*.28;}
   // linhazinha
   ctx.strokeStyle=P.linha;ctx.lineWidth=5;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(402,y+42);ctx.lineTo(678,y+42);ctx.stroke();
@@ -509,6 +514,7 @@ $('banco').onchange=e=>carregar(+e.target.value);
 $('anterior').onclick=()=>carregar(idx-1);$('proximo').onclick=()=>carregar(idx+1);$('aleatorio').onclick=()=>carregar(Math.floor(Math.random()*BANCO.length));
 ['t1','t2','zoom','px','py','fundo','enfeite','rodape'].forEach(id=>$(id).addEventListener('input',desenhar));
 $('copiar').onclick=()=>{navigator.clipboard.writeText($('legenda').value);$('copiar').textContent='Copiada ✓';setTimeout(()=>$('copiar').textContent='Copiar legenda',1500);};
+$('cprompt').onclick=()=>{navigator.clipboard.writeText(PROMPT.replace('{cena}',BANCO[idx][2]));$('cprompt').textContent='Copiado ✓';setTimeout(()=>$('cprompt').textContent='Copiar prompt da imagem',1500);};
 $('baixar').onclick=()=>{const a=document.createElement('a');a.download=`sextou-${String(idx+1).padStart(2,'0')}.png`;a.href=cv.toDataURL('image/png');a.click();};
 Promise.all([document.fonts.load(`700 60px Fraunces`),document.fonts.load(`60px Sacramento`),document.fonts.load(`400 20px "Nunito Sans"`),document.fonts.load(`800 20px "Nunito Sans"`)]).finally(()=>carregar(0));
 </script>

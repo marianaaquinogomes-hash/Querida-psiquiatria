@@ -1,405 +1,411 @@
 # Sextou · 50 memes para o @queridapsiquiatria
 
-Um post por sexta-feira, de 11/12/2026 a 19/11/2027. Abra `gerador-sextou.html`, escolha o número, coloque a foto e baixe o PNG. A legenda do post já vem pronta no gerador.
+Tom: a visão da doutora no consultório. Primeiro a frase que ela escuta ou explica, depois a reação irônica em letra cursiva, começando com “e…”. Um post por sexta, de 11/12/2026 a 19/11/2027.
 
-Hashtags sugeridas (já incluídas nas legendas): #psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou
+## Prompt-base do carneirinho
+
+Troque **{cena}** pela cena de cada meme (o botão “Copiar prompt da imagem” do gerador já faz isso):
+
+> Ilustração 3D fofa, estilo pelúcia realista, de um carneirinho marrom de lã cacheada usando óculos redondos de armação tartaruga, {cena}, sentado numa mesa de consultório infantil aconchegante em tons de rosa claro, com estante de livros, abajur aceso, plantinha, ursinho de pelúcia e quadro de arco-íris ao fundo, luz suave e quente, fundo levemente desfocado, proporção 1:1, sem nenhum texto.
+
+Hashtags (já incluídas nas legendas): #psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou
 
 ## 01 · sexta 11/12/2026
 
-**Pedi pra calçar o tênis às 7h.**  
-*às 7h40 ele achou um pé*
+**Eu ouvindo: ‘ele só presta atenção no videogame’**  
+*e explicando hiperfoco pela 9ª vez*
 
-- Foto: cachorro deitado, ignorando tudo
-- Legenda: Se a manhã aí também é uma maratona, saiba: desatenção não é desobediência. Rotina visual e comandos curtos ajudam muito.
+- Cena: carneirinho de óculos, segurando um controle de videogame com cara de professor paciente
+- Legenda: Prestar atenção no que ama não exclui TDAH. Hiperfoco é justamente parte do quadro.
 
 ## 02 · sexta 18/12/2026
 
-**Dever de casa: 20 minutinhos.**  
-*2 horas e um choro (meu)*
+**Quando a mãe diz: ‘ele não come nada’**  
+*e a lancheira tem 3 biscoitos recheados*
 
-- Foto: gatinho debruçado em cima de um caderno
-- Legenda: Quando a lição de casa vira batalha todo dia, vale investigar. Pode ter algo além da “preguiça”.
+- Cena: carneirinho olhando de canto para uma lancheira aberta cheia de biscoitos
+- Legenda: Seletividade alimentar existe e merece cuidado. E a lancheira conta muita coisa também. 😉
 
 ## 03 · sexta 25/12/2026
 
-**Natal com a família:**  
-*luz, barulho e abraço de tia*
+**‘Doutora, o Natal desregulou tudo’**  
+*e eu: o Natal desregula até adulto*
 
-- Foto: bicho escondido embaixo da mesa de Natal
-- Legenda: Pode respeitar o limite da criança no Natal: canto calmo, pausas e menos abraço obrigatório. Feliz Natal! 🎄
+- Cena: carneirinho com gorro de Natal, cara cansada ao lado de uma árvore
+- Legenda: Luz, barulho e mudança de rotina pesam. Pausas e um cantinho calmo ajudam. Feliz Natal! 🎄
 
 ## 04 · sexta 01/01/2027
 
-**Ano novo,**  
-*mesma fila de espera*
+**‘Esse ano vai ser diferente, doutora!’**  
+*e a lista de metas tem 34 itens*
 
-- Foto: bicho com chapéu de festa, cansado
-- Legenda: Que 2027 tenha mais acesso, mais acolhimento e menos julgamento. Feliz ano novo!
+- Cena: carneirinho com chapéu de festa segurando uma lista enorme
+- Legenda: Pra 2027: menos metas, mais constância. Feliz ano novo!
 
 ## 05 · sexta 08/01/2027
 
-**Férias escolares:**  
-*60 dias e zero rotina*
+**‘Doutora, ele vai ficar 2 meses sem rotina’**  
+*e eu montando o plano de sobrevivência*
 
-- Foto: bicho no meio da bagunça
-- Legenda: Nas férias, manter horários de sono e refeições ajuda a evitar o caos total.
+- Cena: carneirinho de óculos de sol, segurando uma prancheta de praia
+- Legenda: Nas férias, manter sono e refeições no horário já evita boa parte do caos.
 
 ## 06 · sexta 15/01/2027
 
-**Diagnóstico eu ainda não tenho,**  
-*mas o grupo da escola tem 3*
+**Quando o pai diz: ‘eu também era assim’**  
+*e eu já penso em dois prontuários*
 
-- Foto: cachorro de óculos, cara de especialista
-- Legenda: Opinião todo mundo tem. Avaliação é com quem conhece o desenvolvimento infantil.
+- Cena: carneirinho escrevendo em duas pranchetas ao mesmo tempo, sobrancelha levantada
+- Legenda: TDAH tem forte componente genético. Muitos pais se descobrem na consulta do filho.
 
 ## 07 · sexta 22/01/2027
 
-**Mudou a rotina no fim de semana,**  
-*a segunda cobrou com juros*
+**Eu explicando a importância do sono**  
+*e ele dorme meia-noite no tablet*
 
-- Foto: bicho jogado no sofá, exausto
-- Legenda: Previsibilidade acalma. Pequenos ajustes no fim de semana fazem diferença na segunda.
+- Cena: carneirinho bocejando com olheiras, tablet brilhando ao lado
+- Legenda: Sono regula humor, atenção e comportamento. Desligar telas 1 hora antes de dormir ajuda.
 
 ## 08 · sexta 29/01/2027
 
-**“É só tirar o celular”, disse quem nunca**  
-*passou uma tarde aqui em casa*
+**Quando dizem: ‘é só falta de limite’**  
+*e eu respiro fundo em 4 tempos*
 
-- Foto: animal com expressão de julgamento
-- Legenda: Tela importa, sim. Mas raramente é a resposta para tudo. Cada criança tem sua história.
+- Cena: carneirinho de olhos fechados, respirando fundo, mãozinhas no peito
+- Legenda: Limite importa, mas nem toda dificuldade é falta de limite. Avaliação faz diferença.
 
 ## 09 · sexta 05/02/2027
 
-**Volta às aulas:**  
-*mochila pronta, coração na mão*
+**‘Vou mandar o laudo pra escola’**  
+*e a escola pede outro formulário*
 
-- Foto: filhote com mochila nas costas
-- Legenda: Apresentar a escola antes, conversar com a professora e mostrar fotos ajudam na adaptação.
+- Cena: carneirinho no meio de uma pilha de formulários, com mochila
+- Legenda: Volta às aulas: conversar com a escola antes do primeiro dia faz toda a diferença.
 
 ## 10 · sexta 12/02/2027
 
-**Festa de aniversário com criança sensível:**  
-*eu comi a coxinha no carro*
+**Quando a família chega com ‘urgência’ da escola**  
+*e 3 diagnósticos do Google*
 
-- Foto: filhote escondido embaixo da coberta
-- Legenda: Sensibilidade a barulho e luz é real, e tem manejo. Fone abafador e “plano de fuga” valem ouro.
+- Cena: carneirinho olhando um papel gigante cheio de abas do Google
+- Legenda: O Google não conhece seu filho. Traga as dúvidas que a gente investiga com calma.
 
 ## 11 · sexta 19/02/2027
 
-**Na minha época não tinha isso,**  
-*tinha, só não tinha nome*
+**Eu ouvindo: ‘pesquisei no TikTok’**  
+*e preparando minha cara de paisagem*
 
-- Foto: coruja olhando de lado
-- Legenda: Muitos adultos de hoje foram as crianças “impossíveis” de ontem. Nome ajuda a cuidar.
+- Cena: carneirinho com sorriso congelado e olhar parado, segurando a caneta
+- Legenda: Nem todo vídeo viral é ciência. Na dúvida, pergunta na consulta.
 
 ## 12 · sexta 26/02/2027
 
-**Meu currículo agora: TO, fono e advogada,**  
-*tudo pelo YouTube*
+**Quando a vó diz: ‘no meu tempo era no chinelo’**  
+*e eu anotando na anamnese*
 
-- Foto: cachorro de gravata na frente do notebook
-- Legenda: Pais atípicos viram especialistas na marra. Vocês não precisam saber tudo sozinhos.
+- Cena: carneirinho anotando concentrado numa prancheta, olhar sério por cima dos óculos
+- Legenda: Violência não educa. Educação respeitosa não é falta de firmeza.
 
 ## 13 · sexta 05/03/2027
 
-**Cardápio aprovado pela criança:**  
-*arroz, batata e esperança*
+**Quando a consulta acaba e a mãe diz: ‘só mais uma coisinha’**  
+*e a coisinha tem 4 tópicos*
 
-- Foto: porquinho-da-índia comendo uma única folha
-- Legenda: Seletividade alimentar vai além da “frescura”. Se o cardápio está muito restrito, vale avaliar.
+- Cena: carneirinho olhando para o relógio na parede, sorriso resignado
+- Legenda: Dica: anote as dúvidas antes da consulta. Assim nenhuma “coisinha” fica pra trás.
 
 ## 14 · sexta 12/03/2027
 
-**Terapia, fono, TO, natação e psicopedagoga:**  
-*sou motorista de app sem cobrar*
+**Eu explicando que remédio não é mágica**  
+*e perguntam se até segunda resolve*
 
-- Foto: bicho sentado no banco do carro
-- Legenda: À mãe e ao pai motoristas da agenda terapêutica: a gente vê vocês. ❤️
+- Cena: carneirinho segurando uma varinha mágica com cara de ‘não funciona assim’
+- Legenda: Medicação, quando indicada, é uma parte do tratamento. Rotina, terapia e escola são as outras.
 
 ## 15 · sexta 19/03/2027
 
-**Comemorei o “bom dia” dele hoje**  
-*como se fosse gol de Copa*
+**Quando dizem: ‘ele é muito novo pra isso’**  
+*e ele já sofre há 3 anos*
 
-- Foto: bicho pulando de felicidade
-- Legenda: Cada pequena conquista é enorme. Comemore todas.
+- Cena: carneirinho olhar empático, mãozinha sobre um coração de pelúcia
+- Legenda: Sofrimento não tem idade mínima. Quanto antes o cuidado, melhor.
 
 ## 16 · sexta 26/03/2027
 
-**Ele não para quieto nem um segundo,**  
-*eu não sento faz 6 anos*
+**Eu ouvindo: ‘ele é preguiçoso’**  
+*e vendo uma criança exausta de tentar*
 
-- Foto: esquilo no meio de um pulo
-- Legenda: Agitação que atrapalha a vida em casa e na escola merece um olhar cuidadoso.
+- Cena: carneirinho olhar terno, ao lado de uma pilha alta de cadernos
+- Legenda: Muitas vezes a “preguiça” é uma criança que tenta muito e não consegue. Vale investigar.
 
 ## 17 · sexta 02/04/2027
 
-**“Mas ele não tem cara de autista.”**  
-*autismo não tem cara*
+**Quando dizem: ‘mas ele não tem cara de autista’**  
+*e eu: autismo não tem cara*
 
-- Foto: cachorro sério olhando para a câmera
+- Cena: carneirinho sério e gentil, com laço azul no peito
 - Legenda: 2 de abril, Dia Mundial de Conscientização do Autismo. O espectro é amplo e cada criança é única. 💙
 
 ## 18 · sexta 09/04/2027
 
-**A reunião na escola foi ótima,**  
-*só expliquei o laudo 4 vezes*
+**Quando os pais chegam com uma pasta de exames**  
+*e eu só queria saber se ele dorme*
 
-- Foto: alpaca com cara de paciência
-- Legenda: Escola e família no mesmo time fazem toda a diferença. A gente pode ajudar nessa ponte.
+- Cena: carneirinho segurando uma pasta enorme e transbordando de papéis
+- Legenda: Na psiquiatria infantil, a conversa e a história da criança são o exame mais importante.
 
 ## 19 · sexta 16/04/2027
 
-**“Isso é fase”, disseram em 2021.**  
-*a fase segue firme e forte*
+**Quando a mãe pede um ‘remedinho natural’**  
+*e eu receito rotina, sono e brincar*
 
-- Foto: tartaruga andando bem devagar
-- Legenda: Se a “fase” já dura anos e traz sofrimento, confie no seu olhar e procure avaliação.
+- Cena: carneirinho entregando uma receita escrita ‘brincar’ com um sorriso
+- Legenda: Rotina, sono e brincadeira são parte do tratamento, e não custam nada.
 
 ## 20 · sexta 23/04/2027
 
-**Sobrevivemos a mais uma semana,**  
-*sextou com amor (e café)*
+**Eu explicando: ‘tela antes de dormir atrapalha’**  
+*e o pai respondendo do celular*
 
-- Foto: bicho dormindo de barriga pra cima
-- Legenda: Sextou! Que o fim de semana tenha descanso pra todo mundo, inclusive pra você.
+- Cena: carneirinho de braços cruzados, olhando por cima dos óculos
+- Legenda: Criança aprende com o exemplo. Combinados de tela valem para a família toda.
 
 ## 21 · sexta 30/04/2027
 
-**Hora de dormir: 20h.**  
-*hora que dormiu: segredo de Estado*
+**Quando dizem: ‘menina não tem TDAH’**  
+*e eu com 12 meninas na agenda*
 
-- Foto: coruja de olhos arregalados
-- Legenda: Dificuldade para dormir é muito comum em crianças com TDAH e autismo. E sono também se trata.
+- Cena: carneirinho apontando para uma agenda cheia de nomes com corações
+- Legenda: Em meninas o TDAH costuma ser mais desatento e silencioso, e muitas vezes passa despercebido.
 
 ## 22 · sexta 07/05/2027
 
-**Mãe atípica não tira férias,**  
-*tira cópia do laudo*
+**Quando vejo as mães na sala de espera**  
+*e queria cuidar delas também*
 
-- Foto: lontra segurando uma pedrinha
+- Cena: carneirinho oferecendo uma xícara de chá com coração
 - Legenda: Quem cuida também precisa de cuidado. Feliz Dia das Mães! 💐
 
 ## 23 · sexta 14/05/2027
 
-**A etiqueta da blusa incomodou.**  
-*roupa nova direto pra doação*
+**Quando perguntam: ‘mas é autismo leve, né?’**  
+*e eu: leve pra quem?*
 
-- Foto: gato enrolado num pano
-- Legenda: Para algumas crianças a costura incomoda de verdade. Não é manha: é processamento sensorial.
+- Cena: carneirinho com sobrancelha levantada e mãozinha no queixo
+- Legenda: Nível de suporte não mede o esforço da criança, nem o da família.
 
 ## 24 · sexta 21/05/2027
 
-**Perguntei como foi a escola.**  
-*“normal”. Fim do relatório*
+**Eu ouvindo: ‘ele é tímido, puxou o pai’**  
+*e o pai concordando sem olhar pra ninguém*
 
-- Foto: gato com cara séria
-- Legenda: Dica: troque o “como foi?” por perguntas concretas, como “com quem você brincou no recreio?”.
+- Cena: carneirinho espiando de lado com um sorrisinho cúmplice
+- Legenda: Timidez é traço. Quando ela impede de viver, pode ser ansiedade, e tem tratamento.
 
 ## 25 · sexta 28/05/2027
 
-**O plano aprovou a terapia.**  
-*só falta a vaga (em 2028)*
+**Quando a escola pede um laudo ‘até sexta’**  
+*e a avaliação leva mais que uma semana*
 
-- Foto: bicho olhando pela janela, esperando
-- Legenda: A espera é longa e cansa. Enquanto isso, orientação aos pais já é tratamento.
+- Cena: carneirinho segurando uma ampulheta com cara de paciência
+- Legenda: Avaliação cuidadosa leva tempo. Laudo apressado não ajuda ninguém.
 
 ## 26 · sexta 04/06/2027
 
-**“Mãe, cadê meu…?”**  
-*está na sua mão, filho*
+**Quando a família já chega com o ‘laudo’ do chatbot**  
+*e eu peço pra começar do começo*
 
-- Foto: cachorro com o brinquedo na boca
-- Legenda: Esquecer e perder coisas o tempo todo pode ser um sinal de desatenção, e tem estratégia pra isso.
+- Cena: carneirinho olhando um notebook com cara de desconfiança
+- Legenda: Tecnologia ajuda a organizar dúvidas, mas diagnóstico é clínico.
 
 ## 27 · sexta 11/06/2027
 
-**Tia no almoço: “falta é um chinelo”.**  
-*falta é a senhora ler um artigo*
+**Quando a criança entra no consultório**  
+*e vai direto pros brinquedos*
 
-- Foto: gato revirando os olhos
-- Legenda: Julgamento não é diagnóstico. E violência não educa.
+- Cena: carneirinho sorrindo, cercado de brinquedos coloridos no tapete
+- Legenda: Brincar é a língua da criança. Muito da avaliação acontece no tapete.
 
 ## 28 · sexta 18/06/2027
 
-**Pedi pra guardar os brinquedos.**  
-*ele guardou um. Com esforço*
+**Quando a mãe fala: ‘ele só faz birra comigo’**  
+*porque com você ele se sente seguro*
 
-- Foto: filhote segurando um único brinquedo
-- Legenda: Tarefas grandes demais travam. Dividir em passos pequenos ajuda (e muito).
+- Cena: carneirinho abraçando um coração de pelúcia, olhar doce
+- Legenda: Desabar com a mãe é sinal de confiança. Mas a mãe também precisa de colo.
 
 ## 29 · sexta 25/06/2027
 
-**Viagem de 2 horas:**  
-*47 “já chegou?” e um enjoo*
+**Eu ouvindo: ‘já tentamos de tudo’**  
+*e o ‘tudo’ durou duas semanas*
 
-- Foto: cachorro com a cabeça para fora da janela
-- Legenda: Antecipar a viagem, levar atividades e prever paradas deixa tudo mais leve.
+- Cena: carneirinho segurando um calendário com só dois dias marcados
+- Legenda: Mudança de comportamento pede consistência. Mantenha a estratégia por algumas semanas antes de desistir.
 
 ## 30 · sexta 02/07/2027
 
-**Trocaram a professora no meio do ano.**  
-*agora o ano é outro*
+**Quando os pais discordam na frente da criança**  
+*e ela me olha pedindo socorro*
 
-- Foto: bicho com cara de susto
-- Legenda: Mudanças pegam algumas crianças de jeito. Avisar antes e conversar sobre isso ajuda.
+- Cena: carneirinho com olhinhos arregalados entre duas almofadas
+- Legenda: Combinem as regras antes, a sós. Para a criança, previsibilidade é segurança.
 
 ## 31 · sexta 09/07/2027
 
-**Ele sabe tudo de dinossauro,**  
-*mas a prova não perguntou*
+**Quando dizem: ‘ele é agitado por causa do açúcar’**  
+*e a ciência pedindo pra conversar*
 
-- Foto: bicho com ar de sábio
-- Legenda: Interesses intensos são uma porta de entrada. Dá pra usar a favor do aprendizado.
+- Cena: carneirinho segurando um livro grosso de ciência, sorriso paciente
+- Legenda: Açúcar não causa TDAH. Alimentação saudável importa, mas por outros motivos.
 
 ## 32 · sexta 16/07/2027
 
-**Hora do banho:**  
-*negociação digna de ONU*
+**Eu explicando rotina visual**  
+*e a família faz uma planilha de 47 colunas*
 
-- Foto: gato molhado e indignado
-- Legenda: Rotina de autocuidado pode ser um desafio sensorial. Paciência e previsibilidade ajudam.
+- Cena: carneirinho olhando uma planilha gigante no computador, assustado
+- Legenda: Rotina visual boa é simples: poucas figuras, poucos passos, sempre no mesmo lugar.
 
 ## 33 · sexta 23/07/2027
 
-**Lendo sobre TDAH às 2h da manhã**  
-*e acordando às 6h com ele*
+**Quando o pai pergunta: ‘doutora, isso tem cura?’**  
+*e eu puxo a cadeira pra explicar*
 
-- Foto: guaxinim acordado de madrugada
-- Legenda: Informação ajuda, mas o Google não conhece seu filho. Traga suas dúvidas para a consulta.
+- Cena: carneirinho puxando uma cadeira com expressão acolhedora
+- Legenda: Muitos quadros não “passam”, mas podem ser muito bem tratados. Com qualidade de vida.
 
 ## 34 · sexta 30/07/2027
 
-**Fiz o prato colorido que a nutri pediu.**  
-*ele comeu a parte bege*
+**Quando a mãe diz: ‘acho que é culpa minha’**  
+*e eu desmontando essa culpa*
 
-- Foto: hamster com cara de desconfiança
-- Legenda: Novos alimentos precisam de muitas exposições, sem pressão. Um passo de cada vez.
+- Cena: carneirinho segurando a mão de outro carneirinho, olhar carinhoso
+- Legenda: Não é culpa sua. Buscar ajuda é um ato de amor.
 
 ## 35 · sexta 06/08/2027
 
-**Pai também cuida, pai também cansa,**  
-*pai também chora no banho*
+**Quando o pai vem na consulta e anota tudo**  
+*e eu quero dar um troféu*
 
-- Foto: cachorro grande abraçado num filhote
-- Legenda: Feliz Dia dos Pais a todos os pais presentes e cansados! 💙
+- Cena: carneirinho segurando um troféu dourado, sorridente
+- Legenda: Pai presente faz toda a diferença. Feliz Dia dos Pais! 💙
 
 ## 36 · sexta 13/08/2027
 
-**“Você é muito superprotetora.”**  
-*sou é bem informada, obrigada*
+**Quando dizem: ‘criança não tem depressão’**  
+*e a minha agenda discorda*
 
-- Foto: gata cuidando do filhote
-- Legenda: Mãe que conhece o filho e busca ajuda não é exagerada. É atenta.
+- Cena: carneirinho apontando para uma agenda, cara séria e gentil
+- Legenda: Depressão infantil existe e pode aparecer como irritabilidade. Fique atenta.
 
 ## 37 · sexta 20/08/2027
 
-**Fez a tarefa em 5 minutos.**  
-*a outra metade sumiu da mochila*
+**Eu ouvindo: ‘ele só não gosta de escrever’**  
+*e a letra dele pedindo avaliação*
 
-- Foto: cachorro com cara de culpado
-- Legenda: Organização é uma habilidade que se ensina. Checklist na mochila salva vidas.
+- Cena: carneirinho olhando um caderno com letras tortas, lupa na mão
+- Legenda: Dificuldade persistente em escrever ou ler pode ter causa. Vale investigar.
 
 ## 38 · sexta 27/08/2027
 
-**No restaurante, ele explicou o metrô inteiro.**  
-*agora eu também sei*
+**Quando perguntam se o remédio ‘vai mudar ele’**  
+*e eu: ele continua ele, só mais leve*
 
-- Foto: cachorro prestando atenção
-- Legenda: Quando ele compartilha o que ama, está se conectando com você. ❤️
+- Cena: carneirinho sorrindo tranquilo segurando um balão de coração
+- Legenda: O tratamento certo não apaga a personalidade. Ajuda a criança a ser quem ela é.
 
 ## 39 · sexta 03/09/2027
 
-**Domingo à noite:**  
-*a segunda já chegou na barriga*
+**Quando a criança me corrige sobre dinossauros**  
+*e ela está certa*
 
-- Foto: gatinho embaixo da coberta
-- Legenda: Dor de barriga antes da escola pode ser ansiedade. Vale prestar atenção.
+- Cena: carneirinho olhando um livro de dinossauros com cara de surpresa
+- Legenda: Interesses intensos são porta de entrada. E eu aprendo muito nas consultas. 🦕
 
 ## 40 · sexta 10/09/2027
 
-**Visita surpresa em casa:**  
-*ninguém avisou a rotina*
+**Quando a vó jura: ‘na minha casa ele não tem nada’**  
+*e na casa da vó não tem regra*
 
-- Foto: bicho espiando atrás da porta
-- Legenda: Para muitas crianças, surpresa não é presente. Antecipar evita crises.
+- Cena: carneirinho com sorrisinho de canto segurando um pote de biscoito
+- Legenda: Vó tem passe livre. Mas combinar o básico ajuda todo mundo. 💕
 
 ## 41 · sexta 17/09/2027
 
-**Laudo, relatório, reunião e formulário:**  
-*meu sobrenome agora é Protocolo*
+**Eu explicando que o tratamento é em equipe**  
+*e a família tenta agendar tudo na terça*
 
-- Foto: cachorro com uma pasta de documentos
-- Legenda: A burocracia cansa. Pode contar com relatórios claros para escola e terapias.
+- Cena: carneirinho olhando uma agenda lotada só num dia, cara de espanto
+- Legenda: Psiquiatria, terapia, escola e família no mesmo time. Organizar a semana faz parte.
 
 ## 42 · sexta 24/09/2027
 
-**Ele dormiu na primeira tentativa.**  
-*fiquei com medo, confesso*
+**Quando dizem: ‘é só deixar ele crescer’**  
+*e o tempo passando sem ajuda*
 
-- Foto: gato desconfiado
-- Legenda: Às vezes o dia bom chega. Aproveite sem culpa. 😄
+- Cena: carneirinho olhando um relógio de parede com olhar preocupado
+- Legenda: Esperar sem acompanhamento custa caro. Avaliar não é rotular.
 
 ## 43 · sexta 01/10/2027
 
-**“Criança não tem ansiedade.”**  
-*tem sim, só não sabe o nome*
+**Quando a mãe manda um áudio de 7 minutos**  
+*e é só o resumo da semana*
 
-- Foto: bicho escondido atrás de uma almofada
-- Legenda: Ansiedade infantil existe e aparece como dor de barriga, choro e irritação. Tem tratamento.
+- Cena: carneirinho com fones de ouvido e celular, olhos arregalados
+- Legenda: Mães, o áudio é bem-vindo! Mas a consulta é o melhor lugar pra gente conversar com calma. 😄
 
 ## 44 · sexta 08/10/2027
 
-**Dia das crianças:**  
-*brinquedo ignorado, caixa amada*
+**‘Doutora, que presente eu dou?’**  
+*e eu: tempo junto, sem tela*
 
-- Foto: gato dentro de uma caixa de papelão
-- Legenda: O melhor presente costuma ser tempo junto. Feliz Dia das Crianças! 🎈
+- Cena: carneirinho sentado no tapete brincando de blocos coloridos
+- Legenda: O melhor presente é tempo de qualidade. Feliz Dia das Crianças! 🎈
 
 ## 45 · sexta 15/10/2027
 
-**A bateria do tablet acabou.**  
-*o mundo acabou junto*
+**Eu ouvindo: ‘ele não para quieto nem dormindo’**  
+*e a mãe não dorme faz anos*
 
-- Foto: bicho deitado de forma dramática
-- Legenda: Avisar antes que o tempo está acabando ajuda na transição. Timer visual funciona!
+- Cena: carneirinho com olheiras enormes segurando uma caneca de café
+- Legenda: Quando a criança não dorme, a família toda adoece junto. Sono tem tratamento.
 
 ## 46 · sexta 22/10/2027
 
-**Tentei sair 5 minutos mais cedo.**  
-*ele lembrou da cartolina*
+**Quando dizem: ‘ele entende, só não quer’**  
+*e eu explicando funções executivas*
 
-- Foto: bicho correndo
-- Legenda: Planejamento com antecedência (e um quadro na geladeira) poupa muito estresse.
+- Cena: carneirinho apontando para um quadro com desenho de cérebro
+- Legenda: Saber o que fazer é diferente de conseguir fazer. Isso tem nome: funções executivas.
 
 ## 47 · sexta 29/10/2027
 
-**Pediram uma reunião “rapidinha” na escola.**  
-*nunca é rapidinha*
+**Quando o tio diz: ‘TDAH é invenção da indústria’**  
+*e eu tomando meu café em silêncio*
 
-- Foto: gato desconfiado olhando de lado
-- Legenda: Leve anotações e as dúvidas por escrito. Reunião produtiva é reunião preparada.
+- Cena: carneirinho tomando café de uma caneca com coração, olhar sereno
+- Legenda: TDAH é um dos transtornos mais estudados da infância. Informação de qualidade importa.
 
 ## 48 · sexta 05/11/2027
 
-**Minha meta pra hoje:**  
-*zero gritos (meus e dele)*
+**Eu explicando que cada criança é única**  
+*e a família comparando com o primo*
 
-- Foto: bicho de olhos fechados, meditando
-- Legenda: Regulação começa no adulto. E tudo bem não conseguir sempre.
+- Cena: carneirinho segurando duas fotos diferentes com cara de ‘sério?’
+- Legenda: Comparação não ajuda ninguém. Cada criança tem o seu tempo e o seu jeito.
 
 ## 49 · sexta 12/11/2027
 
-**Ninguém viu esse progresso,**  
-*mas eu chorei no carro*
+**Quando a criança diz: ‘tia, você é legal’**  
+*e eu ganho a semana*
 
-- Foto: bicho com cara de emocionado
-- Legenda: Tem conquista que só quem acompanha de perto percebe. A gente vê. ❤️
+- Cena: carneirinho sorrindo emocionado segurando um desenho de criança
+- Legenda: Tem coisa que nenhum diploma ensina. Obrigada pela confiança. ❤️
 
 ## 50 · sexta 19/11/2027
 
-**Sextou, e o plano de hoje é ambicioso:**  
-*eu, ele e o sofá*
+**‘Doutora, bom fim de semana!’**  
+*e eu ainda pensando nos pacientes*
 
-- Foto: dois bichos deitados juntinhos
-- Legenda: Às vezes o melhor programa é não ter programa. Bom fim de semana!
+- Cena: carneirinho deitado no sofá com mantinha, olhando o teto pensativo
+- Legenda: Sextou! Bom descanso pra vocês. Eu sigo torcendo por cada um. 💕
