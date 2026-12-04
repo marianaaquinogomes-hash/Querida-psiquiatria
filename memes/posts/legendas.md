@@ -63,3 +63,10 @@ Seletividade alimentar existe e merece cuidado. E a lancheira conta muita coisa 
 Marca aqui quem precisa ver isso. 💕
 
 #psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou
+## Post 09
+
+O Google não conhece seu filho. Traga as dúvidas que a gente investiga com calma.
+
+Marca aqui quem precisa ver isso. 💕
+
+#psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou
