@@ -6,7 +6,7 @@ Tom: a visão da doutora no consultório. Primeiro a frase que ela escuta ou exp
 
 Troque **{cena}** pela cena de cada meme (o botão “Copiar prompt da imagem” do gerador já faz isso):
 
-> Ilustração 3D fofa, estilo pelúcia realista, de um carneirinho marrom de lã cacheada usando óculos redondos de armação tartaruga, {cena}, sentado numa mesa de consultório infantil aconchegante em tons de rosa claro, com estante de livros, abajur aceso, plantinha, ursinho de pelúcia e quadro de arco-íris ao fundo, luz suave e quente, fundo levemente desfocado, proporção 1:1, sem nenhum texto.
+> Ilustração 3D fofa, estilo pelúcia realista, de um carneirinho marrom de lã cacheada usando óculos redondos de armação tartaruga, sem jaleco e sem estetoscópio (só a lã dela), {cena}, sentado numa mesa de consultório infantil aconchegante em tons de rosa claro, com estante de livros, abajur aceso, plantinha, ursinho de pelúcia e quadro de arco-íris ao fundo, luz suave e quente, fundo levemente desfocado, proporção 1:1, sem nenhum texto.
 
 Hashtags (já incluídas nas legendas): #psiquiatriainfantil #maeatipica #paisatipicos #tdah #autismo #ansiedadeinfantil #maternidadereal #saudementalinfantil #riodejaneiro #sextou
 
