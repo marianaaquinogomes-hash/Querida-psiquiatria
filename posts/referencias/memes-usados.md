@@ -82,3 +82,10 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 1iwv-D_3VbsPuTq_ti2GsPY8srCtiHLBo | memes pacote 1 |
 | 1z1yQGmzY_MyGddLKXag1ogSr72LepOk3 | memes pacote 1 |
 | 1f3LXGo0v1Yz8YAw8EXxGQ0P6Wsv3Zjyv | memes pacote 1 |
+| 1RDgqYJh8emO-g-L31BtvgBugvipBUUzd | carrossel férias e humor |
+| 1d6JapJx2eaOBV3jhnNVctMWvt-ND8EI9 | carrossel férias e humor |
+| 16-cqp0Nk-fTq9ALmueHcjSIzW1xd65gd | carrossel férias e humor |
+| 1SOYGzUIwMKdPpLpFYPmuzqZToyNnqUdb | carrossel férias e humor |
+| 1BJOHHv2Tvi4DQfsM4XZAXomj4whOIL8G | carrossel férias e humor |
+| 1QMXKuagTZCmpwk_YaFgDd9DYd8n7L5ZC | carrossel férias e humor |
+| 11v8_pqv62VeuANDEpi-LbuVHvJy25YHl | carrossel férias e humor |
