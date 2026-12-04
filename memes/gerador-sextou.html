@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sextou · Gerador de memes · Dra. Mariana Aquino</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;700;800&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+:root{--vinho:#431F2B;--salvia:#D3DDD2;--rosa:#F6C7BF;--off:#FDFFFA;--malva:#b86d80}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f7efed;color:#414141;font-family:'Nunito Sans',system-ui,sans-serif;line-height:1.5}
+header{background:var(--vinho);color:var(--off);padding:18px 24px}
+header h1{font-family:'Fraunces',serif;font-weight:600;font-size:1.35rem}
+header p{opacity:.85;font-size:.9rem}
+main{display:grid;grid-template-columns:400px 1fr;gap:28px;padding:24px;max-width:1300px;margin:0 auto}
+.painel{background:var(--off);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:14px;align-self:start}
+label{font-weight:700;font-size:.85rem;color:var(--vinho);display:block;margin-bottom:4px}
+select,textarea,input[type=text]{width:100%;font:inherit;font-size:.92rem;padding:8px 10px;border:1.5px solid var(--salvia);border-radius:10px;background:#fff;color:#414141}
+textarea{resize:vertical;min-height:54px}
+input[type=range]{width:100%;accent-color:var(--vinho)}
+.linha{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.linha label{font-weight:400;font-size:.78rem}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:.65em 1.15em;cursor:pointer;background:var(--vinho);color:var(--off)}
+button.claro{background:transparent;color:var(--vinho);border:1.5px solid var(--vinho)}
+.foto{border:2px dashed var(--salvia);border-radius:14px;padding:14px;text-align:center;font-size:.88rem;cursor:pointer;background:#fff}
+.foto.sobre{border-color:var(--malva);background:#fff4f2}
+.ideia{font-size:.85rem;background:#fff4f2;border-left:4px solid var(--rosa);padding:.6em .8em;border-radius:8px}
+.palco{display:flex;flex-direction:column;align-items:center;gap:12px}
+canvas{width:min(100%,540px);height:auto;border-radius:12px;box-shadow:0 10px 30px rgba(67,31,43,.18);cursor:grab}
+.dica{font-size:.82rem;color:#6b6b6b;max-width:540px}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Sextou · gerador de memes da Dra. Mariana Aquino</h1>
+  <p>Escolha uma legenda pronta (ou escreva a sua), coloque a foto e baixe o PNG em 1080×1350, tamanho do feed do Instagram.</p>
+</header>
+<main>
+  <section class="painel">
+    <div>
+      <label for="banco">Legendas prontas</label>
+      <select id="banco"></select>
+    </div>
+    <div class="btns">
+      <button class="claro" id="anterior">‹ anterior</button>
+      <button class="claro" id="proximo">próximo ›</button>
+      <button class="claro" id="aleatorio">aleatório</button>
+    </div>
+    <p class="ideia" id="ideia"></p>
+    <div><label for="t1">Título (serifa vinho)</label><textarea id="t1"></textarea></div>
+    <div><label for="t2">Complemento (letra cursiva)</label><textarea id="t2"></textarea></div>
+    <div>
+      <label>Foto</label>
+      <div class="foto" id="drop">Clique, arraste ou cole (Ctrl+V) uma imagem aqui</div>
+      <input type="file" id="arquivo" accept="image/*" hidden>
+    </div>
+    <div class="linha">
+      <div><label for="zoom">Zoom</label><input type="range" id="zoom" min="1" max="3" step="0.01" value="1"></div>
+      <div><label for="px">Horizontal</label><input type="range" id="px" min="-1" max="1" step="0.01" value="0"></div>
+      <div><label for="py">Vertical</label><input type="range" id="py" min="-1" max="1" step="0.01" value="0"></div>
+    </div>
+    <div class="linha" style="grid-template-columns:1fr 1fr">
+      <div><label for="fundo">Fundo</label>
+        <select id="fundo"><option value="rosa">Rosa (padrão)</option><option value="salvia">Sálvia</option><option value="off">Off-white</option></select></div>
+      <div><label for="enfeite">Enfeites</label>
+        <select id="enfeite"><option value="1">Coração + brilhos</option><option value="0">Sem enfeites</option></select></div>
+    </div>
+    <div><label for="rodape">Rodapé</label><input type="text" id="rodape" value="DRA MARIANA AQUINO | **PSIQUIATRIA INFANTIL**"></div>
+    <div class="btns"><button id="baixar">Baixar PNG</button></div>
+  </section>
+  <section class="palco">
+    <canvas id="c" width="1080" height="1350"></canvas>
+    <p class="dica">Você também pode arrastar a foto direto na prévia para reposicionar. Para quebrar a linha do título onde quiser, aperte Enter.</p>
+  </section>
+</main>
+<script>
+// ---------- Banco de legendas (título + complemento cursivo + sugestão de foto) ----------
+const BANCO=[
+ ["A saúde mental é\nduvidosa,","mas o coração é bom","o carneirinho sorrindo (post original)"],
+ ["Pedi pra calçar o tênis\nàs 7h.","às 7h40 ele achou um pé","bicho com cara de quem não ouviu nada"],
+ ["Dever de casa:\n20 minutinhos.","2 horas e um choro (meu)","gatinho debruçado em cima de um caderno"],
+ ["Diagnóstico eu ainda\nnão tenho,","mas o grupo da escola tem 3","cachorro com óculos, cara de especialista"],
+ ["Mudou a rotina\nno fim de semana,","segunda-feira cobrou com juros","bicho jogado no sofá, exausto"],
+ ["“É só tirar o celular”,\ndisse quem nunca","passou uma tarde aqui em casa","animal com expressão de julgamento"],
+ ["Festa de aniversário\ncom criança sensível:","eu comi a coxinha no carro","filhote escondido embaixo da coberta"],
+ ["Na minha época\nnão tinha isso,","tinha, só não tinha nome","coruja velha olhando de lado"],
+ ["Meu currículo agora:\nTO, fono e advogada,","tudo pelo YouTube","cachorro com gravata no notebook"],
+ ["Cardápio aprovado\npela criança:","arroz, batata e esperança","porquinho-da-índia comendo uma única folha"],
+ ["Terapia, fono, TO,\nnatação e psicopedagoga:","sou motorista de app sem cobrar","bicho dentro do carro com cinto"],
+ ["Comemorei o\n“bom dia” dele hoje","como se fosse gol de Copa","bicho pulando de felicidade"],
+ ["Mãe atípica\nnão tira férias,","tira foto do laudo pra escola","lontra segurando uma pedrinha"],
+ ["Ele não para quieto\nnem um segundo,","eu não sento faz 6 anos","esquilo no meio de um pulo"],
+ ["A reunião na escola\nfoi ótima,","só expliquei o laudo 4 vezes","alpaca com cara de paciência"],
+ ["Isso é fase,\ndisseram em 2021","a fase segue firme e forte","tartaruga bem devagar"],
+ ["Fila do psiquiatra infantil:\npróxima vaga em 2029,","mas o coração segue esperançoso","bicho olhando pela janela"],
+ ["Sobrevivemos\na mais uma semana,","sextou com laudo e com amor","bicho dormindo de barriga pra cima"]
+];
+const PAL={
+  rosa:{a:'#f4cbc4',b:'#f0bfb6',tit:'#431F2B',cur:'#a35a76',linha:'#cbd6c9',cor:'#b86d80',b1:'#f7f2ef',b2:'#c9d3c7',rod:'#5a2a3a'},
+  salvia:{a:'#dde5dc',b:'#cfdace',tit:'#431F2B',cur:'#8a4d63',linha:'#F6C7BF',cor:'#b86d80',b1:'#FDFFFA',b2:'#F6C7BF',rod:'#431F2B'},
+  off:{a:'#FDFFFA',b:'#f3f2ec',tit:'#431F2B',cur:'#a35a76',linha:'#D3DDD2',cor:'#e8a8a0',b1:'#D3DDD2',b2:'#F6C7BF',rod:'#431F2B'}
+};
+const $=id=>document.getElementById(id);
+const cv=$('c'),ctx=cv.getContext('2d'),W=1080,H=1350;
+let foto=null,idx=0;
+const SERIF="'Fraunces',Georgia,serif",CUR="'Sacramento',cursive",SANS="'Nunito Sans',sans-serif";
+
+function carregar(i){idx=(i+BANCO.length)%BANCO.length;const[a,b,c]=BANCO[idx];
+  $('banco').value=idx;$('t1').value=a;$('t2').value=b;$('ideia').textContent='💡 Ideia de foto: '+c;desenhar();}
+
+function linhas(txt,font,maxW){ctx.font=font;const out=[];
+  txt.split('\n').forEach(p=>{let l='';p.split(' ').forEach(w=>{const t=l?l+' '+w:w;if(ctx.measureText(t).width>maxW&&l){out.push(l);l=w;}else l=t;});out.push(l);});return out;}
+function arco(x,y,w,h){const r=w/2;ctx.beginPath();ctx.moveTo(x,y+h-28);ctx.lineTo(x,y+r);ctx.arc(x+r,y+r,r,Math.PI,0);ctx.lineTo(x+w,y+h-28);ctx.quadraticCurveTo(x+w,y+h,x+w-28,y+h);ctx.lineTo(x+28,y+h);ctx.quadraticCurveTo(x,y+h,x,y+h-28);ctx.closePath();}
+function coracao(cx,cy,s,cor){ctx.fillStyle=cor;ctx.beginPath();ctx.moveTo(cx,cy+s*.35);
+  ctx.bezierCurveTo(cx-s*1.1,cy-s*.35,cx-s*.55,cy-s*1.05,cx,cy-s*.45);ctx.bezierCurveTo(cx+s*.55,cy-s*1.05,cx+s*1.1,cy-s*.35,cx,cy+s*.35);ctx.fill();}
+function brilho(cx,cy,r,cor){ctx.fillStyle=cor;ctx.beginPath();for(let i=0;i<4;i++){const a=i*Math.PI/2;
+  ctx.lineTo(cx+Math.cos(a)*r,cy+Math.sin(a)*r);ctx.lineTo(cx+Math.cos(a+Math.PI/4)*r*.18,cy+Math.sin(a+Math.PI/4)*r*.18);}ctx.fill();}
+
+function desenhar(){
+  const P=PAL[$('fundo').value];
+  const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,P.a);g.addColorStop(1,P.b);ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  const g2=ctx.createRadialGradient(330,260,20,330,260,520);g2.addColorStop(0,'rgba(255,255,255,.22)');g2.addColorStop(1,'rgba(255,255,255,0)');ctx.fillStyle=g2;ctx.fillRect(0,0,W,H);
+  // título: ajusta tamanho
+  let s=74,L;const t1=$('t1').value.trim();
+  do{L=linhas(t1,`700 ${s}px ${SERIF}`,900);s-=2;}while((L.length*s*1.15>200)&&s>48);s+=2;
+  ctx.fillStyle=P.tit;ctx.textAlign='center';ctx.textBaseline='alphabetic';ctx.font=`700 ${s}px ${SERIF}`;
+  const ytop=110;L.forEach((l,i)=>ctx.fillText(l,W/2,ytop+s+i*s*1.13));
+  let y=ytop+s+(L.length-1)*s*1.13;
+  // cursiva
+  const t2=$('t2').value.trim();
+  if(t2){let c=104,C;do{C=linhas(t2,`${c}px ${CUR}`,860);c-=2;}while((C.length>1&&c>74)||(C.length*c*.95>200&&c>60));c+=2;
+    if(C.length>1){c=92;C=linhas(t2,`${c}px ${CUR}`,860);}
+    ctx.font=`${c}px ${CUR}`;ctx.fillStyle=P.cur;C.forEach((l,i)=>ctx.fillText(l,W/2,y+c*.95+i*c*.85));y+=c*.95+(C.length-1)*c*.85+c*.28;}
+  // linhazinha
+  ctx.strokeStyle=P.linha;ctx.lineWidth=5;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(402,y+42);ctx.lineTo(678,y+42);ctx.stroke();
+  // moldura em arco
+  const fy=Math.max(y+80,440),fx=200,fw=680,fh=1182-fy;
+  ctx.save();ctx.translate(18,18);arco(fx-9,fy-9,fw+18,fh+18);ctx.fillStyle='#4a2030';ctx.fill();ctx.restore();
+  arco(fx-9,fy-9,fw+18,fh+18);ctx.fillStyle='#fff';ctx.fill();
+  ctx.save();arco(fx,fy,fw,fh);ctx.clip();
+  if(foto){const z=+$('zoom').value,esc=Math.max(fw/foto.width,fh/foto.height)*z,iw=foto.width*esc,ih=foto.height*esc;
+    ctx.drawImage(foto,fx+(fw-iw)/2+(+$('px').value)*(iw-fw)/2,fy+(fh-ih)/2+(+$('py').value)*(ih-fh)/2,iw,ih);}
+  else{const gg=ctx.createLinearGradient(0,fy,0,fy+fh);gg.addColorStop(0,'#e7c9d4');gg.addColorStop(1,'#c9d3c7');ctx.fillStyle=gg;ctx.fillRect(fx,fy,fw,fh);
+    ctx.fillStyle='#431F2B';ctx.font=`700 34px ${SANS}`;ctx.fillText('Coloque a foto aqui',W/2,fy+fh/2);}
+  ctx.restore();
+  // enfeites
+  if($('enfeite').value==='1'){coracao(160,610,50,P.cor);brilho(937,551,30,P.b1);brilho(912,627,13,P.b2);brilho(131,1102,20,P.b1);}
+  // rodapé com **negrito**
+  const r=$('rodape').value;const partes=r.split('**');let tot=0;
+  partes.forEach((p,i)=>{ctx.font=`${i%2?800:400} 21px ${SANS}`;tot+=ctx.measureText(p).width+p.length*1;});
+  let x=(W-tot)/2;ctx.textAlign='left';ctx.fillStyle=P.rod;ctx.letterSpacing='1px';
+  partes.forEach((p,i)=>{ctx.font=`${i%2?800:400} 21px ${SANS}`;ctx.fillText(p,x,1290);x+=ctx.measureText(p).width;});
+  ctx.letterSpacing='0px';ctx.textAlign='center';
+}
+
+// ---------- foto ----------
+function lerArquivo(f){if(!f||!f.type.startsWith('image/'))return;const u=URL.createObjectURL(f);const im=new Image();
+  im.onload=()=>{foto=im;$('zoom').value=1;$('px').value=0;$('py').value=0;$('drop').textContent='✓ '+(f.name||'imagem colada')+' (clique para trocar)';desenhar();};im.src=u;}
+const drop=$('drop');drop.onclick=()=>$('arquivo').click();$('arquivo').onchange=e=>lerArquivo(e.target.files[0]);
+['dragover','dragenter'].forEach(ev=>document.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('sobre');}));
+document.addEventListener('dragleave',()=>drop.classList.remove('sobre'));
+document.addEventListener('drop',e=>{e.preventDefault();drop.classList.remove('sobre');lerArquivo(e.dataTransfer.files[0]);});
+document.addEventListener('paste',e=>{for(const it of e.clipboardData.items)if(it.type.startsWith('image/'))lerArquivo(it.getAsFile());});
+// arrastar na prévia
+let arr=null;cv.onpointerdown=e=>{arr={x:e.clientX,y:e.clientY,px:+$('px').value,py:+$('py').value};cv.setPointerCapture(e.pointerId);};
+cv.onpointermove=e=>{if(!arr||!foto)return;const k=2/cv.getBoundingClientRect().width*1.5;
+  $('px').value=Math.max(-1,Math.min(1,arr.px+(e.clientX-arr.x)*k));$('py').value=Math.max(-1,Math.min(1,arr.py+(e.clientY-arr.y)*k));desenhar();};
+cv.onpointerup=()=>arr=null;
+
+BANCO.forEach((m,i)=>{const o=document.createElement('option');o.value=i;o.textContent=`${i+1}. ${m[0].replace('\n',' ')} ${m[1]}`;$('banco').appendChild(o);});
+$('banco').onchange=e=>carregar(+e.target.value);
+$('anterior').onclick=()=>carregar(idx-1);$('proximo').onclick=()=>carregar(idx+1);$('aleatorio').onclick=()=>carregar(Math.floor(Math.random()*BANCO.length));
+['t1','t2','zoom','px','py','fundo','enfeite','rodape'].forEach(id=>$(id).addEventListener('input',desenhar));
+$('baixar').onclick=()=>{const a=document.createElement('a');a.download=`sextou-${new Date().toISOString().slice(0,10)}.png`;a.href=cv.toDataURL('image/png');a.click();};
+Promise.all([document.fonts.load(`700 60px Fraunces`),document.fonts.load(`60px Sacramento`),document.fonts.load(`400 20px "Nunito Sans"`),document.fonts.load(`800 20px "Nunito Sans"`)]).finally(()=>carregar(0));
+</script>
+</body>
+</html>
