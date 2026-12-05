@@ -24,3 +24,11 @@ Sobre o botão "vota lá no @queridapsiquiatria 🐑", coloque a figurinha de **
 
 Texto opcional para enviar por direct/WhatsApp:
 "Gente, a ovelhinha do meu perfil profissional nasceu e ainda está sem nome 🐑 Me ajuda a escolher? Mel, Canela, Cacau ou Nina, é só comentar lá no post do @queridapsiquiatria 💕"
+
+## Story pessoal com "clique nessa foto" (story-instagram-pessoal-clique.png)
+
+Para a foto levar direto ao post:
+1. Abra o post de votação no feed → avião de papel → **Adicionar ao story**.
+2. Toque na figurinha de **galeria** e adicione esta arte; aumente com dois dedos até cobrir a tela.
+3. Toque no card do post para trazê-lo para frente e encaixe-o em cima da polaroid.
+4. Adicione a figurinha de **Menção** @queridapsiquiatria sobre o botão "vota lá".
