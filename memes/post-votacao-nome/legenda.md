@@ -17,3 +17,10 @@ A votação fica aberta durante a semana e o nome escolhido será revelado na pr
 1. Suba a arte no story.
 2. No espaço abaixo de "vote nos comentários do post ↓", compartilhe o post: abra o post no feed, toque no avião de papel e escolha "Adicionar ao story". Ou use a figurinha **Link** ou **Menção** com @queridapsiquiatria.
 3. Opcional: figurinha de **pergunta** com "Sugere outro nome pra ela 🐑".
+
+## Story para o Instagram pessoal (story-instagram-pessoal.png)
+
+Sobre o botão "vota lá no @queridapsiquiatria 🐑", coloque a figurinha de **Menção** com @queridapsiquiatria (ou a figurinha **Link** para o post de votação), para os amigos irem direto votar.
+
+Texto opcional para enviar por direct/WhatsApp:
+"Gente, a ovelhinha do meu perfil profissional nasceu e ainda está sem nome 🐑 Me ajuda a escolher? Mel, Canela, Cacau ou Nina, é só comentar lá no post do @queridapsiquiatria 💕"
