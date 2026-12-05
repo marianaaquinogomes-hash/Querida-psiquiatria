@@ -76,11 +76,11 @@ P[4]=page('vinho',f'''
 # 5 — etiquetas inclinadas
 tags=[("“o difícil”",90,500,-5),("“a dramática”",560,490,4),("“o que não para quieto”",150,620,2),("“a que dá trabalho”",430,740,-3)]
 P[5]=page('creme',f'''
-<div class="a P" style="left:90px;top:140px;font-size:40px">Eu encontro essa ovelhinha toda semana no consultório.</div>
-<div class="a R" style="left:86px;top:250px;font-size:86px;line-height:1.05">Ela chega com<br><span class="C" style="font-size:104px">outros nomes:</span></div>
+<div class="a P" style="left:90px;top:140px;font-size:40px">Na escola, em casa, nas festas de família…</div>
+<div class="a R" style="left:86px;top:250px;font-size:86px;line-height:1.05">ela ganha<br><span class="C" style="font-size:104px">outros nomes:</span></div>
 '''+''.join(f'<div class="tag P" style="left:{x}px;top:{y}px;transform:rotate({r}deg)">{t}</div>' for t,x,y,r in tags)+f'''
-<div class="a P" style="left:90px;right:90px;top:880px;font-size:38px">E, por trás do apelido, quase sempre existe uma criança pedindo, <b>do jeito que consegue:</b></div>
-<div class="a C c" style="left:0;right:0;top:1050px;font-size:80px">“me olha com mais calma”</div>
+<div class="a P" style="left:90px;right:90px;top:880px;font-size:38px">Mas nenhum desses apelidos conta <b>quem ela é de verdade.</b></div>
+<div class="a C c" style="left:0;right:0;top:1040px;font-size:84px;line-height:1.1">ela é muito mais<br>do que o rótulo</div>
 {heart(940,620,58)}{star(70,760,40,'#F4C3BE')}''')
 # 6 — arco com a ovelhinha de óculos
 P[6]=page('rosa',f'''
@@ -90,7 +90,7 @@ P[6]=page('rosa',f'''
 <div class="ln" style="left:560px;width:200px;top:560px"></div>
 <div class="a P" style="left:560px;top:600px;width:440px;font-size:34px">Nem branca como o rebanho esperava, nem negra como o rótulo dizia.</div>
 <div class="a C" style="left:556px;top:780px;font-size:76px;line-height:1.1">marrom, do<br>jeitinho dela</div>
-<div class="a P" style="left:90px;right:90px;top:1000px;font-size:38px;text-align:center">E de óculos, porque o convite é sempre o mesmo:<br><b>olhar de novo, com mais carinho, antes de rotular.</b></div>
+<div class="a P" style="left:90px;right:90px;top:1000px;font-size:38px;text-align:center">E de óculos, porque o convite é sempre o mesmo:<br><b>enxergar a criança por trás do comportamento.</b></div>
 {heart(40,190,60)}{star(980,200,40,'#fff')}{star(940,1080,26,'#D1DCCC')}''')
 # 7 — lista com linhas + oval
 rows=["a criança que não cabe no padrão.","a mãe que chora escondida no carro.","o pai que se reconheceu no filho.","a avó tentando entender um mundo novo."]
