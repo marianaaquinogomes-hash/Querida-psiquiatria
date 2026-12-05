@@ -30,7 +30,6 @@ Na escola, em casa, nas festas de família…
 ela ganha *outros nomes:*
 “o difícil”, “a dramática”, “o que não para quieto”, “a que dá trabalho”.
 Mas nenhum desses apelidos conta quem ela é de verdade.
-*ela é muito mais do que o rótulo*
 
 ## Slide 6
 Foi pensando nela que nasceu a nossa ovelhinha.
@@ -45,7 +44,7 @@ enxergar a criança por trás do comportamento.
 Às vezes, a mãe que chora escondida no carro.
 Às vezes, o pai que se reconheceu no filho.
 Às vezes, a avó tentando entender um mundo novo.
-*e às vezes sou eu, ouvindo tudo isso com o coração apertado e cheio de esperança*
+*e às vezes sou eu, torcendo por cada uma delas*
 
 ## Slide 8
 A partir de agora, ela vai morar aqui com a gente.
@@ -62,7 +61,6 @@ Me ajuda a escolher? 🐑
 🌙 **Nina**, para acalmar o rebanho
 *ou sugere outro nos comentários!*
 O nome escolhido será revelado na próxima sexta.
-E conta pra gente: quem é a ovelhinha da sua família?
 
 ---
 

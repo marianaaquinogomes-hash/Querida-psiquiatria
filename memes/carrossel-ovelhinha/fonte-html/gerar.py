@@ -74,14 +74,14 @@ P[4]=page('vinho',f'''
 <div class="a C" style="left:96px;top:960px;font-size:96px;line-height:1.05">a diferença dela era<br>um pedido de ajuda</div>
 {star(900,200,52,'#F4C3BE')}{star(960,290,24,'#D1DCCC')}''','#F0EBE7')
 # 5 — etiquetas inclinadas
-tags=[("“o difícil”",90,500,-5),("“a dramática”",560,490,4),("“o que não para quieto”",150,620,2),("“a que dá trabalho”",430,740,-3)]
+tags=[("“o difícil”",90,540,-5),("“a dramática”",560,530,4),("“o que não para quieto”",150,680,2),("“a que dá trabalho”",430,820,-3)]
 P[5]=page('creme',f'''
 <div class="a P" style="left:90px;top:140px;font-size:40px">Na escola, em casa, nas festas de família…</div>
 <div class="a R" style="left:86px;top:250px;font-size:86px;line-height:1.05">ela ganha<br><span class="C" style="font-size:104px">outros nomes:</span></div>
 '''+''.join(f'<div class="tag P" style="left:{x}px;top:{y}px;transform:rotate({r}deg)">{t}</div>' for t,x,y,r in tags)+f'''
-<div class="a P" style="left:90px;right:90px;top:880px;font-size:38px">Mas nenhum desses apelidos conta <b>quem ela é de verdade.</b></div>
-<div class="a C c" style="left:0;right:0;top:1040px;font-size:84px;line-height:1.1">ela é muito mais<br>do que o rótulo</div>
-{heart(940,620,58)}{star(70,760,40,'#F4C3BE')}''')
+<div class="a P" style="left:90px;right:90px;top:1020px;font-size:44px">Mas nenhum desses apelidos conta <b>quem ela é de verdade.</b></div>
+
+{heart(940,690,58)}{star(70,840,40,'#F4C3BE')}''')
 # 6 — arco com a ovelhinha de óculos
 P[6]=page('rosa',f'''
 {arch(80,250,420,600,LG,'50% 30%')}
@@ -98,7 +98,7 @@ P[7]=page('creme',f'''
 <div class="ph" style="right:70px;top:110px;width:250px;height:300px;border-radius:48% 52% 45% 55%/55% 45% 55% 45%;transform:rotate(6deg);border:8px solid #fff;box-shadow:12px 12px 0 #F4C3BE"><img src="{L3}" style="object-position:50% 20%"></div>
 <div class="a R" style="left:86px;top:200px;font-size:96px;line-height:1">Às vezes<br>ela é…</div>
 '''+''.join(f'<div class="a P" style="left:90px;right:90px;top:{470+i*118}px;font-size:40px;padding-bottom:22px;border-bottom:3px solid #D1DCCC"><b style="color:#9B506E">•</b>&nbsp; {t}</div>' for i,t in enumerate(rows))+f'''
-<div class="a C" style="left:90px;right:60px;top:960px;font-size:62px;line-height:1.12">e às vezes sou eu, ouvindo tudo isso com o coração apertado e cheio de esperança</div>
+<div class="a C" style="left:90px;right:60px;top:990px;font-size:70px;line-height:1.15">e às vezes sou eu,<br>torcendo por cada uma delas</div>
 {heart(60,140,44)}''')
 # 8 — vinho, título em adesivo
 P[8]=page('vinho',f'''
@@ -125,9 +125,9 @@ P[10]=page('creme',f'''
 <div class="a R c" style="left:0;right:0;top:150px;font-size:100px">Me ajuda a escolher?</div>
 <div class="a C c" style="left:0;right:0;top:280px;font-size:84px">o nome da nossa ovelhinha</div>
 {cardh}
-<div class="a P c" style="left:0;right:0;top:960px;font-size:38px"><b>Comenta o seu favorito</b> ou sugere outro!</div>
-<div class="a P c" style="left:0;right:0;top:1030px;font-size:34px">O nome escolhido será revelado na próxima sexta.</div>
-<div class="a C c" style="left:0;right:0;top:1110px;font-size:62px">quem é a ovelhinha da sua família?</div>
+<div class="a P c" style="left:0;right:0;top:1000px;font-size:40px"><b>Comenta o seu favorito</b> ou sugere outro!</div>
+<div class="a P c" style="left:0;right:0;top:1080px;font-size:36px">O nome escolhido será revelado na próxima sexta.</div>
+
 {heart(960,70,46)}{star(50,80,40,'#F4C3BE')}''')
 os.makedirs(S+'car/html',exist_ok=True)
 for k,v in P.items(): open(S+f'car/html/slide-{k:02d}.html','w').write(v)
