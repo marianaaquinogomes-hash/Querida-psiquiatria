@@ -11,3 +11,9 @@ E quem vai escolher são vocês. As opções são Mel, Canela, Cacau ou Nina, ca
 A votação fica aberta durante a semana e o nome escolhido será revelado na próxima sexta, dia 11/12. Ela está esperando o seu voto! 💕
 
 #PsiquiatriaInfantil #Sextou #MãeAtípica
+
+## Story de divulgação (story-ela-nasceu.png)
+
+1. Suba a arte no story.
+2. No espaço abaixo de "vote nos comentários do post ↓", compartilhe o post: abra o post no feed, toque no avião de papel e escolha "Adicionar ao story". Ou use a figurinha **Link** ou **Menção** com @queridapsiquiatria.
+3. Opcional: figurinha de **pergunta** com "Sugere outro nome pra ela 🐑".
