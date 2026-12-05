@@ -40,10 +40,10 @@ E de óculos, porque o convite é sempre o mesmo:
 enxergar a criança por trás do comportamento.
 
 ## Slide 7
-Às vezes ela é a criança que não cabe no padrão.
-Às vezes, a mãe que chora escondida no carro.
-Às vezes, o pai que se reconheceu no filho.
-Às vezes, a avó tentando entender um mundo novo.
+Às vezes ela é a criança que sente o mundo mais alto.
+Às vezes, a mãe que faz de tudo e ainda acha pouco.
+Às vezes, o pai que aprende junto, dia após dia.
+Às vezes, a avó que ama do jeito que sabe.
 *e às vezes sou eu, torcendo por cada uma delas*
 
 ## Slide 8

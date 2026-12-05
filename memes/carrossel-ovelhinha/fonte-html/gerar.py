@@ -93,7 +93,7 @@ P[6]=page('rosa',f'''
 <div class="a P" style="left:90px;right:90px;top:1000px;font-size:38px;text-align:center">E de óculos, porque o convite é sempre o mesmo:<br><b>enxergar a criança por trás do comportamento.</b></div>
 {heart(40,190,60)}{star(980,200,40,'#fff')}{star(940,1080,26,'#D1DCCC')}''')
 # 7 — lista com linhas + oval
-rows=["a criança que não cabe no padrão.","a mãe que chora escondida no carro.","o pai que se reconheceu no filho.","a avó tentando entender um mundo novo."]
+rows=["a criança que sente o mundo mais alto.","a mãe que faz de tudo e ainda acha pouco.","o pai que aprende junto, dia após dia.","a avó que ama do jeito que sabe."]
 P[7]=page('creme',f'''
 <div class="ph" style="right:70px;top:110px;width:250px;height:300px;border-radius:48% 52% 45% 55%/55% 45% 55% 45%;transform:rotate(6deg);border:8px solid #fff;box-shadow:12px 12px 0 #F4C3BE"><img src="{L3}" style="object-position:50% 20%"></div>
 <div class="a R" style="left:86px;top:200px;font-size:96px;line-height:1">Às vezes<br>ela é…</div>
