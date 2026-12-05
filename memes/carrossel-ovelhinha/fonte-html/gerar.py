@@ -93,11 +93,11 @@ P[6]=page('rosa',f'''
 <div class="a P" style="left:90px;right:90px;top:1000px;font-size:38px;text-align:center">E de óculos, porque o convite é sempre o mesmo:<br><b>enxergar a criança por trás do comportamento.</b></div>
 {heart(40,190,60)}{star(980,200,40,'#fff')}{star(940,1080,26,'#D1DCCC')}''')
 # 7 — lista com linhas + oval
-rows=["a criança que sente o mundo mais alto.","a mãe que faz de tudo e ainda acha pouco.","o pai que aprende junto, dia após dia.","a avó que ama do jeito que sabe."]
+rows=["a criança que sente o mundo mais alto.","a mãe que faz de tudo e ainda acha pouco.","o pai que trocou certezas por perguntas.","a avó que acredita no neto antes de todo mundo.","o avô que vira cúmplice nas brincadeiras."]
 P[7]=page('creme',f'''
 <div class="ph" style="right:70px;top:110px;width:250px;height:300px;border-radius:48% 52% 45% 55%/55% 45% 55% 45%;transform:rotate(6deg);border:8px solid #fff;box-shadow:12px 12px 0 #F4C3BE"><img src="{L3}" style="object-position:50% 20%"></div>
 <div class="a R" style="left:86px;top:200px;font-size:96px;line-height:1">Às vezes<br>ela é…</div>
-'''+''.join(f'<div class="a P" style="left:90px;right:90px;top:{470+i*118}px;font-size:40px;padding-bottom:22px;border-bottom:3px solid #D1DCCC"><b style="color:#9B506E">•</b>&nbsp; {t}</div>' for i,t in enumerate(rows))+f'''
+'''+''.join(f'<div class="a P" style="left:80px;right:50px;top:{455+i*102}px;font-size:35px;letter-spacing:-.02em;white-space:nowrap;padding-bottom:18px;border-bottom:3px solid #D1DCCC"><b style="color:#9B506E">•</b>&nbsp; {t}</div>' for i,t in enumerate(rows))+f'''
 <div class="a C" style="left:90px;right:60px;top:990px;font-size:70px;line-height:1.15">e às vezes sou eu,<br>torcendo por cada uma delas</div>
 {heart(60,140,44)}''')
 # 8 — vinho, título em adesivo

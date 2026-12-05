@@ -40,10 +40,12 @@ E de óculos, porque o convite é sempre o mesmo:
 enxergar a criança por trás do comportamento.
 
 ## Slide 7
-Às vezes ela é a criança que sente o mundo mais alto.
-Às vezes, a mãe que faz de tudo e ainda acha pouco.
-Às vezes, o pai que aprende junto, dia após dia.
-Às vezes, a avó que ama do jeito que sabe.
+Às vezes ela é…
+• a criança que sente o mundo mais alto.
+• a mãe que faz de tudo e ainda acha pouco.
+• o pai que trocou certezas por perguntas.
+• a avó que acredita no neto antes de todo mundo.
+• o avô que vira cúmplice nas brincadeiras.
 *e às vezes sou eu, torcendo por cada uma delas*
 
 ## Slide 8
