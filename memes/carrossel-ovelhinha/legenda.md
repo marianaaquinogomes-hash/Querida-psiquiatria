@@ -1,9 +1,9 @@
-# Legenda: a história da ovelhinha
+# Legenda escolhida: carrossel da ovelhinha
 
-Era uma vez uma ovelhinha que não cabia no rebanho. 🐑 Ela sentia demais, perguntava demais, se mexia demais. E, sem ninguém combinar, virou “a ovelha negra da família”.
+Ela já tem óculos, já tem história e já tem lugar garantido no feed toda sexta. Só falta o mais importante: o nome. 🐑
 
-Na escola, em casa e nas festas de família, ela ganha outros nomes: “o difícil”, “a dramática”, “a que dá trabalho”… mas nenhum desses apelidos conta quem ela é de verdade. Foi pensando nela, e em cada mãe, pai e avó que tenta entendê-la, que nasceu a nossa ovelhinha: nem branca como o rebanho espera, nem negra como o rótulo diz. Marrom, do jeitinho dela. 🤎
+A nossa ovelhinha nasceu inspirada naquela figura que toda família conhece: a que não segue o padrão e acaba carregando um rótulo. Ela chega para lembrar que ser diferente nunca foi estar errado, e que por trás de todo apelido existe uma criança inteira, cheia de história.
 
-A partir de agora, ela aparece aqui toda sexta. Mas antes ela precisa de um nome, e eu queria muito que vocês escolhessem comigo: Mel, Canela, Cacau ou Nina? Ou deixa a sua sugestão nos comentários. O nome vencedor será revelado na próxima sexta. 💕
+Agora é com vocês. Qual nome combina mais com ela: Mel, Canela, Cacau ou Nina? Comenta aqui e marca alguém que também precisa conhecer a nossa ovelhinha. O nome mais votado será revelado na próxima sexta! 💕
 
-#PsiquiatriaInfantil #SaúdeMentalInfantil #MãeAtípica #Sextou
+#PsiquiatriaInfantil #Sextou #MãeAtípica
