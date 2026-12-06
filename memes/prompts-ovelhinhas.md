@@ -96,3 +96,31 @@ Para NÃO parecer imagem de IA: fotografia real com lente 35mm, f/2.8, luz suave
 Formato vertical 4:5.
 
 Se o ChatGPT recusar ou ficar estranho: "Mostre a ovelhinha já fora do banho, enrolada na toalha, com as duas manchinhas de leite na toalha e a patinha na barriga, com cara de dor."
+
+---
+
+# Carrossel "A primeira semana que ninguém posta": prompts dos demais slides
+
+## BLOCO BASE (cole no final de cada prompt abaixo)
+
+Personagens: pelúcias artesanais com lã marrom-caramelo encaracolada, orelhas caídas e focinho rosado. Mãe ovelha: óculos redondos de tartaruga. Pai ovelha: um pouco maior, óculos de armação fina, camisa de linho verde-sálvia. Ovelhinha bebê: óculos redondos de tartaruga em miniatura, pulseirinha rosa da maternidade, paninho de coraçõezinhos.
+Paleta: rosa-pó (#F4C3BE), creme (#F0EBE7), verde-sálvia (#D1DCCC), marrom e toques de vinho (#421E28).
+Para NÃO parecer imagem de IA: fotografia real (lente 35mm, f/2), luz natural ou de abajur, granulação sutil de filme; pelúcias com textura artesanal verdadeira (fios soltos, costuras visíveis, lã irregular); cores suaves, sem saturação exagerada, sem brilho plástico, sem aspecto de render 3D ou desenho; composição natural e levemente descentralizada; proporções realistas; nenhum texto, letra ou número na imagem. Formato vertical 4:5.
+
+## Slide 2 · Sono em pedacinhos (casal na madrugada)
+Usando as imagens anexas como referência dos personagens, crie uma fotografia realista do quarto do casal de ovelhas às 3 da manhã. A mãe está sentada na cama, encostada na cabeceira, com a bebê no colo, os olhos quase fechando e os óculos tortos. O pai está ao lado, deitado de bruços, dormindo de boca aberta com um braço caído para fora da cama, ainda segurando uma fralda limpa. Na mesa de cabeceira: um relógio analógico com os ponteiros perto das 3h (sem números legíveis), uma mamadeira e uma luminária baixa e quente. Lençóis bagunçados, travesseiro no chão. Clima: exaustão com ternura.
+
+## Slide 5 · Hormônios + cansaço (emoções à flor da pele)
+Usando as imagens anexas como referência dos personagens, crie uma fotografia realista e delicada da mãe ovelha sentada no chão do quarto do bebê, encostada no berço, com a bebê dormindo no colo. Ela chora baixinho e sorri ao mesmo tempo, enxugando uma lágrima por baixo dos óculos com a ponta da manta. Ao lado, o celular com a tela acesa mostrando imagens desfocadas e coloridas de outras famílias "perfeitas" (sem texto legível). Luz suave de fim de tarde entrando pela janela. Clima: vulnerável e humano, sem dramatização.
+
+## Slide 6 · E o pai? (transição de papel)
+Usando as imagens anexas como referência dos personagens, crie uma fotografia realista do pai ovelha sozinho com a bebê pela primeira vez, no trocador. Ele segura a fralda de cabeça para baixo com expressão de concentração e leve pânico (sobrancelhas levantadas, língua para o canto da boca). Sobre o trocador, um livro de cuidados com o bebê aberto (páginas sem texto legível), lenços umedecidos espalhados e um pacote de fraldas aberto. A bebê olha para ele tranquila. Na parede, a sombra da mãe aparecendo na porta, observando com carinho. Clima: humor terno e vontade de acertar.
+
+## Slide 7 · Pequenos atritos
+Usando as imagens anexas como referência dos personagens, crie uma fotografia realista da cozinha de madrugada, iluminada só pela luz da geladeira aberta e por uma luminária baixa. A mãe ovelha, de roupão verde-sálvia e coque despenteado, e o pai ovelha, de camiseta amassada, estão frente a frente, cada um segurando uma mamadeira diferente, com expressões de irritação cansada (sobrancelhas franzidas, um deles com a patinha levantada explicando algo). Na bancada: louça acumulada, esterilizador de mamadeiras, uma lista de tarefas presa na geladeira com ímã (sem texto legível). Clima: tensão leve e cansada, quase cômica, nada agressivo.
+
+## Slide 8 · Cumplicidade no caos (na mesma trincheira)
+Usando as imagens anexas como referência dos personagens, crie uma fotografia realista do casal de ovelhas dando o primeiro banho na bebê, juntos, numa banheira de bebê sobre a bancada do banheiro. O pai segura a cabecinha com todo o cuidado, a mãe passa a esponja, e os dois sorriem um para o outro, cansados e cúmplices. A bebê, de óculos, está tranquila na água morna. Ao redor: toalha com capuz rosa, frascos sem rótulo, patinho de borracha, termômetro de banheira. Luz quente e vapor leve. Clima: parceria, ternura e caos organizado.
+
+## Slide 9 · Fechamento (vocês estão fazendo o melhor que podem)
+Usando as imagens anexas como referência dos personagens, crie uma fotografia realista da família de ovelhas dormindo junta no sofá da sala no fim da tarde: o pai sentado com a cabeça tombada para trás, a mãe recostada no ombro dele, a bebê dormindo no peito da mãe, coberta pela manta de tricô rosa. Ao redor, o caos da primeira semana: almofadas no chão, uma pilha de roupinhas para dobrar, xícaras na mesinha, uma bolsa de maternidade marrom com detalhes verde-sálvia aberta. Luz dourada entrando pela janela. Clima: paz no meio do caos, amor e alívio.
