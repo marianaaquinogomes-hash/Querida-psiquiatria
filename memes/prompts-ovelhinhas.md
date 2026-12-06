@@ -56,3 +56,43 @@ Para NÃO parecer imagem de IA: fotografia real com lente 35mm, f/2, luz única 
 Formato vertical 4:5.
 
 Ajustes: se ficar triste demais, "deixe a expressão mais doce: cansada, mas com um sorriso de amor"; se ficar perfeita demais, "deixe mais despenteada e real, com a lã bagunçada e o roupão amassado".
+
+## Mãe ovelha amamentando com dor
+
+Usando a mãe ovelha e a ovelhinha bebê das imagens anexas como referência de personagens, crie uma fotografia realista e delicada de um momento da primeira semana em casa.
+
+Personagens: pelúcias artesanais com lã marrom-caramelo encaracolada, orelhas caídas e focinho rosado. A mãe usa os óculos redondos de tartaruga; a bebê usa os óculos em miniatura e a pulseirinha rosa da maternidade.
+
+Cena: a mãe está sentada numa poltrona de amamentação creme, amamentando a bebê no colo. A bebê está aninhada de lado, enrolada numa manta de tricô rosa, e a amamentação é sugerida de forma discreta, coberta por uma fralda de pano estampada com coraçõezinhos e pelo roupão verde-sálvia entreaberto. Nada explícito.
+
+Expressão da mãe: dor contida misturada com carinho. Olhos apertados, sobrancelhas franzidas, dentes levemente cerrados e uma patinha apertando o braço da poltrona, enquanto a outra segura a bebê com todo o cuidado. A bebê mama tranquila, sem perceber nada. Ao lado: almofada de amamentação, copo d'água com canudo, pomada fechada sem rótulo e uma fralda de pano dobrada.
+
+Ambiente: quarto do bebê de manhã, luz natural suave vindo da janela com cortina rosa-claro, berço branco e móbile de nuvens desfocados ao fundo.
+
+Paleta: rosa-pó (#F4C3BE), creme (#F0EBE7), verde-sálvia (#D1DCCC), marrom e toques de vinho (#421E28).
+
+Para NÃO parecer imagem de IA: fotografia real com lente 50mm, f/2, luz de janela e granulação sutil de filme. Pelúcias com textura artesanal verdadeira (fios soltos, costuras visíveis, lã irregular). Cores suaves, sem saturação exagerada, sem brilho plástico e sem aspecto de render 3D ou desenho. Composição natural e levemente descentralizada. Proporções realistas. Nenhum texto, letra ou número na imagem.
+
+Formato vertical 4:5.
+
+Ajustes: se a dor ficar exagerada, "deixe a dor mais sutil, só os olhos apertados e a patinha segurando firme"; se não aparecer, "mostre melhor no rosto que está doendo, mas com carinho pela bebê".
+
+## Mãe ovelha no banho: leite vazando e dor nos pontos
+
+Usando a mãe ovelha da imagem anexa como referência de personagem, crie uma fotografia realista, delicada e bem-humorada de um momento da primeira semana pós-parto.
+
+Personagem: pelúcia artesanal com lã marrom-caramelo encaracolada, orelhas caídas, focinho rosado e os óculos redondos de tartaruga levemente embaçados pelo vapor.
+
+Cena: banheiro claro, logo depois do banho, ao lado do boxe de vidro embaçado. A mãe está enrolada numa toalha felpuda creme (presa acima do peito, cobrindo todo o corpo) e tem uma toalhinha rosa enrolada como turbante na cabeça, com tufos de lã molhada escapando. Na toalha, na altura do peito, aparecem duas pequenas manchas úmidas de leite. Uma das patinhas está apoiada com cuidado na parte baixa da barriga, sobre a toalha, na região dos pontos da cesariana, e a outra se segura no puxador do boxe. Nada explícito: a toalha cobre tudo.
+
+Expressão: olhos fechados com força, boca em careta de dor e levemente curvada para frente, como quem se mexeu rápido demais. Um toque de humor, sem drama.
+
+Detalhes: vapor no ar, espelho embaçado, tapete de banheiro verde-sálvia, gotinhas no vidro do boxe, um absorvente de seio em cima da pia, um roupão rosa-claro pendurado na porta.
+
+Paleta: creme (#F0EBE7), rosa-pó (#F4C3BE), verde-sálvia (#D1DCCC), azulejos claros e luz quente.
+
+Para NÃO parecer imagem de IA: fotografia real com lente 35mm, f/2.8, luz suave e difusa pelo vapor e granulação sutil de filme. Pelúcia com textura artesanal verdadeira (lã molhada, fios soltos, costuras visíveis). Cores naturais, sem saturação exagerada, sem brilho plástico e sem aspecto de render 3D ou desenho. Composição natural e proporções realistas. Nenhum texto, letra ou número na imagem.
+
+Formato vertical 4:5.
+
+Se o ChatGPT recusar ou ficar estranho: "Mostre a ovelhinha já fora do banho, enrolada na toalha, com as duas manchinhas de leite na toalha e a patinha na barriga, com cara de dor."
