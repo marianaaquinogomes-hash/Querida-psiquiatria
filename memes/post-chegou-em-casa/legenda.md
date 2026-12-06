@@ -1,13 +1,13 @@
-# Post: Ela chegou em casa! (7 slides)
+# Post: Chegamos em casa! (7 slides, formato meme)
 
-1) Ela chegou em casa! · 2) Amamentar dói? + dica · 3) Até a blusa dói (rosquinhas protetoras) · 4) Missões impossíveis + banho e pontos · 5) Plantão da mamada (3/3h, peso de nascimento, hipoglicemia) · 6) Felicidade e exaustão · 7) Qual foi a missão mais difícil? (CTA)
+1) Chegamos em casa! só falta um detalhe: o nome dela (Mel, Canela, Cacau, Nina) · 2) Primeira mamada em casa · 3) Quando até a blusa dói · 4) Primeiro banho pós-parto · 5) 3h da manhã · 6) Nunca fui tão feliz… nem tão cansada · 7) Fim da primeira semana
 
 ## Legenda
 
-A nossa ovelhinha chegou em casa! 🐑💕 E, junto com ela, chegaram também as madrugadas de alarme, a rosquinha protetora maior do que o esperado e aquele coque que já não sai mais da cabeça.
+Chegamos em casa! 🐑 E, se você já passou pela primeira semana com um bebê, provavelmente vai se reconhecer em algum desses slides (ou em todos).
 
-Os primeiros dias com um bebê são cheios de amor, mas também de dor para amamentar, pontos que incomodam até no banho e pais que viram despertadores ambulantes, acordando o bebê para mamar de 3 em 3 horas, mesmo quando ele não chora. Felicidade e exaustão cabem, sim, no mesmo colo.
+Mamada que dói, rosquinha protetora na blusa, cabelo sem lavar e alarme de 3 em 3 horas para acordar o bebê, mesmo dormindo, porque nos primeiros dias ele precisa recuperar o peso de nascimento.
 
-Agora conta pra gente: qual foi a missão mais difícil dos primeiros dias? Salva este post e envia para quem acabou de ter bebê. Toda sexta tem novidade da nossa ovelhinha por aqui!
+Agora me ajuda com duas coisas: comenta qual slide é você e vota no nome dela: Mel, Canela, Cacau ou Nina? 💕
 
 #PsiquiatriaInfantil #Puerpério #MaternidadeReal
