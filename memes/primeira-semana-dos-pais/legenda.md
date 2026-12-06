@@ -1,6 +1,6 @@
 # Carrossel: a primeira semana que ninguém posta (9 slides)
 
-1) Capa · 2) Sono em blocos de 2 a 3h · 3) Missões impossíveis (lavar o cabelo, dormir 3h seguidas, água gelada, pijama, grupo da família) · 4) O corpo também está se recuperando (leite vazando, dor no bico do peito, cólicas, pontos) · 5) Hormônios + cansaço e cobrança materna · 6) E o pai? Transição de papel · 7) Pequenos atritos · 8) Cumplicidade no caos · 9) Vocês estão fazendo o melhor que podem + quando procurar ajuda
+1) Capa · 2) Sono em blocos de 2 a 3h · 3) Missões impossíveis dos primeiros dias (lavar o cabelo, dormir 3h seguidas, trocar o pijama antes do meio-dia) · 4) O corpo também está se recuperando (leite vazando, dor no bico do peito, cólicas, pontos) · 5) Hormônios + cansaço e cobrança materna · 6) E o pai? Transição de papel · 7) Pequenos atritos · 8) Cumplicidade no caos · 9) Vocês estão fazendo o melhor que podem + quando procurar ajuda
 
 ## Legenda
 
