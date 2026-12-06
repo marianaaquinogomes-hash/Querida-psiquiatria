@@ -1,13 +1,15 @@
 # Post: Chegamos em casa! (7 slides, formato meme)
 
-1) Chegamos em casa! só falta um detalhe: o nome dela (Mel, Canela, Cacau, Nina) · 2) Primeira mamada em casa · 3) Quando até a blusa dói · 4) Primeiro banho pós-parto · 5) 3h da manhã (alarmes 00h, 03h, 06h) · 6) Nunca fui tão feliz… nem tão cansada · 7) Primeiros dias em casa
+1) Chegamos em casa! (votação do nome: Mel, Canela, Cacau, Nina) · 2) A primeira mamada em casa · 3) Quando até a blusa dói · 4) O primeiro banho em casa · 5) 3h da manhã (alarmes 00h, 03h, 06h) · 6) Cansada e despenteada · 7) Primeiros dias em casa
 
 ## Legenda
 
-Chegamos em casa! 🐑 E, se você já passou pelos primeiros dias com um bebê em casa, provavelmente vai se reconhecer em algum desses slides (ou em todos).
+Chegamos em casa! 🐑🤍
 
-Mamada que dói, rosquinha protetora na blusa, cabelo sem lavar e alarme de 3 em 3 horas para acordar o bebê, mesmo dormindo, porque nos primeiros dias ele precisa recuperar o peso de nascimento.
+Os primeiros dias com um bebê são assim: o coração transbordando e o corpo pedindo um descanso que demora a chegar. Tem mamada que dói, rosquinha na blusa, cabelo esperando a vez e alarme tocando de 3 em 3 horas, porque nessa fase o bebê precisa mamar com frequência para recuperar o peso de nascimento, mesmo quando está dormindo.
 
-Agora me ajuda com duas coisas: comenta qual slide é você e vota no nome dela: Mel, Canela, Cacau ou Nina? 💕
+Se alguma dessas cenas é a sua agora, fica o carinho: você não está sozinha nisso.
+
+E me conta aqui embaixo qual nome combina mais com ela: Mel, Canela, Cacau ou Nina?
 
 #PsiquiatriaInfantil #Puerpério #MaternidadeReal
