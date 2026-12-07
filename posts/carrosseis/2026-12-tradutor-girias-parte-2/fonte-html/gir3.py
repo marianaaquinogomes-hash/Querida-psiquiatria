@@ -133,7 +133,7 @@ P[12]=pg('rosa',f'''
 {epa('Talvez até tenha ouvido seus pais dizerem:',90,995,AMEIXA,48)}
 {bal('“Essa geração está perdida!”','d',VINHO,CREME,1075,52)}''')
 # 13 encerramento B
-arco=f'<svg width="74" height="40" viewBox="0 0 74 40" style="vertical-align:-4px;margin-left:10px"><g fill="none" stroke-width="7" stroke-linecap="round"><path d="M6 38 A31 31 0 0 1 68 38" stroke="{ROSE}"/><path d="M16 38 A21 21 0 0 1 58 38" stroke="{PESSEGO}"/><path d="M26 38 A11 11 0 0 1 48 38" stroke="{SALVIA}"/></g></svg>'
+arco=f'<img src="file://{S}simbolo.png" style="height:58px;vertical-align:-6px;margin-left:14px">'
 P[13]=pg('creme',f'''
 <div class="a c" style="left:80px;right:80px;top:150px"><div class="Rb" style="font-size:86px;line-height:1">Hoje, você está do outro lado da conversa.</div></div>
 <div class="a P c" style="left:140px;right:140px;top:400px;font-size:34px;line-height:1.4">E conhecer um pouquinho do universo do seu adolescente também é uma forma de dizer:</div>

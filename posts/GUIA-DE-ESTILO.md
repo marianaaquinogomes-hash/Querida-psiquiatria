@@ -12,7 +12,7 @@
   - Barra da Tijuca (sábados quinzenais): Clínica Almada, Shopping Vogue Square, Av. das Américas, 8585, sala 484.
   - Botafogo: SPIA · IPUB-UFRJ, Av. Venceslau Brás, 71, Campus da Praia Vermelha.
   - Teleatendimento: consultas por vídeo.
-- Foto oficial e logo: `posts/marca/`. Slide final de contato: modelo em `posts/carrosseis/2026-11-demora-em-procurar-ajuda/slide-12.png`.
+- Foto oficial e logo: `posts/marca/`. Assinatura dos slides: usar o símbolo do logo (`posts/marca/simbolo-logo.png`), nunca arco-íris ou outro desenho no lugar. Slide final de contato: modelo em `posts/carrosseis/2026-11-demora-em-procurar-ajuda/slide-12.png`.
 - No site há a escala SNAP-IV (triagem de TDAH) para pais e professores.
 - Também atua no **serviço público** (fato fornecido por ela; pode ser citado quando fizer sentido).
 - Não é mãe: nunca escrever como mãe nem citar vida familiar.

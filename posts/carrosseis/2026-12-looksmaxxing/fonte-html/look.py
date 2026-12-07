@@ -6,7 +6,7 @@ def T(t,fs=80,l=90,top=110,w=900,c='inherit',center=False):
 def Pt(t,l,top,w,fs=30,c='inherit',extra=''):
     return f'<div class="a P" style="left:{l}px;top:{top}px;width:{w}px;font-size:{fs}px;line-height:1.42;color:{c};{extra}">{t}</div>'
 def kick(t,c=AMEIXA): return f'<div class="a P" style="left:90px;top:80px;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:{c}">{t}</div>'
-arco=f'<svg width="70" height="38" viewBox="0 0 74 40" style="vertical-align:-2px;margin-left:12px"><g fill="none" stroke-width="7" stroke-linecap="round"><path d="M6 38 A31 31 0 0 1 68 38" stroke="{ROSE}"/><path d="M16 38 A21 21 0 0 1 58 38" stroke="{PESSEGO}"/><path d="M26 38 A11 11 0 0 1 48 38" stroke="{SALVIA}"/></g></svg>'
+arco=f'<img src="file://{S}simbolo.png" style="height:58px;vertical-align:-6px;margin-left:14px">'
 P={}
 # 1 capa: espelho
 P[1]=pg('creme',f'''
