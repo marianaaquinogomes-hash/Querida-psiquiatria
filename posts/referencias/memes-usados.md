@@ -117,7 +117,7 @@ Atualização (dez/2026): a capa do tradutor de gírias passou a ser a foto da S
 ## Tradutor de gírias, parte 2 (dez/2026)
 | Foto | Onde |
 |---|---|
-| n112 (turma na festa) — 1Qc9IaqBz5LZ4m8WpPSbwKWmF_cgGz-Y6 | capa |
+| n110 (amigas fazendo arminha) — 1P1E-Uw7hLeYwmJQS1E8IjFt0cQIUOrmF | capa (a n112 saiu e segue livre) |
 | cabine Sex Education: menina de coques | slide 2 (old/serviu) |
 | n093 (bebê de língua de fora) | slide 3 (hitar/flopar) |
 | Outer Banks casal | slide 4 (situationship/ghosting) |

@@ -41,7 +41,7 @@ P[1]=pg('creme',f'''
 <div class="a" style="left:90px;top:120px"><div class="Rb" style="font-size:124px">Flopou?<br>Ghosting?<br>Red flag?</div></div>
 <div class="a" style="right:90px;top:110px">{pill('Parte 2',PESSEGO,VINHO,34,4)}</div>
 <div class="a" style="left:700px;top:300px">{ep('Calma.',AMEIXA,60)}<div class="R" style="font-size:62px;line-height:1;margin-top:6px">Eu ainda<br>traduzo.</div></div>
-{foto('n112','50% 35%',90,560,900,580)}
+{foto('n110','50% 30%',90,560,900,580)}
 <div class="a c" style="left:0;right:0;top:1170px;z-index:7">{pill('Um tradutor das gírias adolescentes para pais.',VINHO,CREME,32)}</div>''')
 # 2 old / serviu
 P[2]=pg('rosa',f'''
