@@ -105,3 +105,5 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 1N65RBHzwAV26PbIaTCtmBkjh3RwR__6k | carrossel tradutor de gírias (Sex Education armários, slide 4) |
 | 1zstv-KVutg1cRJdoZcrAcIhPl0MuI4VE | carrossel tradutor de gírias (Gossip Girl, slide 6) |
 | 1avXrjObw547KzIdHMcG7zstB0IDgOyFJ | carrossel tradutor de gírias (cabine de fotos Sex Education: usado só o retrato da menina com dedo na boca, slide 7; os outros retratos seguem livres) |
+| 1P1E-Uw7hLeYwmJQS1E8IjFt0cQIUOrmF | carrossel tradutor de gírias v2 (n110, capa) |
+| 1DDlJtbo0U1hDvDv3SwahRiMl3lRwsb0A | carrossel tradutor de gírias v2 (n113, encerramento) |
