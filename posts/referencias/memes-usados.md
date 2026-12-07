@@ -122,9 +122,9 @@ Atualização (dez/2026): a capa do tradutor de gírias passou a ser a foto da S
 | n093 (bebê de língua de fora) | slide 3 (hitar/flopar) |
 | Outer Banks casal | slide 4 (situationship/ghosting) |
 | n057 (meninas com boás) | slide 5 (FOMO) |
-| Pretty Little Liars | slide 6 (aesthetic/glow up) |
+| n067 (menina de óculos brancos) | slide 6 (aesthetic/glow up); Pretty Little Liars saiu e segue livre |
 | Sex Education: Maeve | slide 7 (red flag/stalkear) |
-| cabine Sex Education: menina com dedo na boca | slide 8 (low profile/exposed) |
+| n045 (criança escondida na estante) | slide 8 (low profile/exposed); a menina com dedo na boca saiu e segue livre |
 | cabine Sex Education: menino desconfiado | slide 9 (cringe) |
 | n007 (menina tímida) e The O.C. | slide 10 (crush/shippar) |
 | n109 (amigas no sofá) | slide 12 (encerramento) |

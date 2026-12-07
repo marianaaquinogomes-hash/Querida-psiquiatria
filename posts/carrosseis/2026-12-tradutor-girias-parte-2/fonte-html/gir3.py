@@ -77,7 +77,7 @@ P[5]=pg('rosa',f'''
 {bal('“Mãe, todo mundo vai! Só eu que não vou?”','d',VINHO,CREME,1060,48,760)}''')
 # 6 aesthetic / glow up
 P[6]=pg('creme',f'''
-{foto('jantou','50% 30%',90,110,430,560)}
+{foto('n067','50% 40%',90,110,430,560)}
 {lab('Hoje eles<br>chamam de...',570,140)}{termo('aesthetic',562,250,98)}
 {epa('Mas na sua época era...',570,370,AMEIXA,40)}{trad('Ter tudo combinando, cheio de estilo.',570,435,420,48)}
 {lab('Hoje eles chamam de...',90,730)}{termo('glow up',82,775,140)}
@@ -94,7 +94,7 @@ P[7]=pg('rosa',f'''
 <div class="a" style="left:90px;top:1110px">{pill('“Fuxicar a vida dos outros.”',VINHO,CREME,46,-2)}</div>''')
 # 8 low profile / exposed
 P[8]=pg('vinho',f'''
-{foto('brain','50% 30%',90,110,400,540)}
+{foto('n045','50% 50%',90,110,400,540)}
 {lab('Hoje eles<br>chamam de...',540,140)}{termo('low<br>profile',532,250,116,CREME)}
 {epa('Mas na sua época era...',540,480,PESSEGO,40)}{trad('Ser discreto e não gostar de aparecer.',540,545,450,46,CREME)}
 {lab('Hoje eles chamam de...',90,720)}{termo('exposed',82,765,150,CREME)}
