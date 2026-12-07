@@ -113,3 +113,18 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 Observação: na versão final do tradutor de gírias, a foto da Sex Education nos armários (1N65RBHz...) e o retrato da menina com o dedo na boca saíram do carrossel e voltaram a ficar livres. A n110 (amigas fazendo arminha) também saiu e está livre.
 
 Atualização (dez/2026): a capa do tradutor de gírias passou a ser a foto da Sex Education nos armários (sem os números dos armários). A n112 (turma na festa) voltou a ficar livre. O carrossel ganhou um slide 11 de resumo (IACAPAP, cap. A.5), sem foto, e o encerramento passou a ser o slide 12.
+
+## Tradutor de gírias, parte 2 (dez/2026)
+| Foto | Onde |
+|---|---|
+| n112 (turma na festa) — 1Qc9IaqBz5LZ4m8WpPSbwKWmF_cgGz-Y6 | capa |
+| cabine Sex Education: menina de coques | slide 2 (old/serviu) |
+| n093 (bebê de língua de fora) | slide 3 (hitar/flopar) |
+| Outer Banks casal | slide 4 (situationship/ghosting) |
+| n057 (meninas com boás) | slide 5 (FOMO) |
+| Pretty Little Liars | slide 6 (aesthetic/glow up) |
+| Sex Education: Maeve | slide 7 (red flag/stalkear) |
+| cabine Sex Education: menina com dedo na boca | slide 8 (low profile/exposed) |
+| cabine Sex Education: menino desconfiado | slide 9 (cringe) |
+| n007 (menina tímida) e The O.C. | slide 10 (crush/shippar) |
+| n109 (amigas no sofá) | slide 12 (encerramento) |
