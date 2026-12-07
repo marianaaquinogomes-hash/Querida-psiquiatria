@@ -32,6 +32,7 @@
 - Alternar fundos (rosa, creme, vinho) e misturar slides só de texto com slides com meme ou foto.
 - Pasta de memes no Drive: https://drive.google.com/drive/folders/1nxEbzypMn-_Sr7YFKo7DscS0g5G5c0-4
   - Algumas imagens são **colagens**: recortar cada figurinha antes de usar.
+  - **Fotos vetadas:** a lista "NÃO USAR MAIS" no fim de `posts/referencias/memes-usados.md` nunca deve ser usada.
   - **Memes extras:** fotos enviadas pela Dra. fora do Drive ficam em `posts/referencias/memes-pasta-extra/` (n109 em diante) e também contam como pasta de memes.
   - **Não repetir memes entre posts.** Consultar e atualizar `posts/referencias/memes-usados.md` a cada post. Quando a pasta ganhar fotos novas, atualizar a biblioteca do editor.
 - Quando o conteúdo usar referências, terminar o carrossel com o slide **"Fontes + cartão"** (selo rosa com as referências e o cartão com foto, CRM 52-1253247 e RQE 59.816).

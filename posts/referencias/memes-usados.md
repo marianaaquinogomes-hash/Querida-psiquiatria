@@ -117,14 +117,21 @@ Atualização (dez/2026): a capa do tradutor de gírias passou a ser a foto da S
 ## Tradutor de gírias, parte 2 (dez/2026)
 | Foto | Onde |
 |---|---|
-| n110 (amigas fazendo arminha) — 1P1E-Uw7hLeYwmJQS1E8IjFt0cQIUOrmF | capa (a n112 saiu e segue livre) |
+| n085 (irmãs arrumando o cabelo) | capa (substituiu a n110 e a n112) |
 | cabine Sex Education: menina de coques | slide 2 (old/serviu) |
 | n093 (bebê de língua de fora) | slide 3 (hitar/flopar) |
 | Outer Banks casal | slide 4 (situationship/ghosting) |
 | n057 (meninas com boás) | slide 5 (FOMO) |
-| n067 (menina de óculos brancos) | slide 6 (aesthetic/glow up); Pretty Little Liars saiu e segue livre |
+| n067 (menina de óculos brancos) | slide 6 (aesthetic/glow up); Pretty Little Liars saiu (NÃO USAR) |
 | Sex Education: Maeve | slide 7 (red flag/stalkear) |
-| n045 (criança escondida na estante) | slide 8 (low profile/exposed); a menina com dedo na boca saiu e segue livre |
+| n045 (criança escondida na estante) | slide 8 (low profile/exposed); a menina com dedo na boca saiu (NÃO USAR) |
 | cabine Sex Education: menino desconfiado | slide 9 (cringe) |
 | n007 (menina tímida) e The O.C. | slide 10 (crush/shippar) |
 | n109 (amigas no sofá) | slide 12 (encerramento) |
+
+## ⛔ NÃO USAR MAIS (pedido da Dra., dez/2026)
+Fotos que a Dra. pediu para trocar e não quer ver de novo em nenhum post:
+- n110 — amigas fazendo arminha (Drive 1P1E-Uw7hLeYwmJQS1E8IjFt0cQIUOrmF)
+- n112 — turma na festa (Drive 1Qc9IaqBz5LZ4m8WpPSbwKWmF_cgGz-Y6)
+- Pretty Little Liars (quatro amigas no sofá, foto de série enviada pela Dra.)
+- Cabine de fotos Sex Education: retrato da menina com o dedo na boca (Drive 1avXrjObw547KzIdHMcG7zstB0IDgOyFJ, só esse retrato)
