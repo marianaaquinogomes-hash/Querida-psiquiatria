@@ -7,6 +7,7 @@ def Pt(t,l,top,w,fs=30,c='inherit',extra=''):
     return f'<div class="a P" style="left:{l}px;top:{top}px;width:{w}px;font-size:{fs}px;line-height:1.42;color:{c};{extra}">{t}</div>'
 def kick(t,c=AMEIXA): return f'<div class="a P" style="left:90px;top:80px;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:{c}">{t}</div>'
 arco=f'<img src="file://{S}simbolo.png" style="height:58px;vertical-align:-6px;margin-left:14px">'
+K=lambda k: f'file://{S}ken/{k}.jpg'
 P={}
 # 1 capa: espelho
 P[1]=pg('creme',f'''
@@ -58,13 +59,14 @@ P[5]=pg('vinho',f'''
 {T('Quando a beleza vira uma competição',74,c=CREME)}
 {Pt('Você sabia que existem aplicativos e comunidades que <b>atribuem notas à aparência</b> dos adolescentes?',90,330,900,31,CREME)}
 {pills}
+<div class="a" style="left:780px;top:440px;width:210px;height:210px;border-radius:50%;overflow:hidden;border:6px solid #F4C3BE;z-index:5"><img src="file:///tmp/claude-0/-home-user-Querida-psiquiatria/dd765379-9e4a-53e2-ba7e-a1a50ea79544/scratchpad/ken/simu.jpg" style="width:100%;height:100%;object-fit:cover"></div><div class="a" style="left:780px;top:670px;width:210px;height:210px;border-radius:50%;overflow:hidden;border:6px solid #B36978;z-index:5"><img src="file:///tmp/claude-0/-home-user-Querida-psiquiatria/dd765379-9e4a-53e2-ba7e-a1a50ea79544/scratchpad/ken/kingsley.jpg" style="width:100%;height:100%;object-fit:cover"></div>
 {Pt('Características físicas passam a ser classificadas e comparadas. E, muitas vezes, o adolescente começa a enxergar como defeitos características que antes nem o incomodavam.',90,900,900,29,CREME)}
 <div class="a R" style="left:90px;top:1110px;width:900px;font-size:44px;line-height:1.12;color:{PESSEGO};-webkit-text-stroke:1px {PESSEGO}">O próprio rosto se transforma em um projeto de correção permanente.</div>''',True)
 # 6 algoritmo: feed
-vids=[('Ele assiste a um vídeo sobre cuidados com a pele.','#F8F5EC',VINHO),('Depois, recebe outro sobre definição da mandíbula.',PESSEGO,VINHO),('Outro sobre musculatura.',ROSE,CREME),('Outro sobre como deveria ser um rosto masculino ideal.',VINHO,CREME)]
-feed=''.join(f'''<div style="display:flex;align-items:center;gap:26px;background:{bg};color:{c};border-radius:26px;padding:22px 30px;margin-left:{i*34}px;box-shadow:0 8px 18px rgba(66,30,40,.12)">
-<div style="flex:none;width:54px;height:54px;border-radius:50%;border:3px solid currentColor;display:flex;align-items:center;justify-content:center"><div style="width:0;height:0;border-left:18px solid currentColor;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px"></div></div>
-<div class="P" style="font-size:29px;line-height:1.32">{t}</div></div>''' for i,(t,bg,c) in enumerate(vids))
+vids=[('Ele assiste a um vídeo sobre cuidados com a pele.','#F8F5EC',VINHO,'cera'),('Depois, recebe outro sobre definição da mandíbula.',PESSEGO,VINHO,'scott'),('Outro sobre musculatura.',ROSE,CREME,'ncuti'),('Outro sobre como deveria ser um rosto masculino ideal.',VINHO,CREME,'ryan')]
+feed=''.join(f'''<div style="display:flex;align-items:center;gap:26px;background:{bg};color:{c};border-radius:26px;padding:16px 26px;margin-left:{i*34}px;box-shadow:0 8px 18px rgba(66,30,40,.12)">
+<div style="flex:none;width:96px;height:96px;border-radius:18px;overflow:hidden;position:relative"><img src="{K(k)}" style="width:100%;height:100%;object-fit:cover"></div>
+<div class="P" style="font-size:29px;line-height:1.32">{t}</div></div>''' for i,(t,bg,c,k) in enumerate(vids))
 P[6]=pg('creme',f'''
 {T('O papel do algoritmo',84)}
 <div class="a" style="left:90px;top:250px;width:800px;display:flex;flex-direction:column;gap:20px">{feed}</div>
@@ -75,11 +77,12 @@ P[6]=pg('creme',f'''
 P[7]=pg('rosa',f'''
 {T('Por que isso atrai tanto os adolescentes?',72)}
 {Pt('Na adolescência, o corpo muda em uma velocidade que nem sempre conseguimos acompanhar emocionalmente. É uma fase de construção da identidade, comparação social e busca por pertencimento.',90,300,900,30)}
-{Pt('Para alguns adolescentes, especialmente aqueles que já vivenciam inseguranças, rejeição ou bullying, o looksmaxxing pode oferecer uma <b>falsa sensação de controle.</b>',90,560,900,30)}
-<div class="a" style="left:90px;top:830px;width:900px;height:330px;filter:drop-shadow(0 10px 20px rgba(66,30,40,.16))">{selo(900,330,VINHO)}
+{Pt('Para alguns adolescentes, especialmente aqueles que já vivenciam inseguranças, rejeição ou bullying, o looksmaxxing pode oferecer uma <b>falsa sensação de controle.</b>',90,500,900,30)}
+<div class="a" style="left:90px;top:700px;width:900px;height:230px;border-radius:30px;overflow:hidden"><img src="{K('praia')}" style="width:100%;height:100%;object-fit:cover;object-position:50% 25%"></div>
+<div class="a" style="left:90px;top:960px;width:900px;height:240px;filter:drop-shadow(0 10px 20px rgba(66,30,40,.16))">{selo(900,240,VINHO)}
 <div class="a" style="left:70px;right:70px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;color:{CREME}">
-<div class="R" style="font-size:40px;line-height:1.15;-webkit-text-stroke:1px {CREME}">Talvez ele não esteja procurando apenas um rosto mais bonito.</div>
-<div class="R" style="font-size:40px;line-height:1.15;margin-top:16px;color:{PESSEGO};-webkit-text-stroke:1px {PESSEGO}">Talvez esteja procurando uma maneira de se sentir aceito.</div></div></div>''')
+<div class="R" style="font-size:34px;line-height:1.15;-webkit-text-stroke:1px {CREME}">Talvez ele não esteja procurando apenas um rosto mais bonito.</div>
+<div class="R" style="font-size:34px;line-height:1.15;margin-top:12px;color:{PESSEGO};-webkit-text-stroke:1px {PESSEGO}">Talvez esteja procurando uma maneira de se sentir aceito.</div></div></div>''')
 # 8 meninos sofrem
 cond=['Insatisfação corporal','Ansiedade social','Sintomas depressivos','Transtornos alimentares','Transtorno dismórfico corporal','Dismorfia muscular']
 tags=''.join(f'<div class="P" style="display:inline-block;margin:0 12px 14px 0;padding:10px 24px 12px;border-radius:40px;font-size:27px;font-weight:600;background:{[PESSEGO,SALVIA][i%2]};color:{VINHO}">{t}</div>' for i,t in enumerate(cond))
@@ -88,9 +91,10 @@ P[8]=pg('creme',f'''
 <div class="a" style="left:90px;top:285px">{ep('E esse sofrimento nem sempre é percebido pelos adultos.',AMEIXA,36)}</div>
 {Pt('A preocupação excessiva com a aparência pode estar associada a:',90,380,900,30)}
 <div class="a" style="left:90px;top:485px;width:900px">{tags}</div>
-<div class="a" style="left:90px;top:720px;width:900px;background:#F8F5EC;border-radius:28px;padding:30px 36px;box-sizing:border-box;border-left:6px solid {ROSE}">
+<div class="a" style="left:690px;top:690px;width:300px;height:400px;border-radius:30px;overflow:hidden"><img src="{K('jeans')}" style="width:100%;height:100%;object-fit:cover;object-position:50% 20%"></div>
+<div class="a" style="left:90px;top:720px;width:560px;background:#F8F5EC;border-radius:28px;padding:30px 36px;box-sizing:border-box;border-left:6px solid {ROSE}">
 <div class="P" style="font-size:28px;line-height:1.42">Na <b>dismorfia muscular</b>, por exemplo, a pessoa pode se perceber pequena ou insuficientemente musculosa, mesmo apresentando musculatura desenvolvida.</div></div>
-<div class="a R" style="left:90px;top:1000px;width:900px;font-size:52px;line-height:1.1;-webkit-text-stroke:1.2px {VINHO}">Nem toda dedicação à academia é <span class="C" style="color:{ROSE};-webkit-text-stroke:1px {ROSE};font-size:1.12em">sinônimo de saúde.</span></div>''')
+<div class="a R" style="left:90px;top:1125px;width:900px;font-size:46px;line-height:1.1;-webkit-text-stroke:1.2px {VINHO}">Nem toda dedicação à academia é <span class="C" style="color:{ROSE};-webkit-text-stroke:1px {ROSE};font-size:1.12em">sinônimo de saúde.</span></div>''')
 # 9 sinais
 sinais=['Passa cada vez mais tempo analisando o próprio rosto ou corpo.','Busca constantemente aprovação sobre sua aparência.','Fica irritado ou angustiado quando não consegue seguir suas rotinas estéticas.','Apresenta restrições alimentares ou exercícios excessivos.','Evita fotografias, encontros ou atividades sociais por vergonha do próprio corpo.','Começa a utilizar substâncias ou experimentar práticas perigosas.']
 lst=''.join(f'<div style="display:flex;gap:20px;align-items:flex-start;margin-bottom:14px"><div style="flex:none;width:30px;height:30px;border:3px solid {ROSE};border-radius:8px;margin-top:4px"></div><div class="P" style="font-size:27px;line-height:1.34">{s}</div></div>' for s in sinais)

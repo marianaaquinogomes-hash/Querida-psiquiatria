@@ -135,3 +135,13 @@ Fotos que a Dra. pediu para trocar e não quer ver de novo em nenhum post:
 - n112 — turma na festa (Drive 1Qc9IaqBz5LZ4m8WpPSbwKWmF_cgGz-Y6)
 - Pretty Little Liars (quatro amigas no sofá, foto de série enviada pela Dra.)
 - Cabine de fotos Sex Education: retrato da menina com o dedo na boca (Drive 1avXrjObw547KzIdHMcG7zstB0IDgOyFJ, só esse retrato)
+
+## Looksmaxxing (dez/2026) — fotos do filme Barbie enviadas pela Dra. (textos removidos por recorte)
+| Foto | Onde |
+|---|---|
+| Ken (Ryan Gosling) no pôster de camisa listrada | capa |
+| rostos de Simu Liu e Kingsley Ben-Adir (pôsteres) | slide 5 |
+| rostos de Michael Cera, Scott Evans, Ncuti Gatwa e Ryan Gosling (pôsteres) | slide 6 (miniaturas do feed) |
+| cena da praia com os Kens | slide 7 |
+| Ken de colete jeans | slide 8 |
+| Não usados: montagem com pôsteres de memes (Xurrasco, Maria Odete, Manoel Gomes) e a montagem de 3 pôsteres pequena | — |
