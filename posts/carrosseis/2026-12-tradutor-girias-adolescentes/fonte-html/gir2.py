@@ -23,7 +23,7 @@ P={}
 P[1]=pg('creme',f'''
 <div class="a" style="left:90px;top:120px"><div class="Rb" style="font-size:150px">Cringe?<br>Delulu?<br>Rizz?</div></div>
 <div class="a" style="left:640px;top:330px;width:360px;text-align:left">{ep('Calma.',AMEIXA,70)}<div class="R" style="font-size:70px;margin-top:2px">Eu traduzo.</div></div>
-{foto('n112','50% 30%',90,580,900,560)}
+{foto('capa2','50% 40%',90,580,900,560)}
 <div class="a" style="left:0;right:0;top:1170px;text-align:center;z-index:6">{pill('Um tradutor das gírias adolescentes para pais.',VINHO,CREME,32)}</div>''')
 # 2 farmar aura: palavra gigante + foto sobrepondo a base
 P[2]=pg('rosa',f'''
@@ -99,13 +99,23 @@ P[10]=pg('rose',f'''
 <div class="a c" style="left:0;right:0;top:960px">{ep('Mas na sua época era...',VINHO)}</div>
 <div class="a R c" style="left:0;right:0;top:1040px;font-size:76px;color:{CREME};-webkit-text-stroke:0;{OUT.replace('6px','4px').replace('-6px','-4px').replace('8px','5px')}">“Essa eu não aguento!”</div>''')
 # 11 encerramento
+itens=[('Os amigos no centro','Pertencer ao grupo passa a pesar muito.'),
+('Medo de ser diferente','Receio de parecer estranho ou ficar de fora.'),
+('Senso de justiça','O que é justo ou injusto vira assunto sério.'),
+('Mais privacidade','Querem espaço e confiança no que contam.'),
+('Identidade e paixões','Primeiros amores e descobertas sobre quem são.')]
+li=''.join(f'''<div style="display:flex;gap:34px;align-items:flex-start;padding:26px 0;border-top:2px solid {PESSEGO}">
+<div class="R" style="font-size:60px;color:{ROSE};width:90px;line-height:1">0{n+1}</div>
+<div><div class="P" style="font-size:36px;font-weight:700;color:{VINHO}">{a}</div><div class="P" style="font-size:30px;color:{VINHO};opacity:.85;margin-top:4px">{b}</div></div></div>''' for n,(a,b) in enumerate(itens))
 P[11]=pg('creme',f'''
-<div class="a" style="left:90px;top:110px;width:560px"><div class="Rb" style="font-size:92px">Mudaram as palavras.</div><div style="margin-top:10px">{ep('Nem tanto os sentimentos.',AMEIXA,58)}</div></div>
-{foto('n113','50% 35%',690,100,300,350,26)}
-<div class="ln" style="left:100px;top:470px;width:90px;height:140px;color:{ROSE}"></div>
-<div class="a P" style="left:220px;top:490px;width:770px;font-size:33px;line-height:1.4">A vontade de pertencer, as primeiras paixões, as inseguranças e aquelas piadas que só os amigos entendiam...<br><b>Tudo isso também fez parte da sua adolescência, lembra?</b></div>
-<div class="a P" style="left:100px;top:790px;width:880px;font-size:33px;line-height:1.4">Você não precisa falar como seu adolescente para se conectar com ele. Mas <b>ter curiosidade pelo universo dele</b> pode ser um ótimo começo.</div>
-<div class="a" style="left:90px;top:960px;width:900px;height:190px;filter:drop-shadow(0 10px 20px rgba(66,30,40,.15))">{selo(900,190,VINHO)}
-<div class="a R c" style="left:50px;right:50px;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:42px;line-height:1.1;color:{CREME};-webkit-text-stroke:1px {CREME}"><div>E aí, de quantas dessas gírias você<br><span class="C" style="color:{PESSEGO};-webkit-text-stroke:1px {PESSEGO};font-size:1.15em">precisou de tradução?</span></div></div></div>
-<div class="a c" style="left:0;right:0;top:1185px">{ep('com carinho, Querida Psiquiatria',AMEIXA,46)}</div>''')
+<div class="a" style="left:90px;top:110px;width:900px"><div class="Rb" style="font-size:84px;line-height:1">O que é esperado<br>na adolescência?</div></div>
+<div class="a" style="left:90px;top:330px;width:900px">{li}</div>
+<div class="a P" style="left:90px;top:1190px;width:900px;font-size:20px;color:{AMEIXA};opacity:.8">Fonte: Lempp T. et al. A avaliação clínica de crianças, adolescentes e suas famílias. Tratado de Saúde Mental da Infância e Adolescência da IACAPAP, cap. A.5, 2020.</div>''')
+P[12]=pg('creme',f'''
+<div class="a c" style="left:0;right:0;top:130px"><div class="Rb" style="font-size:92px">Mudaram as palavras.</div><div style="margin-top:14px">{ep('Nem tanto os sentimentos.',AMEIXA,60)}</div></div>
+{foto('n113','50% 35%',240,420,600,360,30)}
+<div class="a P c" style="left:120px;right:120px;top:830px;font-size:33px;line-height:1.4;color:{VINHO}">Você não precisa falar como seu adolescente.<br><b>Basta ter curiosidade pelo universo dele.</b></div>
+<div class="a" style="left:140px;top:975px;width:800px;height:160px;filter:drop-shadow(0 10px 20px rgba(66,30,40,.15))">{selo(800,160,VINHO)}
+<div class="a R c" style="left:40px;right:40px;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:38px;line-height:1.1;color:{CREME};-webkit-text-stroke:1px {CREME}"><div>De quantas gírias você<br><span class="C" style="color:{PESSEGO};-webkit-text-stroke:1px {PESSEGO};font-size:1.15em">precisou de tradução?</span></div></div></div>
+<div class="a c" style="left:0;right:0;top:1180px">{ep('com carinho, Querida Psiquiatria',AMEIXA,44)}</div>''')
 for k,v in P.items(): open(S+'g2/s%02d.html'%k,'w').write(v)
