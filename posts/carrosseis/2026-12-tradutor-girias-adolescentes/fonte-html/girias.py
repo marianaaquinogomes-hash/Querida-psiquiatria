@@ -54,14 +54,14 @@ def girias(cls,intro,g,gfs,epoca,trd,k,pos,lado,n,tfs=34,hlbg=PESSEGO):
 <div class="a P" style="right:70px;top:1230px;font-size:22px;font-weight:700;color:{AMEIXA}">{n}/10</div>
 {ROD(VINHO)}''')
 D=[('Hoje eles chamam de...','FARMAR AURA',130,'Mas na sua época era...','“Ganhar moral com a galera.”','aura','50% 30%','e'),
-('Hoje eles dizem...','FIQUEI GAG',140,'Mas na sua época era...','“Fiquei de queixo caído!”','gag','50% 30%','d'),
+('Hoje eles dizem...','FIQUEI GAG',140,'Mas na sua época era...','“Fiquei de queixo caído!”','n038','50% 35%','d'),
 ('Hoje eles dizem...','SIX SEVEN (67)',112,'Mas na sua época também existiam...','“Aquelas piadas sem sentido que só a sua turma achava engraçadas.”','six','50% 30%','e'),
-('Hoje eles chamam de...','DELULU',160,'Mas na sua época era...','“Criar uma novela inteira na cabeça.”','delulu','50% 40%','d'),
+('Hoje eles chamam de...','DELULU',160,'Mas na sua época era...','“Criar uma novela inteira na cabeça.”','n023','50% 50%','d'),
 ('Hoje eles chamam de...','RIZZ',170,'Mas na sua época era...','“Ter lábia e saber conquistar alguém.”','rizz','55% 30%','e'),
 ('Hoje eles chamam de...','BRAINROT',150,'Mas na sua época seria...','“Aquelas bobagens que a gente repetia tanto que não saíam mais da cabeça.”','brain','50% 30%','d'),
-('Hoje eles dizem...','JANTOU',160,'Mas na sua época era...','“Deu uma resposta na lata e deixou todo mundo calado.”','jantou','50% 30%','e'),
+('Hoje eles dizem...','JANTOU',160,'Mas na sua época era...','“Deu uma resposta na lata e deixou todo mundo calado.”','n017','50% 35%','e'),
 ('Hoje eles chamam de...','DIX',170,'Mas na sua época era...','“Aquele cantinho reservado para os amigos mais chegados.”','dix','50% 30%','d'),
-('Hoje eles dizem...','NÃO TANKO',140,'Mas na sua época era...','“Essa eu não aguento!”','tanko','50% 25%','e')]
+('Hoje eles dizem...','NÃO TANKO',140,'Mas na sua época era...','“Essa eu não aguento!”','n019','50% 40%','e')]
 P={}
 for i,(a,g,fs,e,t,k,pos,l) in enumerate(D):
     n=i+2; cls='rosa' if n%2==0 else 'creme'
@@ -73,7 +73,7 @@ P[1]=pg('creme',f'''{trad(VINHO,PESSEGO)}
 <div class="a" style="left:200px;top:340px">{hl('Delulu?',118,SALVIA,1.5)}</div>
 <div class="a" style="left:110px;top:510px">{hl('Rizz?',118,'#fff',-1)}</div>
 <div class="a" style="left:640px;top:560px;width:380px;height:470px;border-radius:190px 190px 30px 30px;background:{AMEIXA};z-index:4;transform:translate(16px,16px)"></div>
-<div class="a" style="left:640px;top:560px;width:380px;height:470px;border-radius:190px 190px 30px 30px;overflow:hidden;border:10px solid #fff;box-sizing:border-box;z-index:5"><img src="{im('capa')}" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%"></div>
+<div class="a" style="left:640px;top:560px;width:380px;height:470px;border-radius:190px 190px 30px 30px;overflow:hidden;border:10px solid #fff;box-sizing:border-box;z-index:5"><img src="{im('n012')}" style="width:100%;height:100%;object-fit:cover;object-position:45% 40%"></div>
 <div class="a" style="left:80px;top:740px"><div class="C" style="font-size:66px;color:{AMEIXA};-webkit-text-stroke:1.3px {AMEIXA}">Calma.</div><div class="R" style="font-size:84px;margin-top:4px">Eu traduzo.</div></div>
 <div class="a P" style="left:80px;top:1000px;width:500px;font-size:32px;line-height:1.3">Um tradutor das <b>gírias adolescentes</b> para pais.</div>
 {sp('left:560px;top:180px',ROSE,56)}{sp('right:90px;top:460px',SALVIA,44)}

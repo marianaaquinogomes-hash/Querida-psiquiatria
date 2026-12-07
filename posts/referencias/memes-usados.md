@@ -100,4 +100,4 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 1xyCj0iZ0ALqfYsaOgEEUph4ZpF9xNq-_ | carrossel tradutor de gírias |
 | 1nDgA3dsGCC2LS3qqWBqDu1lkeiSx3nhR | carrossel tradutor de gírias |
 | 14-weuw0fvtsqrlaSnGSfQGIcRgvd_DZJ | carrossel tradutor de gírias |
-| fotos de séries enviadas pela Dra. (The O.C., Sex Education, Outer Banks, Pretty Little Liars, Gossip Girl) | carrossel tradutor de gírias (versão final; substituíram n012, n015, n038, n056, n023, n092, n074, n017, n055, n019) |
+| fotos de séries enviadas pela Dra. (Outer Banks grupo, Sex Education armários e cabine, Gossip Girl, The O.C.) | carrossel tradutor de gírias (versão final mista: séries nos slides 2, 4, 6, 7 e 9; memes n012, n038, n023, n017, n019 nos slides 1, 3, 5, 8 e 10) |
