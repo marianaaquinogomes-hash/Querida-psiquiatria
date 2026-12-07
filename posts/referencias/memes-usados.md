@@ -89,3 +89,14 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 1BJOHHv2Tvi4DQfsM4XZAXomj4whOIL8G | carrossel férias e humor |
 | 1QMXKuagTZCmpwk_YaFgDd9DYd8n7L5ZC | carrossel férias e humor |
 | 11v8_pqv62VeuANDEpi-LbuVHvJy25YHl | carrossel férias e humor |
+| 1LWh-S-sRxxmqlHzOWRzCx7r04SEW28C4 | carrossel tradutor de gírias |
+| 1UWkUQSzsd_elKZx0uNUGt45pPhk6zXHZ | carrossel tradutor de gírias |
+| 1xMv50WQI5dlwXf9tpFF4Etpgmjm7L7bR | carrossel tradutor de gírias |
+| 1-Pwvb_SOrdPpLAVvmxhjbMdXPS4_q71o | carrossel tradutor de gírias |
+| 1UVM2zg3bfql_6_EPa3Q3C9rP2ggDr5Hv | carrossel tradutor de gírias |
+| 1X7POX4ffPkVKJbTifwaDiQrtG5qSLDe5 | carrossel tradutor de gírias |
+| 1KZ0_gfOZvCoFtCdIHPi_uDCcNdSf9OUB | carrossel tradutor de gírias |
+| 1KSlmRV8iVoqdKP7uEyHCWKfAjaTRtBZF | carrossel tradutor de gírias |
+| 1xyCj0iZ0ALqfYsaOgEEUph4ZpF9xNq-_ | carrossel tradutor de gírias |
+| 1nDgA3dsGCC2LS3qqWBqDu1lkeiSx3nhR | carrossel tradutor de gírias |
+| 14-weuw0fvtsqrlaSnGSfQGIcRgvd_DZJ | carrossel tradutor de gírias |
