@@ -24,3 +24,9 @@ o2=pg('creme',f'''{TOP}
 {sp('left:180px;top:450px',ROSE,52)}{H('right:180px;top:1080px',36,ROSE)}''')
 o2=o2  # sem rodapé para não colidir com a etiqueta
 open(S+'arco/o1.html','w').write(o1); open(S+'arco/o2.html','w').write(o2)
+fim=pg('creme',f'''{TOP}
+<div class="a R c" style="left:0;right:0;top:135px;font-size:92px;color:{AMEIXA};-webkit-text-stroke:2px {AMEIXA};line-height:1.02">Saímos dois e<br>voltamos três.</div>
+{arco(270,380,540,780,18,PESSEGO)}
+<div class="a C c" style="left:0;right:0;top:1205px;font-size:66px;color:{VINHO};-webkit-text-stroke:1.2px {VINHO}">e uma bolsa cheia de dúvidas</div>
+{sp('left:185px;top:440px',ROSE,52)}{H('right:180px;top:1060px',36,ROSE)}{sp('right:190px;top:400px',SALVIA,40)}''')
+open(S+'arco/fim.html','w').write(fim)
