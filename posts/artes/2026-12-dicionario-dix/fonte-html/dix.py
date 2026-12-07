@@ -31,7 +31,7 @@ pens=f'''<div style="display:flex;justify-content:flex-end;position:relative"><d
 <div style="position:absolute;right:96px;bottom:-50px;width:13px;height:13px;border-radius:50%;background:#F8F5EC;border:3px dashed {ROSE}"></div></div>'''
 chat=''.join([
  nome('Adolescente','a'), b('Doutora, eu tô surtando de ansiedade desde ontem!','a'),
- nome('Psiquiatra','p'), b('Respira fundo. O que aconteceu?','p'),
+ nome('Médico','p'), b('Respira fundo. O que aconteceu?','p'),
  b('A fulana pediu pra seguir meu <b>dix</b> e eu aceitei! E pior: segui de volta!','a'),
  pens,
  f'<div style="height:30px"></div>',
