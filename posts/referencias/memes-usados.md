@@ -105,5 +105,9 @@ Obs.: a versão anterior do carrossel "Tem coisa que eu prescrevo" (pasta versao
 | 1N65RBHzwAV26PbIaTCtmBkjh3RwR__6k | carrossel tradutor de gírias (Sex Education armários, slide 4) |
 | 1zstv-KVutg1cRJdoZcrAcIhPl0MuI4VE | carrossel tradutor de gírias (Gossip Girl, slide 6) |
 | 1avXrjObw547KzIdHMcG7zstB0IDgOyFJ | carrossel tradutor de gírias (cabine de fotos Sex Education: usado só o retrato da menina com dedo na boca, slide 7; os outros retratos seguem livres) |
-| 1P1E-Uw7hLeYwmJQS1E8IjFt0cQIUOrmF | carrossel tradutor de gírias v2 (n110, capa) |
 | 1DDlJtbo0U1hDvDv3SwahRiMl3lRwsb0A | carrossel tradutor de gírias v2 (n113, encerramento) |
+| 11MeUjcpb5wgGW6bWrRU7b3hJiA-On1Si | carrossel tradutor de gírias v2 (n111, slide 4) |
+| 1Qc9IaqBz5LZ4m8WpPSbwKWmF_cgGz-Y6 | carrossel tradutor de gírias v2 (n112, capa) |
+| 1avXrjObw547KzIdHMcG7zstB0IDgOyFJ | cabine de fotos Sex Education: também usado o retrato da ruiva fazendo bico (slide 7 do tradutor v2) |
+
+Observação: na versão final do tradutor de gírias, a foto da Sex Education nos armários (1N65RBHz...) e o retrato da menina com o dedo na boca saíram do carrossel e voltaram a ficar livres. A n110 (amigas fazendo arminha) também saiu e está livre.
