@@ -36,7 +36,7 @@ chat=''.join([
  pens,
  f'<div style="height:30px"></div>',
  b('<span style="opacity:.75;font-size:22px">(mantendo a postura profissional)</span><br>E o que isso significa pra você nesse momento?','p'),
- b('Significa que a gente tá praticamente casada, né?! Ela já sabe que eu sou bi e entrou no meu perfil privado!','a'),
+ b('Significa que agora é sério, né?! Ela já sabe que eu sou bi e entrou no meu perfil privado!','a'),
 ])
 html=pg('creme',f'''
 <div class="a" style="left:90px;right:90px;top:80px;bottom:96px;display:flex;flex-direction:column;justify-content:space-between">
