@@ -6,10 +6,12 @@ def bl(lbl,termo_,epl,t,ex,tr,top,fk=None,pos='50% 30%',dark=False,fs=120):
     return f'''{f}<div class="a" style="left:90px;top:{top}px;width:900px">
 <div class="P" style="font-size:30px;color:{tc}">{lbl}</div>
 <div class="Rb" style="font-size:{fs}px;color:{tc};margin-top:2px">{termo_}</div>
-<div style="margin-top:14px;{"width:680px" if fk else ""}">{ep(epl,c1,40)}<div class="R" style="font-size:42px;line-height:1.14;color:{tc};-webkit-text-stroke:1px {tc}">“{t}”</div></div>
-<div style="margin-top:20px;border-left:5px solid {c2};padding-left:26px">
-<div>{C('Na prática:',c2,38)}</div><div class="R" style="font-size:37px;line-height:1.15;color:{tc};-webkit-text-stroke:.8px {tc}">“{ex}”</div>
-<div class="P" style="font-size:27px;line-height:1.36;margin-top:6px;color:{tc};opacity:.85">→ {tr}</div></div></div>'''
+<div style="margin-top:14px;{"width:680px" if fk else ""}">{ep(epl,c1,40)}<div class="R" style="font-size:48px;line-height:1.14;color:{tc};-webkit-text-stroke:1px {tc}">“{t}”</div></div>
+<div style="margin-top:26px;border-left:5px solid {c2};padding-left:26px">
+<div>{C('Na prática:',c2,38)}</div><div class="R" style="font-size:42px;line-height:1.15;color:{tc};-webkit-text-stroke:.8px {tc}">“{ex}”</div>
+</div></div>'''
+_pr=pratica
+def pratica(ex,tr,top,**k): return _pr(ex,tr,top,**k).rsplit('<div class="P"',1)[0]+'</div>'
 H='Hoje eles dizem...'; Hc='Hoje eles chamam de...'; E='Mas na sua época era...'
 P={}
 P[2]=pg('rosa',f'''{bl(H,'old',E,'Isso é mais que óbvio!','Você vai nessa festa?” “Old que sim!','Claro! Com certeza.',80,'gag','50% 25%')}
@@ -20,7 +22,7 @@ P[3]=pg('creme',f'''{bl(Hc,'hitar',E,'Fazer o maior sucesso!','Essa música vai 
 {bl(Hc,'flopar',E,'Dar um belo de um fiasco.','Meu post flopou, ninguém curtiu.','Meu post não deu certo, quase ninguém curtiu.',700)}''')
 P[4]=pg('vinho',f'''{bl(Hc,'situationship',E,'Aquele rolo que ninguém sabia se era namoro ou não.','A gente não namora, é só um situationship.','Estamos ficando, mas sem compromisso definido.',80,'delulu','50% 20%',True,96)}
 {SEP(665,ROSE)}
-{bl(Hc,'ghosting',E,'Sumir do mapa sem dar satisfação.','Ele me deu ghosting depois do segundo encontro.','Ele sumiu sem dar nenhuma explicação.',700,dark=True)}''',True)
+{bl(Hc,'ghosting',E,'Sumir do mapa sem dar satisfação.','Ele me deu ghosting depois do encontro.','Ele sumiu sem dar nenhuma explicação.',700,dark=True)}''',True)
 P[5]=pg('rosa',f'''
 {lab(Hc,90,120,fs=34)}<div class="a Rb" style="left:82px;top:175px;font-size:150px">FOMO</div>
 {foto('n057','50% 30%',590,110,400,420)}
@@ -30,10 +32,10 @@ P[5]=pg('rosa',f'''
 P[6]=pg('creme',f'''{bl(Hc,'aesthetic',E,'Ter tudo combinando, cheio de estilo.','Meu quarto ficou muito aesthetic.','Meu quarto ficou bonito e todo combinando.',80,'n067','50% 35%')}
 {SEP(665)}
 {bl(Hc,'glow up',E,'Dar aquela repaginada no visual e voltar das férias irreconhecível.','Ela teve um glow up nas férias.','Ela voltou das férias com o visual todo renovado.',700)}''')
-P[7]=pg('rosa',f'''{bl(Hc,'red flag',E,'Abre o olho, hein! Esse aí não parece ser boa peça.','Ele não deixa ela sair com as amigas? Red flag.','Isso é um sinal de alerta.',80,'tanko','50% 25%')}
+P[7]=pg('rosa',f'''{bl(Hc,'red flag',E,'Abre o olho, hein! Esse aí não parece ser boa peça.','Ciúme de tudo? Red flag.','Isso é um sinal de alerta.',80,'tanko','50% 25%')}
 {SEP(665,AMEIXA)}
 {bl(Hc,'stalkear',E,'Fuxicar a vida dos outros.','Stalkeei o perfil dele até as fotos de 2019.','Olhei todas as fotos antigas dele.',700)}''')
-P[8]=pg('vinho',f'''{bl(Hc,'low profile',E,'Ser discreto e não gostar de aparecer.','Eu sou mais low profile, quase não posto nada.','Sou discreto, não gosto de me expor.',80,'n045','50% 50%',True,104)}
+P[8]=pg('vinho',f'''{bl(Hc,'low profile',E,'Ser discreto e não gostar de aparecer.','Sou mais low profile, quase não posto.','Sou discreto, não gosto de me expor.',80,'n045','50% 50%',True,104)}
 {SEP(665,ROSE)}
 {bl(Hc,'exposed',E,'Colocar a boca no trombone e contar tudo.','Fizeram um exposed dele no grupo da sala.','Espalharam coisas dele para a turma toda.',700,dark=True)}''',True)
 P[9]=pg('creme',f'''
