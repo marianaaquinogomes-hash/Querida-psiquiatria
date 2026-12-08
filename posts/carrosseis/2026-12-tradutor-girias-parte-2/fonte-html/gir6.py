@@ -12,7 +12,7 @@ def bl(lbl,termo_,epl,t,ex,tr,top,fk=None,pos='50% 30%',dark=False,fs=120):
 <div class="P" style="font-size:27px;line-height:1.36;margin-top:6px;color:{tc};opacity:.85">→ {tr}</div></div></div>'''
 H='Hoje eles dizem...'; Hc='Hoje eles chamam de...'; E='Mas na sua época era...'
 P={}
-P[2]=pg('rosa',f'''{bl(H,'old',E,'Isso é mais que óbvio!','Vai na festa? Old!','Claro! Com certeza.',80,'gag','50% 25%')}
+P[2]=pg('rosa',f'''{bl(H,'old',E,'Isso é mais que óbvio!','Você vai nessa festa?” “Old que sim!','Claro! Com certeza.',80,'gag','50% 25%')}
 {SEP(665,AMEIXA)}
 {bl(H,'serviu',E,'Arrasou!','A apresentação dela serviu muito.','Ela arrasou na apresentação.',700)}''')
 P[3]=pg('creme',f'''{bl(Hc,'hitar',E,'Fazer o maior sucesso!','Essa música vai hitar no TikTok.','Essa música vai fazer o maior sucesso.',80,'n093','50% 35%')}
