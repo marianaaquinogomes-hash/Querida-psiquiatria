@@ -25,8 +25,8 @@ P[5]=pg('rosa',f'''
 {lab(Hc,90,120,fs=34)}<div class="a Rb" style="left:82px;top:175px;font-size:150px">FOMO</div>
 {foto('n057','50% 30%',590,110,400,420)}
 <div class="a" style="left:90px;top:580px">{ep(E,AMEIXA,44)}</div>
-{bal('“Mãe, todo mundo vai! Só eu que não vou?”','d',VINHO,CREME,660,46,800)}
-{pratica('Vou nessa festa só de FOMO.','Vou mais pelo medo de ficar de fora do que por vontade.',900)}''')
+{bal('“Nem tô com tanta vontade, mas vou só para não ficar de fora.”','d',VINHO,CREME,660,46,800)}
+{pratica('Vou nessa festa só de FOMO.','Vou porque tenho medo de perder alguma coisa que todo mundo vai comentar depois.',900)}''')
 P[6]=pg('creme',f'''{bl(Hc,'aesthetic',E,'Ter tudo combinando, cheio de estilo.','Meu quarto ficou muito aesthetic.','Meu quarto ficou bonito e todo combinando.',80,'n067','50% 35%')}
 {SEP(665)}
 {bl(Hc,'glow up',E,'Dar aquela repaginada no visual e voltar das férias irreconhecível.','Ela teve um glow up nas férias.','Ela voltou das férias com o visual todo renovado.',700)}''')
