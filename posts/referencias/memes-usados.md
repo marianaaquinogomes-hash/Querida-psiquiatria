@@ -145,3 +145,18 @@ Fotos que a Dra. pediu para trocar e não quer ver de novo em nenhum post:
 | cena da praia com os Kens | slide 7 |
 | Ken de colete jeans | slide 8 |
 | Não usados: montagem com pôsteres de memes (Xurrasco, Maria Odete, Manoel Gomes) e a montagem de 3 pôsteres pequena | — |
+
+## Tradutor de gírias, parte 3 (dez/2026)
+| Foto | Onde |
+|---|---|
+| n002 (criança de língua de fora, joinha) | capa |
+| n070 (crianças na farinha) | slide 2 (slop) |
+| n094 (menina pintando a parede) | slide 3 (coded) |
+| n066 (menina de tutu dourado) | slide 4 (babilônica) |
+| n064 (menina de muletas cor-de-rosa) | slide 5 (GOAT) |
+| n031 (bebê tomando suco) | slide 6 (rent free) |
+| n091 (menina abraçando o cachorrinho) | slide 7 (vibe check) |
+| n024 (menina pendurada no aparelho da academia) | slide 8 (cracked/fire) |
+| n047 (mãozinha no arroz) | slide 9 (ASMR) |
+| n030 (bebê de olhar desconfiado) | slide 10 (subtweet) |
+| n097 (avô e neta com violões) | slide 11 (encerramento) |
