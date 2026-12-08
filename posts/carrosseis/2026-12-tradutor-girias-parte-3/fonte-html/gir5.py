@@ -52,7 +52,7 @@ P[5]=pg('vinho',f'''
 {pratica('Messi é o GOAT, não tem discussão.','Messi é o melhor de todos os tempos.',930,True)}''',True)
 # 6 coded — rosa, foto no topo larga
 P[6]=pg('rosa',f'''
-{foto('n094','50% 12%',90,110,900,380)}
+{foto('n069','45% 28%',90,110,900,380,34,'',1.16)}
 {lab('Hoje eles dizem...',90,530,fs=34)}
 <div class="a Rb" style="left:82px;top:575px;font-size:140px">coded</div>
 <div class="a" style="left:520px;top:600px;width:470px">{ep('Mas na sua época era...',AMEIXA,40)}<div class="R" style="font-size:46px;line-height:1.12;margin-top:6px;-webkit-text-stroke:1px currentColor">“Isso é muito a sua cara!”</div></div>
@@ -68,7 +68,7 @@ P[7]=pg('creme',f'''
 # blocos duplos
 def bloco(lbl,termo_,epl,t,ex,tr,top,foto_k=None,dark=False):
     tc=CREME if dark else VINHO; c1=PESSEGO if dark else AMEIXA; c2=PESSEGO if dark else ROSE
-    f=f'<div class="a" style="left:780px;top:{top}px;width:210px;height:210px;border-radius:50%;overflow:hidden;z-index:4"><img src="{im(foto_k)}" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%"></div>' if foto_k else ''
+    f=f'<div class="a" style="left:780px;top:{top}px;width:210px;height:210px;border-radius:50%;overflow:hidden;z-index:4"><img src="{im(foto_k)}" style="width:100%;height:100%;object-fit:cover;filter:brightness(1.18) saturate(.95);object-position:{ {"n098":"62% 45%","n044":"35% 20%"}.get(foto_k,"50% 30%") }"></div>' if foto_k else ''
     return f'''{f}{lab(lbl,90,top,fs=30)}
 <div class="a Rb" style="left:82px;top:{top+40}px;font-size:120px;color:{tc}">{termo_}</div>
 <div class="a" style="left:90px;top:{top+175}px;width:900px">{ep(epl,c1,40)}<br><span class="R" style="font-size:44px;line-height:1.14;color:{tc};-webkit-text-stroke:1px {tc}">“{t}”</span></div>
@@ -77,9 +77,9 @@ def bloco(lbl,termo_,epl,t,ex,tr,top,foto_k=None,dark=False):
 <div class="P" style="font-size:27px;line-height:1.36;margin-top:6px;color:{tc};opacity:.85">→ {tr}</div></div>'''
 # 8 cracked / fire — creme
 P[8]=pg('creme',f'''
-{bloco('Hoje eles dizem...','cracked','Mas na sua época era...','O cara é fera nisso!','Mano, você tá cracked nesse jogo!','Cara, você joga muito bem!',80,'n024')}
+{bloco('Hoje eles dizem...','cracked','Mas na sua época era...','O cara é fera nisso!','Mano, você tá cracked nesse jogo!','Cara, você joga muito bem!',80)}
 {SEP(660)}
-{bloco('Hoje eles também dizem...','fire','Mas na sua época era...','Isso ficou sensacional!','Essa música tá fire!','Essa música está incrível!',700)}''')
+{bloco('Hoje eles também dizem...','fire','Mas na sua época era...','Isso ficou sensacional!','Essa música tá fire!','Essa música está incrível!',700,'n098')}''')
 # 9 slop — sálvia, palavra gigante + foto
 P[9]=pg('salvia',f'''
 {lab('Hoje eles chamam de...',90,120,fs=34)}
@@ -89,7 +89,7 @@ P[9]=pg('salvia',f'''
 {pratica('Meu feed tá cheio de AI slop.','Meu feed está cheio de conteúdo de baixa qualidade produzido por inteligência artificial.',880,fs=46)}''')
 # 10 ASMR / subtweet — rosa
 P[10]=pg('rosa',f'''
-{bloco('Hoje eles chamam de...','ASMR','Mas na sua época seria...','Aquele barulhinho tão gostoso de ouvir que dá até arrepio.','Vou colocar um vídeo de ASMR pra dormir.','Vou ouvir sons relaxantes para pegar no sono.',80,'n047')}
+{bloco('Hoje eles chamam de...','ASMR','Mas na sua época seria...','Aquele barulhinho tão gostoso de ouvir que dá até arrepio.','Vou colocar um vídeo de ASMR pra dormir.','Vou ouvir sons relaxantes para pegar no sono.',80,'n044')}
 {SEP(660,AMEIXA)}
 {bloco('Hoje eles também chamam de...','subtweet','Mas na sua época era...','Jogar uma indireta. E quem vestiu a carapuça, vestiu!','Isso foi um subtweet pra ex dele, certeza.','Ele publicou uma indireta para a ex, sem citar o nome dela.',700,'n030')}''')
 # 11 encerramento

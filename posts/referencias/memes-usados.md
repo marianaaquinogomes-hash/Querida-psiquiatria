@@ -154,9 +154,9 @@ Fotos que a Dra. pediu para trocar e não quer ver de novo em nenhum post:
 | n066 (menina de tutu dourado) | slide 3 (babilônica) |
 | n050 (criança posando dentro da caixa) | slide 4 (check) |
 | n064 (menina de muletas cor-de-rosa) | slide 5 (GOAT) |
-| n094 (menina pintando a parede) | slide 6 (coded) |
+| n069 (menina com o rosto cheio de farinha) | slide 6 (coded); n094 saiu |
 | n031 (bebê tomando suco) | slide 7 (rent free) |
-| n024 (menina pendurada no aparelho da academia) | slide 8 (cracked/fire) |
+| n098 (pai tocando violão com a filha) | slide 8 (fire); n024 saiu |
 | n070 (crianças na farinha) | slide 9 (slop) |
-| n047 (mãozinha no arroz) e n030 (bebê de olhar desconfiado) | slide 10 (ASMR/subtweet) |
+| n044 (menina dormindo entre bichinhos de pelúcia) e n030 (bebê de olhar desconfiado) | slide 10 (ASMR/subtweet); n047 saiu |
 | n097 (avô e neta com violões) | slide 11 (encerramento) |
