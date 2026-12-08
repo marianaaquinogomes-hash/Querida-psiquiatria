@@ -21,3 +21,49 @@ Uma regra que ajuda: escutar a resposta inteira antes de comentar, mesmo quando 
 Salve para lembrar das perguntas e mande para quem tem adolescente em casa.
 
 #Adolescência #OrientaçãoParental #SaúdeMentalInfantil
+
+## Opção 3 (bem-humorada, gera comentários)
+Tem dia que conversar com adolescente parece pedir legenda. Ele conta que a festa vai hitar, que a amiga serviu, e você só balança a cabeça fingindo que entendeu.
+
+A parte 2 do tradutor chegou com exemplos de como essas palavras aparecem no dia a dia, para você acompanhar sem pedir explicação a cada frase.
+
+Mas fica um aviso: usar a gíria só para parecer descolado quase sempre dá cringe. O que aproxima de verdade é a curiosidade. Perguntar, ouvir e deixar que ele seja o especialista no assunto, pelo menos dessa vez.
+
+Qual dessas você já ouviu em casa esta semana?
+
+#Adolescência #GíriasAdolescentes #OrientaçãoParental
+
+## Opção 4 (reflexiva, salvar)
+Toda geração inventa palavras novas para falar das mesmas coisas: pertencer ao grupo, se apaixonar, sentir vergonha dos pais na frente dos amigos.
+
+Quando um adolescente cria um vocabulário só dele, ele também está construindo a própria identidade. Isso faz parte do desenvolvimento, e não significa que ele esteja se afastando da família.
+
+Entender o que eles dizem ajuda. Entender o que sentem por trás das palavras ajuda ainda mais. Às vezes, uma gíria solta no meio do jantar é a porta de entrada para uma conversa importante.
+
+Deslize até o final para ver como transformar isso em diálogo. E salve para consultar quando ficar boiando.
+
+#Adolescência #SaúdeMentalInfantil #OrientaçãoParental
+
+## Opção 5 (leve e curta, marcar amigos)
+Parte 2 do tradutor oficial para quem já ficou boiando numa conversa dentro de casa.
+
+Agora com exemplos de como eles falam e a tradução logo embaixo. Faça o teste: leia uma das frases em voz alta perto do seu filho e observe a reação. Pode ser vergonha alheia total, mas também pode render uma boa risada juntos.
+
+E se ele corrigir você, deixe. Adolescente adora ensinar algo que os pais não sabem, e esse é um jeito leve de abrir espaço para conversar.
+
+Marque alguém que está precisando deste tradutor com urgência.
+
+#GíriasAdolescentes #Adolescência #MaternidadeReal
+
+## Opção 6 (para pais, professores e familiares, compartilhar)
+Pais, professores, tios e avós: este post é para vocês.
+
+O jeito como um adolescente fala diz muito sobre o que ele está vivendo. Uma palavra sobre ficar de fora, um comentário sobre alguém que sumiu, uma vergonha exagerada na frente dos amigos. Tudo isso pode passar despercebido quando a gente não entende o idioma.
+
+Nesta parte 2, você encontra novas gírias com exemplos práticos e, no final, um bônus: perguntas que ajudam a puxar conversa sem parecer interrogatório.
+
+Não se trata de falar igual a eles. Trata-se de estar perto o suficiente para perceber quando algo muda.
+
+Compartilhe com quem convive com adolescentes.
+
+#Adolescência #OrientaçãoParental #SaúdeMentalInfantil
