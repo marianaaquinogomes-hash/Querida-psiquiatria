@@ -164,7 +164,7 @@ Fotos que a Dra. pediu para trocar e não quer ver de novo em nenhum post:
 ## Tradutor de gírias, parte 3 (fotos enviadas pela Dra. Mariana, dez/2026)
 - Capa: menino com ícone de "carregando" na testa
 - vibe check: moça de touca com cara desconfiada
-- babilônica: Portão de Ishtar (Babilônia)
+- babilônica: mantida a foto anterior (n066); Portão de Ishtar não usado
 - check: moça de roupão e touca de banho com caneca
 - GOAT: Messi servindo chimarrão ao lado da taça da Copa
 - coded: chihuahua de boné na cama

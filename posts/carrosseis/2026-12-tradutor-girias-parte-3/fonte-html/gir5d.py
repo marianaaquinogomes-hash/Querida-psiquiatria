@@ -34,7 +34,7 @@ P[2]=pg('rosa2',f'''
 # 3 babilônica — rosa, foto em selo à esquerda
 P[3]=pg('rosa',f'''
 <div class="a" style="left:100px;top:110px;width:400px;height:520px;transform:rotate(-4deg);z-index:4;filter:drop-shadow(0 14px 26px rgba(66,30,40,.22))">{selo(400,520,'#F8F5EC',16)}
-<div class="a" style="left:30px;top:30px;right:30px;bottom:30px;overflow:hidden"><img src="{im('p3babilonia')}" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:saturate(.9)"></div></div>
+<div class="a" style="left:30px;top:30px;right:30px;bottom:30px;overflow:hidden"><img src="{im('n066')}" style="width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:saturate(.9)"></div></div>
 {lab('Hoje eles<br>dizem...',560,190,fs=34)}
 <div class="a Rb" style="left:552px;top:300px;font-size:96px;line-height:.95">babi-<br>lônica</div>
 {epoca('Mas na sua época era...','Meu amor, ela não chegou. Ela fez uma entrada triunfal!',670,AMEIXA,fs=46)}
