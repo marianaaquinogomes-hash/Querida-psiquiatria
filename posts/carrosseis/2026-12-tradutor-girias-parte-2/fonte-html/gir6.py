@@ -4,7 +4,6 @@ def bl(lbl,termo_,epl,t,ex,tr,top,fk=None,pos='50% 30%',dark=False,fs=120):
     tc=CREME if dark else VINHO; c1=PESSEGO if dark else AMEIXA; c2=PESSEGO if dark else ROSE
     f=f'<div class="a" style="left:780px;top:{top}px;width:210px;height:210px;border-radius:50%;overflow:hidden;z-index:4;border:5px solid {c2}"><img src="{im(fk)}" style="width:100%;height:100%;object-fit:cover;object-position:{pos}"></div>' if fk else ''
     return f'''{f}<div class="a" style="left:90px;top:{top}px;width:900px">
-<div class="P" style="font-size:30px;color:{tc}">{lbl}</div>
 <div class="Rb" style="font-size:{fs}px;color:{tc};margin-top:2px">{termo_}</div>
 <div style="margin-top:14px;{"width:680px" if fk else ""}">{ep(epl,c1,40)}<div class="R" style="font-size:48px;line-height:1.14;color:{tc};-webkit-text-stroke:1px {tc}">“{t}”</div></div>
 <div style="margin-top:26px;border-left:5px solid {c2};padding-left:26px">
@@ -24,7 +23,7 @@ P[4]=pg('vinho',f'''{bl(Hc,'situationship',E,'Aquele rolo que ninguém sabia se 
 {SEP(665,ROSE)}
 {bl(Hc,'ghosting',E,'Sumir do mapa sem dar satisfação.','Ele me deu ghosting depois do encontro.','Ele sumiu sem dar nenhuma explicação.',700,dark=True)}''',True)
 P[5]=pg('rosa',f'''
-{lab(Hc,90,120,fs=34)}<div class="a Rb" style="left:82px;top:175px;font-size:150px">FOMO</div>
+<div class="a Rb" style="left:82px;top:150px;font-size:150px">FOMO</div>
 {foto('n057','50% 30%',590,110,400,420)}
 <div class="a" style="left:90px;top:580px">{ep(E,AMEIXA,44)}</div>
 {bal('“Nem tô com tanta vontade, mas vou só para não ficar de fora.”','d',VINHO,CREME,660,46,800)}
@@ -39,8 +38,7 @@ P[8]=pg('vinho',f'''{bl(Hc,'low profile',E,'Ser discreto e não gostar de aparec
 {SEP(665,ROSE)}
 {bl(Hc,'exposed',E,'Colocar a boca no trombone e contar tudo.','Fizeram um exposed dele no grupo da sala.','Espalharam coisas dele para a turma toda.',700,dark=True)}''',True)
 P[9]=pg('creme',f'''
-{lab(Hc,90,120,fs=34)}
-<div class="a Rb" style="left:82px;top:165px;font-size:200px;z-index:2">cringe</div>
+<div class="a Rb" style="left:82px;top:120px;font-size:200px;z-index:2">cringe</div>
 {foto('capa','50% 25%',600,330,390,420)}
 <div class="a" style="left:90px;top:440px;width:500px">{ep(E,AMEIXA,36)}<div class="R" style="font-size:56px;line-height:1.12;margin-top:6px;-webkit-text-stroke:1.2px {VINHO}">“Que mico! Que vergonha alheia!”</div></div>
 {pratica('Mãe, para de dançar na frente dos meus amigos, que cringe!','Que vergonha alheia! Por favor, para.',880)}''')
