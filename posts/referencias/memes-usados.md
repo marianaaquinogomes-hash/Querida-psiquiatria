@@ -160,3 +160,18 @@ Fotos que a Dra. pediu para trocar e não quer ver de novo em nenhum post:
 | n070 (crianças na farinha) | slide 9 (slop) |
 | n044 (menina dormindo entre bichinhos de pelúcia) e n030 (bebê de olhar desconfiado) | slide 10 (ASMR/subtweet); n047 saiu |
 | n097 (avô e neta com violões) | slide 11 (encerramento) |
+
+## Tradutor de gírias, parte 3 (fotos enviadas pela Dra. Mariana, dez/2026)
+- Capa: menino com ícone de "carregando" na testa
+- vibe check: moça de touca com cara desconfiada
+- babilônica: Portão de Ishtar (Babilônia)
+- check: moça de roupão e touca de banho com caneca
+- GOAT: Messi servindo chimarrão ao lado da taça da Copa
+- coded: chihuahua de boné na cama
+- rent free: meme da moça fazendo contas (fórmulas matemáticas)
+- cracked: menino com óculos brancos na testa
+- fire: chihuahua sorrindo com fogo ao fundo
+- slop: senhora de óculos com a mão na testa
+- ASMR: moça com máscara facial e tablet
+- subtweet: moça de boca aberta, chocada
+- Enviadas e ainda não usadas: moça gritando na festa, amigos na praia, urso de pelúcia com flores
