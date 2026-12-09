@@ -9,6 +9,8 @@ Uma dica: em vez de perguntar "o que é isso?", tente "quando você usa essa pal
 
 Conta aqui: qual gíria do seu filho você já usou errado e passou vergonha?
 
+Amanhã tem mais: a parte 3 do tradutor sai aqui no perfil.
+
 #Adolescência #OrientaçãoParental #GíriasAdolescentes
 
 ## Alternativa (salvar e compartilhar)
@@ -19,6 +21,8 @@ Elas vêm de um capítulo do tratado da IACAPAP, a associação internacional de
 Uma regra que ajuda: escutar a resposta inteira antes de comentar, mesmo quando der vontade de corrigir.
 
 Salve para lembrar das perguntas e mande para quem tem adolescente em casa.
+
+Amanhã tem mais: a parte 3 do tradutor sai aqui no perfil.
 
 #Adolescência #OrientaçãoParental #SaúdeMentalInfantil
 
@@ -31,6 +35,8 @@ Mas fica um aviso: usar a gíria só para parecer descolado quase sempre dá cri
 
 Qual dessas você já ouviu em casa esta semana?
 
+Amanhã tem mais: a parte 3 do tradutor sai aqui no perfil.
+
 #Adolescência #GíriasAdolescentes #OrientaçãoParental
 
 ## Opção 4 (reflexiva, salvar)
@@ -42,6 +48,8 @@ Entender o que eles dizem ajuda. Entender o que sentem por trás das palavras aj
 
 Deslize até o final para ver como transformar isso em diálogo. E salve para consultar quando ficar boiando.
 
+Amanhã tem mais: a parte 3 do tradutor sai aqui no perfil.
+
 #Adolescência #SaúdeMentalInfantil #OrientaçãoParental
 
 ## Opção 5 (leve e curta, marcar amigos)
@@ -52,6 +60,8 @@ Agora com exemplos de como eles falam e a tradução logo embaixo. Faça o teste
 E se ele corrigir você, deixe. Adolescente adora ensinar algo que os pais não sabem, e esse é um jeito leve de abrir espaço para conversar.
 
 Marque alguém que está precisando deste tradutor com urgência.
+
+Amanhã tem mais: a parte 3 do tradutor sai aqui no perfil.
 
 #GíriasAdolescentes #Adolescência #MaternidadeReal
 
@@ -65,5 +75,7 @@ Nesta parte 2, você encontra novas gírias com exemplos práticos e, no final, 
 Não se trata de falar igual a eles. Trata-se de estar perto o suficiente para perceber quando algo muda.
 
 Compartilhe com quem convive com adolescentes.
+
+Amanhã tem mais: a parte 3 do tradutor sai aqui no perfil.
 
 #Adolescência #OrientaçãoParental #SaúdeMentalInfantil
