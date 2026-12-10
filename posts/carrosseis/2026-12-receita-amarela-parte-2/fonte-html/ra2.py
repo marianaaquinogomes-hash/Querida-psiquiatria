@@ -61,7 +61,7 @@ P[5]=page(5,'vinho',f'''{lab('PISTA Nº 6',170,PESSEGO)}{tit('31 minutos.',220,1
 {punch('...silêncio. Há 44 dias.',1110,fs=48)}''')
 # 6 cadastro
 P[6]=page(6,'rosa2',f'''{lab('PISTA Nº 7',170,AMEIXA)}{tit('O cadastro',220)}
-{txt('10/11, às 20:41 (detetive não tem horário): cadastro de Pessoa Física feito no sistema do talonário. No mesmo dia, pedi a numeração para os meus pacientes.',360,32)}
+{txt('10/11, às 20:41 (detetive não tem horário): cadastro de Pessoa Física feito no sistema do talonário. No mesmo dia, pedi a numeração para as receitas dos meus pacientes.',360,32)}
 {ficha([('DT. SOLICITAÇÃO','10/11/2026 20:41'),('TIPO','Pessoa Física'),('FUNÇÃO','Sócio(a) / Profissional'),('SITUAÇÃO','Aprovado(a)')],100,640,500,-3)}
 {stamp('APROVADO','#3f8a5a',300,1000,-12,54)}
 <div class="a R" style="left:650px;top:720px;width:340px;font-size:44px;line-height:1.2;-webkit-text-stroke:1px {VINHO}">Finalmente<br>um sistema.</div>
