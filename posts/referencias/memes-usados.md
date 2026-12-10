@@ -162,7 +162,7 @@ Fotos que a Dra. pediu para trocar e não quer ver de novo em nenhum post:
 | n097 (avô e neta com violões) | slide 11 (encerramento) |
 
 ## Tradutor de gírias, parte 3 (fotos enviadas pela Dra. Mariana, dez/2026)
-- Capa: menino com ícone de "carregando" na testa
+- Capa: moça gritando na festa (antes: menino com ícone de "carregando", trocado a pedido)
 - vibe check: moça de touca com cara desconfiada
 - babilônica: mantida a foto anterior (n066); Portão de Ishtar não usado
 - check: moça de roupão e touca de banho com caneca
@@ -174,4 +174,4 @@ Fotos que a Dra. pediu para trocar e não quer ver de novo em nenhum post:
 - slop: senhora de óculos com a mão na testa
 - ASMR: moça com máscara facial e tablet
 - subtweet: moça de boca aberta, chocada
-- Enviadas e ainda não usadas: moça gritando na festa, amigos na praia, urso de pelúcia com flores
+- Enviadas e ainda não usadas: amigos na praia, urso de pelúcia com flores, menino com ícone de "carregando"
