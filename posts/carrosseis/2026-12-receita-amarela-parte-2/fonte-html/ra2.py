@@ -113,7 +113,7 @@ P[13]=page(13,'vinho',f'''{lab('CONCLUSÃO (AINDA PROVISÓRIA)',300,PESSEGO)}
 {txt('Enquanto isso, o combinado continua: avise <b>antes</b> de acabar, conte os comprimidos e mantenha os retornos em dia.',740)}
 {punch('A gente segue fazendo de tudo para ninguém ficar sem.',960)}''')
 # 13 encerramento
-P[14]=page(14,'rosa',f'''<img src="{I}mariana.png" class="a" style="right:-170px;bottom:0;height:1040px;z-index:3">
+P[14]=page(14,'rosa',f'''<div class="a" style="left:575px;top:170px;width:415px;height:960px;border-radius:220px 220px 30px 30px;overflow:hidden;z-index:3;box-shadow:0 18px 36px rgba(40,15,22,.2)"><img src="{I}mariana2.png" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%"></div>
 <div class="a Rb" style="left:88px;top:240px;width:520px;font-size:96px;line-height:1">Caso encerrado?</div>
 <div class="a" style="left:80px;top:470px"><span class="Rb" style="display:inline-block;background:{CREME};color:{AMEIXA};font-size:84px;padding:4px 20px 14px;border-radius:20px">Ainda não.</span></div>
 {txt('(De novo.) Próximo episódio: quando — e se — o status mudar.',640,32,440)}
