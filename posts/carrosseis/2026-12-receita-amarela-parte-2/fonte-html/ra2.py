@@ -1,7 +1,7 @@
 S='/tmp/claude-0/-home-user-Querida-psiquiatria/dd765379-9e4a-53e2-ba7e-a1a50ea79544/scratchpad/'
 g=open(S+'gir5d.py').read(); exec(g[:g.index('\nP={}')])
 I='file://'+S+'ra2/img/'
-N=13
+N=14
 BGS={'ameixa':AMEIXA,'rosa':'#F2C9C3','rosa2':'#F7D9D4','creme':CREME,'vinho':VINHO}
 def page(n,bg,body):
     dark=bg in('ameixa','vinho'); fc=CREME if dark else VINHO
@@ -58,7 +58,7 @@ P[5]=page(5,'vinho',f'''{lab('PISTA Nº 6',170,PESSEGO)}{tit('31 minutos.',220,1
 {shot('31min.png',100,540,760,-2,22)}
 <div class="a R" style="left:560px;top:890px;background:{CREME};color:{VINHO};border-radius:30px 30px 6px 30px;padding:18px 30px;font-size:36px;transform:rotate(2deg);z-index:7;box-shadow:0 12px 24px rgba(0,0,0,.25)">“Bom dia!!! Tenho sim...”</div>
 {txt('E depois disso...',1050)}
-{punch('...silêncio. Há 41 dias.',1110,fs=48)}''')
+{punch('...silêncio. Há 44 dias.',1110,fs=48)}''')
 # 6 cadastro
 P[6]=page(6,'rosa2',f'''{lab('PISTA Nº 7',170,AMEIXA)}{tit('O cadastro',220)}
 {txt('10/11, às 20:41 (detetive não tem horário): cadastro de Pessoa Física feito no sistema do talonário. No mesmo dia, pedi a numeração para os meus pacientes.',360,32)}
@@ -82,27 +82,37 @@ P[9]=page(9,'rosa',f'''{lab('PISTA Nº 9',170,AMEIXA)}{tit('A testemunha<br>que 
 {txt('Fui atrás de explicações no sistema.<br>A resposta foi:',460)}
 {shot('erro.png',90,640,900,-2,18,True,True,'transparent')}
 {punch('“Mais tarde” quando? Em 2027?',1010,fs=48)}''')
+# 10 ligação
+P[10]=page(10,'vinho',f'''{lab('PISTA Nº 10',170,PESSEGO)}{tit('A ligação',220,110)}
+{txt('Se o e-mail não responde, tento o telefone de suporte informado no próprio site:',370,34,900)}
+<div class="a" style="left:240px;top:520px;width:600px;box-sizing:border-box;background:{CREME};color:{VINHO};border-radius:44px;padding:36px 40px 40px;text-align:center;box-shadow:0 20px 40px rgba(0,0,0,.3);transform:rotate(-2deg)">
+<div class="P" style="font-size:24px;letter-spacing:.2em;font-weight:600;color:{AMEIXA}">SUPORTE TALONÁRIO</div>
+<div class="Rb" style="font-size:72px;margin-top:14px">(21) 3385-9811</div>
+<div class="P" style="font-size:30px;margin-top:18px;opacity:.8">chamando... chamando... chamando...</div>
+<div style="display:flex;justify-content:center;margin-top:26px"><div style="width:96px;height:96px;border-radius:50%;background:#c62f2f;display:flex;align-items:center;justify-content:center"><svg width="50" height="50" viewBox="0 0 24 24"><path fill="#fff" d="M12 9c-1.6 0-3.15.25-4.6.72v3.1c0 .39-.23.74-.56.9-.98.49-1.87 1.12-2.66 1.85-.18.18-.43.28-.7.28-.28 0-.53-.11-.71-.29L.29 13.08a.956.956 0 0 1-.29-.7c0-.28.11-.53.29-.71C3.34 8.78 7.46 7 12 7s8.66 1.78 11.71 4.67c.18.18.29.43.29.71 0 .28-.11.53-.29.71l-2.48 2.48c-.18.18-.43.29-.71.29-.27 0-.52-.11-.7-.28a11.27 11.27 0 0 0-2.67-1.85.996.996 0 0 1-.56-.9v-3.1C15.15 9.25 13.6 9 12 9z"/></svg></div></div></div>
+{txt('Chama, chama, chama... e, no fim, a gravação avisa que o número está incorreto.',1000,34,900)}
+{punch('O telefone do suporte também precisa de suporte.',1120,fs=44)}''')
 # 10 quadro
 def nota(num,t,l,top,rot,bg='#FFF6E0'):
     return f'<div class="a" style="left:{l}px;top:{top}px;width:410px;height:220px;background:{bg};transform:rotate({rot}deg);box-shadow:0 12px 22px rgba(40,15,22,.18);padding:26px 30px;box-sizing:border-box;z-index:5"><div style="position:absolute;left:190px;top:-12px;width:26px;height:26px;border-radius:50%;background:#c62f2f;box-shadow:0 3px 5px rgba(0,0,0,.3)"></div><div class="Rb" style="font-size:84px;color:{AMEIXA}">{num}</div><div class="P" style="font-size:26px;line-height:1.3;margin-top:6px;color:{VINHO}">{t}</div></div>'
-P[10]=page(10,'rosa2',f'''{lab('QUADRO DE EVIDÊNCIAS',170,AMEIXA)}{tit('Até hoje, 08/12:',220)}
-{nota('55','dias desde o pedido de agendamento',95,380,-2)}{nota('41','dias de silêncio no e-mail',570,390,2)}
-{nota('28','dias desde o cadastro',95,640,1.5)}{nota('1','cadastro aprovado com vínculo vencido',570,650,-1.5)}
-{nota('1','“erro inesperado”',95,900,-1)}{nota('0','receitas amarelas',570,910,2,'#F4C3BE')}
-{txt('Última verificação no sistema: 08/12, às 19:10.',1170,24,extra='opacity:.75')}''')
+P[11]=page(11,'rosa2',f'''{lab('QUADRO DE EVIDÊNCIAS',170,AMEIXA)}{tit('Até hoje, 11/12:',220)}
+{nota('58','dias desde o pedido de agendamento',95,380,-2)}{nota('44','dias de silêncio no e-mail',570,390,2)}
+{nota('31','dias desde o cadastro',95,640,1.5)}{nota('1','cadastro aprovado com vínculo vencido',570,650,-1.5)}
+{nota('2','erros: um “inesperado” e um número “incorreto”',95,900,-1)}{nota('0','receitas amarelas',570,910,2,'#F4C3BE')}
+{txt('Contagem até 11/12, dia deste post.',1170,24,extra='opacity:.75')}''')
 # 11 promessa digital
-P[11]=page(11,'creme',f'''{lab('PISTA Nº 10',170,AMEIXA)}{tit('A promessa',220)}
+P[12]=page(12,'creme',f'''{lab('PISTA Nº 11',170,AMEIXA)}{tit('A promessa',220)}
 {txt('Enquanto isso, a notícia: as receitas azul e amarela vão passar a ser digitais.',360)}
 {shot('digital.png',90,560,900,-2,22)}
 {punch('Pista promissora. Mas, por enquanto, sigo no papel.',1010)}''')
 # 12 conclusão
-P[12]=page(12,'vinho',f'''{lab('CONCLUSÃO (AINDA PROVISÓRIA)',300,PESSEGO)}
+P[13]=page(13,'vinho',f'''{lab('CONCLUSÃO (AINDA PROVISÓRIA)',300,PESSEGO)}
 <div class="a Rb" style="left:88px;top:350px;width:900px;font-size:92px;line-height:1.02">A receita amarela continua valendo <span style="color:{PESSEGO}">ouro.</span></div>
 {txt('E eu sigo garimpando.',650,38)}
 {txt('Enquanto isso, o combinado continua: avise <b>antes</b> de acabar, conte os comprimidos e mantenha os retornos em dia.',740)}
 {punch('A gente segue fazendo de tudo para ninguém ficar sem.',960)}''')
 # 13 encerramento
-P[13]=page(13,'rosa',f'''<img src="{I}mariana.png" class="a" style="right:-170px;bottom:0;height:1040px;z-index:3">
+P[14]=page(14,'rosa',f'''<img src="{I}mariana.png" class="a" style="right:-170px;bottom:0;height:1040px;z-index:3">
 <div class="a Rb" style="left:88px;top:240px;width:520px;font-size:96px;line-height:1">Caso encerrado?</div>
 <div class="a" style="left:80px;top:470px"><span class="Rb" style="display:inline-block;background:{CREME};color:{AMEIXA};font-size:84px;padding:4px 20px 14px;border-radius:20px">Ainda não.</span></div>
 {txt('(De novo.) Próximo episódio: quando — e se — o status mudar.',640,32,440)}
