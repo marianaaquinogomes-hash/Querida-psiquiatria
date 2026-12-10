@@ -1,27 +1,29 @@
 # Legenda: revelação do nome da ovelhinha (Canela)
 
-Slides: 1) O nome dela é... · 2) Canela, escolhido por vocês · 3) Por que combina com ela · 4) Obrigada por cada voto + Sextou
+Slides (8): 1) Ela ganhou um apelido antes de ganhar um nome · 2) Lembra dela? · 3) Apelido x nome · 4) O rebanho escolheu acolher · 5) O nome dela é Canela · 6) Por que Canela · 7) Agora ela está em casa · 8) E você? + Sextou
 
 ## Recomendada
 
-Ela tem nome! 🐑 Depois de uma semana de votação, a nossa ovelhinha agora se chama Canela. 🤎
+Antes de ter nome, ela já tinha apelido. E isso acontece com muitas crianças.
 
-Foram muitos comentários, marcações e torcida, e eu fiquei emocionada de ver tanta gente entrando nessa brincadeira com a gente. Obrigada a cada um que votou.
+Às vezes, o rótulo chega antes de alguém perguntar o que está acontecendo com ela. E criança costuma acreditar no que escuta repetidas vezes sobre si mesma.
 
-Agora que já está em casa, no quartinho dela, a Canela começa uma nova fase por aqui. Toda sexta-feira ela vai aparecer no nosso Sextou para rir (e às vezes se emocionar) com vocês das dores e das delícias de criar uma criança que foge do padrão.
+Por isso, o nome da nossa ovelhinha veio de vocês. O mesmo rebanho que um dia não soube o que fazer com ela, dessa vez escolheu acolher. Obrigada por cada voto e por cada comentário cheio de carinho. 🤎
 
-Ativa as notificações para não perder os próximos capítulos. E me conta: você votou na Canela ou estava torcendo por outro nome?
+Agora a Canela está em casa, e toda sexta ela aparece no nosso Sextou.
+
+Quero muito ler vocês: qual apelido você recebeu na infância? E qual palavra gostaria de ter ouvido no lugar dele? Conta aqui embaixo.
 
 #PsiquiatriaInfantil #Sextou #MãeAtípica
 
 ## Alternativa (mais curta)
 
-Rufem os tambores... a nossa ovelhinha se chama Canela! 🤎🐑
+Ela tem nome, e foi o rebanho que escolheu. 🐑🤎
 
-Vocês escolheram e não podia combinar mais: marrom, quentinha e cheia de personalidade, do jeitinho dela.
+Depois de ser chamada de tantas coisas, a nossa ovelhinha finalmente é chamada por quem ela é. Toda criança merece isso: ser vista antes de ser rotulada.
 
-Ela já está em casa e, a partir de agora, aparece aqui toda sexta, no nosso Sextou. Obrigada por cada voto e por acolherem a Canela com tanto carinho.
+Obrigada por cada voto. A partir de agora, a Canela aparece aqui toda sexta.
 
-Ativa as notificações e marca aqui quem acompanhou essa história desde o nascimento!
+E você: qual apelido ganhou na infância? Conta nos comentários.
 
 #PsiquiatriaInfantil #Sextou #MãeAtípica
