@@ -1,4 +1,6 @@
-# Legenda: revelação do nome da ovelhinha (Canela)
+# Opção A: apelido x nome (pasta principal)
+
+Outras histórias: opcao-B-carta/ e opcao-C-consultorio/ (cada uma com a sua legenda).
 
 Slides (8): 1) Ela ganhou um apelido antes de ganhar um nome · 2) Lembra dela? · 3) Apelido x nome · 4) O rebanho escolheu acolher · 5) O nome dela é Canela · 6) Por que Canela · 7) Agora ela está em casa · 8) E você? + Sextou
 

@@ -6,7 +6,7 @@ def arch(f,l,t,w,h,pos='50% 50%',rad=None):
     rad=rad or w//2
     return f'<div class="a" style="left:{l}px;top:{t}px;width:{w}px;height:{h}px;border-radius:{rad}px {rad}px 28px 28px;overflow:hidden;z-index:3;border:10px solid #fff;box-shadow:0 18px 36px rgba(40,15,22,.2)"><img src="{I}{f}" style="width:100%;height:100%;object-fit:cover;object-position:{pos}"></div>'
 def polar(f,l,t,w,h,cap,rot=-2,pos='50% 50%'):
-    return f'''{tape(l+w//2-60,t-16,150,rot-3)}<div class="a" style="left:{l}px;top:{t}px;width:{w}px;background:#fff;padding:22px 22px 0;transform:rotate({rot}deg);box-shadow:0 18px 36px rgba(40,15,22,.22);z-index:5">
+    return f'''{tape(l+w//2-60,t-16,150,rot-3)}<div class="a" style="left:{l}px;top:{t}px;width:{w}px;background:#fff;padding:22px 22px 0;transform:rotate({rot}deg);box-sizing:content-box;box-shadow:0 18px 36px rgba(40,15,22,.22);z-index:5">
 <div style="width:{w}px;height:{h}px;overflow:hidden"><img src="{I}{f}" style="width:100%;height:100%;object-fit:cover;object-position:{pos}"></div>
 <div class="C" style="text-align:center;font-size:46px;color:{AMEIXA};padding:14px 0 22px;-webkit-text-stroke:.6px {AMEIXA}">{cap}</div></div>'''
 P={}

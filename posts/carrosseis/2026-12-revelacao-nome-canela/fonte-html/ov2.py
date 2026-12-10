@@ -45,20 +45,20 @@ P[4]=page(4,'rosa2',f'''{tit('Por isso, o nome dela não podia vir de uma pessoa
 P[5]=page(5,'creme',f'''<div class="a P" style="left:0;width:1080px;text-align:center;top:150px;font-size:38px">O nome dela é</div>
 <div class="a Rb" style="left:0;width:1080px;text-align:center;top:200px;font-size:230px;color:{AMEIXA};-webkit-text-stroke:4px {AMEIXA}">Canela</div>
 {cr('escolhido por vocês',425,ROSE,72,0,1080,'center')}
-{polar('abraco.png',250,580,540,560,'no quartinho dela',-2,'50% 40%')}''')
+{polar('abraco.png',248,580,540,560,'no quartinho dela',-2,'50% 40%')}''')
 # 6 por que canela
 P[6]=page(6,'rosa',f'''{lab('POR QUE CANELA',170,AMEIXA)}
 {tit('Nem branca como o rebanho esperava. Nem negra como o rótulo dizia.',220,66,900)}
 {cr('marrom, cor de canela.',450,AMEIXA,70)}
 {txt('Canela é pequena, mas muda o sabor de tudo.<br>Aquece. Tem cheiro de casa.<br><b>E nunca passa despercebida.</b>',600,36,470)}
 {cr('igual às crianças que fogem do padrão',950,ROSE,54,90,460)}
-{polar('cama.png',590,590,380,470,'a primeira noite',3,'40% 50%')}''')
+{polar('cama.png',575,590,370,460,'a primeira noite',3,'40% 50%')}''')
 # 7 em casa
 P[7]=page(7,'creme',f'''{tit('Agora ela está em casa.',170,86,900)}
 {txt('E começa a parte que ninguém vê: aprender o jeitinho dela, no tempo dela. Sem pressa de que ela caiba em algum lugar.',300,36,900)}
-{polar('mamando.png',70,560,280,330,'colo',-4,'50% 40%')}
-{polar('banho-bebe.png',400,600,280,330,'banho',2,'50% 60%')}
-{polar('sofa.png',730,560,280,330,'cansaço',-2,'55% 50%')}
+{polar('mamando.png',60,560,270,330,'colo',-4,'50% 40%')}
+{polar('banho-bebe.png',385,600,270,330,'banho',2,'50% 60%')}
+{polar('sofa.png',710,560,270,330,'cansaço',-2,'55% 50%')}
 {cr('nenhuma criança vem com manual',1110,ROSE,62,0,1080,'center')}''')
 # 8 fechamento
 P[8]=page(8,'vinho',f'''{tit('E você?',180,96,900)}
