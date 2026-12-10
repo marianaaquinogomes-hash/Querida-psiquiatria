@@ -32,7 +32,8 @@ P[1]=page(1,'ameixa',f'''{lab('CASO EM ABERTO · PARTE 2',150)}
 <div class="a Rb" style="left:88px;top:345px;font-size:96px;color:{CREME}">o mistério se</div>
 <div class="a C" style="left:96px;top:430px;font-size:118px;color:{PESSEGO};-webkit-text-stroke:1.4px {PESSEGO}">aprofunda.</div>
 {txt('Novas pistas. Nenhuma receita.',590,36)}
-<div class="a" style="left:90px;top:670px;width:900px;height:520px;border-radius:30px;overflow:hidden;box-shadow:0 18px 36px rgba(30,10,15,.3)"><img src="{I}detetive.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%"></div>
+{shot('receita.png',70,720,940,-3,10)}
+{shot('erro.png',150,960,800,3,18,False,True,'transparent')}
 <div class="a P" style="left:90px;top:1232px;font-size:30px;font-weight:600">arraste para o lado →</div>''')
 # 2 recap
 P[2]=page(2,'rosa2',f'''{lab('NO EPISÓDIO ANTERIOR',170,AMEIXA)}{tit('Recapitulando.',220)}
