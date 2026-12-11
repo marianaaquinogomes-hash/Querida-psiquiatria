@@ -1,6 +1,6 @@
 # Post final: anúncio do nome da Canela (8 slides)
 
-1) Capa (foto inteira + blocos destacados) · 2) Lembra dela? + desenho do rebanho · 3) Apelido x quem ela é · 4) Quando um bebê chega em casa, a família ouve de tudo · 5) O nome veio do rebanho (votação) · 6) Vocês escolheram: Canela (com logo) · 7) Por que Canela? (escolha 1 das 7 em `slide-07-opcoes/`) · 8) E você? (opcional)
+1) Capa (foto inteira + blocos destacados) · 2) Lembra dela? + desenho do rebanho · 3) Apelido x quem ela é · 4) Quando um bebê chega em casa, a família ouve de tudo · 5) O nome veio do rebanho (votação) · 6) Vocês escolheram: Canela (com logo) · 7) Por que Canela? (escolhida: opção C, aconchego; as outras estão em `slide-07-opcoes/`) · 8) E você? (opcional)
 
 ## Explicações para o slide 7 (escolha uma)
 - **A (cor):** Nem branca como o rebanho esperava. Nem negra como o apelido dizia. Marrom, cor de canela. / Do jeitinho dela.
