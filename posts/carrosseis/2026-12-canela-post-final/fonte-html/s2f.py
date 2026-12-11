@@ -24,11 +24,10 @@ P[2]=pg('rosa2',f'''{T('Lembra dela?',0,200,1080,40,None,'center')}
 <div class="a Rb" style="left:60px;top:260px;width:960px;text-align:center;font-size:76px;line-height:1.05;z-index:8">A ovelhinha que não cabia no {cwm('padrão.',92)}</div>
 {rebanho(480)}
 {T('E o rebanho logo arrumou um <b>apelido</b>.',90,990,900,44,None,'center')}''')
-P[4]=pg('rosa2',f'''{T('Quando um bebê chega em casa,',0,190,1080,40,None,'center')}
-<div class="a Rb" style="left:60px;top:250px;width:960px;text-align:center;font-size:80px;z-index:8">a família ouve de {cwm('tudo.',104)}</div>
-{duo('sofa.png',110,400,860,460,'50% 8%')}
-{joined(['“Ela precisa de chupeta.”','“Se der colo, vai viciar.”','“Seu leite é fraco.”'],120,800,840,28,140)}
-{T('E foi aprendendo o jeitinho dela, <b>no tempo dela</b>.',150,1010,780,40,None,'center')}''')
+P[4]=pg('rosa2',f'''{T('Quando um bebê chega em casa,',0,300,1080,40,None,'center')}
+<div class="a Rb" style="left:60px;top:360px;width:960px;text-align:center;font-size:80px;z-index:8">a família ouve de {cwm('tudo.',104)}</div>
+{duo('sofa.png',110,510,860,460,'50% 8%')}
+{joined(['“Ela precisa de chupeta.”','“Se der colo, vai viciar.”','“Seu leite é fraco.”'],120,910,840,28,140)}''')
 P[5]=pg('rosa',f'''{T('Por isso, o nome dela não podia vir de uma pessoa só.',140,190,800,38,None,'center')}
 <div class="a Rb" style="left:60px;top:300px;width:960px;text-align:center;font-size:80px;z-index:8">Ele veio do {cwm('rebanho.',100)}</div>
 {duo('porta.png',110,440,860,420,'50% 12%')}
@@ -37,8 +36,7 @@ P[5]=pg('rosa',f'''{T('Por isso, o nome dela não podia vir de uma pessoa só.',
 P[6]=pg('rosa2',f'''{duo('canela-fralda.png',0,0,1080,1350,'50% 50%',ROSE,.18)}
 {box('Vocês escolheram,<br>e o nome dela é',140,130,800,'rgba(247,217,212,.93)',VINHO,60,40,'26px 40px','center',9,'font-family:R;-webkit-text-stroke:2px currentColor;line-height:1.05')}
 {circ('dra9-rosto.png',40,1000,240,'50% 35%')}
-{ads('Canela.',330,960,720,190,'center')}
-<div class="a" style="left:430px;top:1195px;background:rgba(247,217,212,.93);border-radius:40px;padding:10px 26px 12px;z-index:9">{logo2(0,0).replace('class="a"','style="position:relative"',1)}</div>''','top')
+{ads('Canela.',330,960,720,190,'center')}''','top')
 EX=[('Nem branca como o rebanho esperava. Nem negra como o apelido dizia. Marrom, cor de canela.','Do <b>jeitinho dela</b>.'),
 ('Canela é pequena, mas muda o sabor de tudo. Como as crianças que fogem do padrão: mudam o jeito como o rebanho inteiro enxerga o mundo.','Não é defeito. <b>É tempero.</b>'),
 ('Canela tem cheiro de casa, de bolo no forno, de colo. Um nome aconchegante para uma ovelhinha que só precisava ser acolhida.','Acolher vem <b>antes de entender</b>.'),
