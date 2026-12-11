@@ -169,6 +169,36 @@ Qual era a sua brincadeira favorita quando você "não tinha nada pra fazer"? Co
 
 #FériasEscolares #PsiquiatriaInfantil #InfânciaComRespeito
 ''')
+
+def stk(f,l,t,w,rot=0,z=8):
+    return f'<div class="a" style="left:{l}px;top:{t}px;width:{w}px;transform:rotate({rot}deg);border:8px solid #fff;border-radius:22px;overflow:hidden;box-shadow:0 12px 26px rgba(40,15,22,.22);z-index:{z};background:#fff"><img src="{I}{f}" style="width:100%;display:block"></div>'
+# ---- memes: adolescente
+A[2]=A[2].replace('<div class="tex">',stk('m171.jpg',780,740,210,5)+'<div class="tex">',1).replace('width:900px;text-align:left;top:1020px','width:640px;text-align:left;top:1020px').replace('left:90px;top:960px;width:900px','left:90px;top:960px;width:640px')
+A[4]=A[4].replace("{num('4','num meme que ele te manda.',910)}","")
+A[4]=A[4].replace('<div class="tex">',num('4','num meme que ele te manda.',910)+stk('m174.jpg',830,860,170,6)+'<div class="tex">',1)
+A[5]=A[5].replace('<div class="tex">',stk('m166.jpg',730,1010,250,-4)+'<div class="tex">',1).replace('top:1040px;font-size:70px','top:1040px;font-size:62px').replace('width:900px;text-align:left;top:1040px','width:600px;text-align:left;top:1040px')
+# ---- boletim
+B[2]=B[2].replace('<div class="tex">',stk('m135.jpg',330,360,190,6,9)+stk('m048.jpg',820,390,170,-5,9)+'<div class="tex">',1)
+B[4]=B[4].replace('<div class="tex">',stk('m154.jpg',760,1000,220,5)+'<div class="tex">',1)
+# ---- férias
+dias=[('m098.jpg',-5),('m094.jpg',4),('m112.jpg',-3),('m072.jpg',5),('m045.jpg',-4)]
+ex=''.join(stk(f,850,215+i*142,118,r) for i,(f,r) in enumerate(dias))
+C[2]=C[2].replace('<div class="tex">',ex+'<div class="tex">',1)
+C[3]=C[3].replace('tira dela a chance de inventar o próprio jeito de brincar.',"tira dela a chance de inventar o próprio jeito de brincar.")
+C[3]=C[3].replace('<div class="tex">',polar('n021.jpg',600,820,360,330,'modo tédio: ativado',4,'50% 45%')+'<div class="tex">',1)
+C[3]=C[3].replace('top:760px;width:880px','top:760px;width:470px')
+C[4]=C[4].replace('<div class="tex">',polar('n052.jpg',690,420,280,380,'cabana',4,'50% 50%')+'<div class="tex">',1)
+for k in ("inventar uma brincadeira do zero.","esperar, sem tela, sem pressa.","descobrir do que ela gosta de verdade.","lidar com um pouco de frustração."):
+    pass
+
+def numw(n,t,top,w):
+    return num(n,t,top).replace('width:740px',f'width:{w}px')
+C[2]=C[2].replace('left:90px;top:230px;width:900px','left:90px;top:230px;width:740px')
+c4=C[4]
+for n,t,top in (('1','inventar uma brincadeira do zero.',440),('2','esperar, sem tela, sem pressa.',600),('3','descobrir do que ela gosta de verdade.',760),('4','lidar com um pouco de frustração.',920)):
+    c4=c4.replace(num(n,t,top),numw(n,t,top,410))
+C[4]=c4
+
 for nm,(D,leg) in POSTS.items():
     os.makedirs(S+'tem/'+nm,exist_ok=True)
     for k,v in D.items(): open(S+'tem/%s/s%02d.html'%(nm,k),'w').write(v)

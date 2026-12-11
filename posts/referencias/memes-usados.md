@@ -175,3 +175,17 @@ Fotos que a Dra. pediu para trocar e não quer ver de novo em nenhum post:
 - ASMR: moça com máscara facial e tablet
 - subtweet: moça de boca aberta, chocada
 - Enviadas e ainda não usadas: amigos na praia, urso de pelúcia com flores, menino com ícone de "carregando"
+
+## Temas refeitos da agência (dez/2026): adolescente, boletim e férias (tédio)
+Figurinhas e caretas do `memes.json` (sem ID do Drive; vieram das colagens de figurinhas). Identificadas pelo índice da lista:
+| Meme | Onde |
+|---|---|
+| m171 (adolescente ruiva de braços cruzados, jaqueta jeans) | 2026-12-adolescente-contava-tudo, slide 2 |
+| m174 (chihuahua gritando) | 2026-12-adolescente-contava-tudo, slide 4 |
+| m166 (moça de óculos espantada na mesa do chá) | 2026-12-adolescente-contava-tudo, slide 5 |
+| m135 (menina chorando escrevendo) | 2026-12-boletim-tirou-5, slide 2 |
+| m048 (menino na escrivaninha com ventilador) | 2026-12-boletim-tirou-5, slide 2 |
+| m154 (menino com a mão na testa) | 2026-12-boletim-tirou-5, slide 4 |
+| m098 (menina de braços abertos), m094 (menina enrolada na coberta), m112 (bebê com notebook), m072 (criança gritando), m045 (menina espiando) | 2026-12-ferias-tedio, slide 2 |
+| n021 (menina de ponta-cabeça na cadeira rosa, Drive 1-UqBZesAoLP7keZjeNhj0tcgDXopzRpk) | 2026-12-ferias-tedio, slide 3 |
+| n052 (cabana de lençol, Drive 1YeyeTqrQ57y3URydWicL_GGNB9JN1EGm) | 2026-12-ferias-tedio, slide 4 |
