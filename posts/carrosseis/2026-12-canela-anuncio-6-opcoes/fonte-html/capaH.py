@@ -14,7 +14,7 @@ def capa(foto,pos):
 <div class="a" style="left:0;top:0;width:1080px;height:1350px;background:linear-gradient(180deg,rgba(247,217,212,.35),rgba(247,217,212,0) 30%,rgba(66,30,40,0) 75%,rgba(66,30,40,.35));z-index:4"></div>
 {corner('@queridapsiquiatria',70,60)}{corner('arrasta pro lado →',590,60,'right')}
 <div class="a P" style="left:60px;top:330px;width:380px;font-size:44px;line-height:1.02;color:{VINHO};letter-spacing:-.02em;z-index:9">Antes, ela era<br><b>chamada de</b><br><b>muitas</b> coisas.</div>
-{polar('canela-fralda.png',700,140,290,320,'(rufem os tambores)',6)}
+{polar('canela-fralda.png',700,140,290,320,'(rufem os tambores)',0)}
 {hl([('hoje,',0),('ela tem',0),('nome.',1)],540,680)}
 <div class="a P" style="left:0;top:1288px;width:1080px;text-align:center;font-size:22px;letter-spacing:.05em;color:{CREME};z-index:9">DRA MARIANA AQUINO | <b>PSIQUIATRIA INFANTIL</b></div>''',None)
 C={1:capa('dra11.png','50% 50%'),2:capa('dra10.png','50% 50%')}
