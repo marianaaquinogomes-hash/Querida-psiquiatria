@@ -24,8 +24,8 @@ P[2]=pg('rosa2',f'''{T('Lembra dela?',0,200,1080,40,None,'center')}
 <div class="a Rb" style="left:60px;top:260px;width:960px;text-align:center;font-size:76px;line-height:1.05;z-index:8">A ovelhinha que não cabia no {cwm('padrão.',92)}</div>
 {rebanho(480)}
 {T('E o rebanho logo arrumou um <b>apelido</b>.',90,990,900,44,None,'center')}''')
-P[4]=pg('rosa2',f'''{T('Quando um bebê chega em casa,',0,300,1080,40,None,'center')}
-<div class="a Rb" style="left:60px;top:360px;width:960px;text-align:center;font-size:80px;z-index:8">a família ouve de {cwm('tudo.',104)}</div>
+P[4]=pg('rosa2',f'''{T('Quando a bebê chegou em casa,',0,300,1080,40,None,'center')}
+<div class="a Rb" style="left:60px;top:360px;width:960px;text-align:center;font-size:80px;z-index:8">a família ouviu de {cwm('tudo.',104)}</div>
 {duo('sofa.png',110,510,860,460,'50% 8%')}
 {joined(['“Ela precisa de chupeta.”','“Se der colo, vai viciar.”','“Seu leite é fraco.”'],120,910,840,28,140)}''')
 P[5]=pg('rosa',f'''{T('Por isso, o nome dela não podia vir de uma pessoa só.',140,190,800,38,None,'center')}
