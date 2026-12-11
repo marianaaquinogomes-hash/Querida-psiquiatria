@@ -19,3 +19,4 @@ Nome escolhido pelos seguidores em votação (dez/2026). Ilustrações enviadas 
 | canela-quarto-fone.png | Canela pré-adolescente sentada na cama, com fone e tablet |
 
 Registre em `posts/referencias/memes-usados.md` onde cada foto for usada, para variar entre posts.
+| canela-fralda-tapete.png | Canela bebê de fralda, sentada no tapete, braços abertos |
