@@ -28,12 +28,12 @@ A[4]=pg('rosa',f'''{T('Às vezes, o silêncio é só',0,190,1080,40,None,'center
 {T('Querer privacidade não é, necessariamente, querer <b>menos afeto</b>.',150,960,780,40,None,'center')}''')
 # 5 palavra gigante + faixa + pílulas (modelo 25)
 A[5]=pg('rosa2',f'''{ghost('conversa',20,300)}
-{T('As melhores conversas',0,190,1080,38,None,'center')}
-<div class="a Rb" style="left:0;top:240px;width:1080px;text-align:center;font-size:84px;z-index:8">acontecem {cw('de lado,',88)}</div>
-{T('não cara a cara.',0,345,1080,40,None,'center',8,'font-weight:600')}
-{duo('n096.jpg',0,440,1080,330,'50% 45%',ROSE,.3)}
-{joined(['No carro.','Na cozinha.','Tarde da noite.','Num meme.'],60,710,960,30,110)}
-<div class="a Rb" style="left:0;top:890px;width:1080px;text-align:center;font-size:84px;line-height:1.05;z-index:8">O vínculo mora nos<br>momentos {cw('comuns.',96)}</div>''')
+{T('As melhores conversas',0,150,1080,38,None,'center')}
+<div class="a Rb" style="left:0;top:200px;width:1080px;text-align:center;font-size:84px;z-index:8">acontecem {cw('de lado,',88).replace('style="','style="margin-left:18px;',1)}</div>
+{T('não cara a cara.',0,305,1080,40,None,'center',8,'font-weight:600')}
+{duo('n096.jpg',110,390,860,560,'50% 60%',ROSE,.3,28)}
+{joined(['No carro.','Na cozinha.','Tarde da noite.','Num meme.'],90,890,900,30,110)}
+<div class="a Rb" style="left:0;top:1045px;width:1080px;text-align:center;font-size:76px;line-height:1.05;z-index:8">O vínculo mora nos<br>momentos {cw('comuns.',88).replace('style="','style="margin-left:18px;',1)}</div>''')
 # 6 texto + foto quadrada + caixa (modelo 24)
 A[6]=pg('rosa',f'''{T('Quando ele contar algo difícil,',150,280,440,34)}
 <div class="a Rb" style="left:148px;top:400px;width:460px;font-size:80px;z-index:8">antes de aconselhar, {cw('pergunte:',92)}</div>
