@@ -206,3 +206,6 @@ Substituem as versões de 7 slides (guardadas em `versao-anterior-7-slides/`). S
 | n088 (criança brincando com sucata no chão) | 2026-12-ferias-tedio, slide 5 |
 | n076 (meninas na rede) | 2026-12-ferias-tedio, slide 6 |
 | n063 (bebê na boia da piscina) | 2026-12-ferias-tedio, slide 8 |
+
+## Anúncio do nome da Canela, 6 opções (dez/2026)
+Fotos da ovelhinha (pasta `posts/marca/canela-ovelhinha/`) usadas em `2026-12-canela-anuncio-6-opcoes`: bebe, abraco, porta, choro, cama, mamando, sofa, canela-quarto-fone (opções 1 e 2), canela-escola-mochila (opções 3, 4 e 6). Sem memes de terceiros.
