@@ -38,3 +38,18 @@ Arquivos marcados como **PROPRIO** são posts da própria Dra. e já estão na i
 | 17-PROPRIO-baloes-conversa | Creme. Balões de conversa alternados: perguntas dos pais (rosé, à esquerda) e respostas curtas do filho (vinho, à direita). |
 | 18-PROPRIO-foto-esmaecida-lista-pilulas | Foto de fundo esmaecida com véu rosado, título Roca com contorno creme, lista em pílulas vinho. |
 | 19-PROPRIO-caixa-selo | Vinho. Caixa creme em formato de selo (borda recortada em meia-lua) com frase em Roca + final em Cretina rosé. Aprovada pela Dra. (usada no tradutor de gírias). |
+
+## Modelos enviados pela Dra. (designer, dez/2026)
+
+Cabeçalho e rodapé originais desfocados nas imagens. Ao usar, aplicar sempre o estilo da Dra.: fundos claros (rosa, creme, sálvia), vinho só de vez em quando, e o rodapé "DRA MARIANA AQUINO | PSIQUIATRIA INFANTIL".
+
+| Arquivo | Estrutura |
+|---|---|
+| 20-DESIGNER-capa-nuvem-foto-adesivo | Capa. Nuvem recortada (borda ondulada) com título Roca + final em Cretina, foto em adesivo (borda grossa) ao lado, etiqueta "arrasta pro lado". |
+| 21-DESIGNER-foto-inteira-duotone-pilulas | Foto ocupando o slide com tratamento duotone e retícula, título grande, pílulas com frases e frase sublinhada. |
+| 22-DESIGNER-vinho-balao-contorno | Vinho. Frase pequena + frase grande em Roca, balão de fala só com contorno e texto em Cretina dentro. |
+| 23-DESIGNER-titulo-cursiva-faixa-foto-pilulas-unidas | Título com palavra final em Cretina, foto retangular com retícula e pílulas encostadas umas nas outras sobre a base da foto. |
+| 24-DESIGNER-texto-e-foto-quadrada-caixa | Texto à esquerda, foto quadrada à direita, caixa colorida com frase longa embaixo. |
+| 25-DESIGNER-palavra-gigante-faixa-foto-pilulas | Palavra gigante esmaecida ao fundo, título, faixa de foto de ponta a ponta, pílulas e frase final grande. |
+| 26-DESIGNER-creme-texto-repetido-caixa-rosa | Creme. Texto pequeno repetido como textura, título central com Cretina e caixa rosa com frase. |
+| 27-DESIGNER-foto-inteira-caixas-grade | Foto inteira com caixas translúcidas em grade (pergunta + chamadas), bom para encerramento. |

@@ -189,3 +189,20 @@ Figurinhas e caretas do `memes.json` (sem ID do Drive; vieram das colagens de fi
 | m098 (menina de braços abertos), m094 (menina enrolada na coberta), m112 (bebê com notebook), m072 (criança gritando), m045 (menina espiando) | 2026-12-ferias-tedio, slide 2 |
 | n021 (menina de ponta-cabeça na cadeira rosa, Drive 1-UqBZesAoLP7keZjeNhj0tcgDXopzRpk) | 2026-12-ferias-tedio, slide 3 |
 | n052 (cabana de lençol, Drive 1YeyeTqrQ57y3URydWicL_GGNB9JN1EGm) | 2026-12-ferias-tedio, slide 4 |
+
+## Temas da agência, versão 2 (dez/2026, 8 slides cada, estrutura dos modelos 20-27)
+Substituem as versões de 7 slides (guardadas em `versao-anterior-7-slides/`). Saíram destes posts e voltam a ficar livres: m171, m174, m135, m048.
+| Meme/foto | Onde |
+|---|---|
+| p3capa (menino com ícone de "carregando", foto enviada pela Dra.) | 2026-12-adolescente-contava-tudo, slide 1 |
+| p3praia (amigos na praia, foto enviada pela Dra.) | 2026-12-adolescente-contava-tudo, slide 4 |
+| n096 | 2026-12-adolescente-contava-tudo, slide 5 |
+| m166 (moça de óculos espantada) | 2026-12-adolescente-contava-tudo, slide 6 (mantido) |
+| n086 (crianças no parquinho) | 2026-12-boletim-tirou-5, slide 2 |
+| n094 (bebê pintando com tinta laranja) | 2026-12-boletim-tirou-5, slide 4 |
+| m154 (menino com a mão na testa) | 2026-12-boletim-tirou-5, slide 6 (mantido) |
+| n061 (menina sorrindo) | 2026-12-boletim-tirou-5, slide 7 |
+| n021, m098, m094, m112, m072, m045, n052 | 2026-12-ferias-tedio, slides 1, 2 e 4 (mantidos) |
+| n088 (criança brincando com sucata no chão) | 2026-12-ferias-tedio, slide 5 |
+| n076 (meninas na rede) | 2026-12-ferias-tedio, slide 6 |
+| n063 (bebê na boia da piscina) | 2026-12-ferias-tedio, slide 8 |

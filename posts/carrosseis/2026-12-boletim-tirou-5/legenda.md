@@ -1,15 +1,17 @@
-# Legenda: "Meu filho tirou 5. E agora?"
+# Legenda: "Meu filho tirou 5. E agora?" (v2, 8 slides)
 
-Slides: 1) Meu filho tirou 5 · 2) Duas crianças, a mesma nota · 3) A nota não mostra o caminho · 4) O que pode estar por trás · 5) Troque a pergunta · 6) Vale investigar quando · 7) E você?
+Slides: 1) Meu filho tirou 5 · 2) Duas crianças, a mesma nota · 3) A nota mostra onde a criança chegou · 4) Outras explicações · 5) Troque a pergunta · 6) Vale investigar quando · 7) Conquistas fora do boletim · 8) E você?
 
 ## Legenda
 
-O boletim é uma fotografia de um momento, não o filme inteiro. Antes de qualquer conversa sobre nota, vale olhar para o ano todo: o que ficou mais fácil, em que momento ele pediu ajuda, o que mudou no sono, no humor, na vontade de ir para a escola.
+O boletim chega na mochila, a criança entrega olhando para o chão e espera a sua reação antes de qualquer palavra.
 
-Uma nota baixa pode ter muitas explicações, e quase nenhuma delas se resolve com bronca. Quando a criança se sente acusada, ela se fecha. Quando se sente vista, ela conta o que está difícil.
+Esse primeiro minuto ensina muito. Quando ela se sente acusada, se fecha. Quando se sente vista, consegue contar o que está difícil: a matéria que não entra, a ansiedade antes da prova, a noite mal dormida.
 
-Se você percebe um esforço grande sem resultado, ou uma queda repentina, converse com a escola e com o pediatra. Às vezes, uma avaliação mais completa responde perguntas que o boletim não responde.
+Antes da conversa sobre a nota, vale olhar o ano todo. O que ficou mais fácil, em que momento ela pediu ajuda, o que mudou na vontade de ir para a escola.
 
-E me conta: o que o seu filho conquistou este ano que não aparece no boletim?
+Se o esforço é grande e o resultado não aparece, ou se a queda foi repentina, converse com a escola e com o pediatra. Às vezes, uma avaliação mais completa responde perguntas que o boletim não responde. [REVISAR]
+
+O que o seu filho conquistou este ano que não aparece no boletim?
 
 #DesempenhoEscolar #PsiquiatriaInfantil #FamíliaEEscola

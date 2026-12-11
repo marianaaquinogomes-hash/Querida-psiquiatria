@@ -1,17 +1,19 @@
-# Legenda: "Antes ele contava tudo"
+# Legenda: "Antes ele contava tudo" (v2, 8 slides)
 
-Slides: 1) Antes ele contava tudo · 2) Pequeno dicionário do adolescente · 3) Parou de falar no interrogatório · 4) Onde as conversas acontecem · 5) Opinião ou só escuta? · 6) Privacidade x isolamento · 7) E você?
+Slides: 1) Antes ele contava tudo · 2) Conversa típica · 3) Pergunta atrás de pergunta · 4) Um mundo novo nascendo · 5) As conversas acontecem de lado · 6) Opinião ou só escuta? · 7) Privacidade x sinais de alerta · 8) E você?
 
 ## Legenda
 
-Muitos pais me contam que sentem falta do filho que voltava da escola narrando o dia inteiro. Esse afastamento costuma fazer parte do crescimento: o adolescente está construindo um mundo próprio, e isso não significa que ele deixou de precisar de você.
+Ele entra no carro, coloca o fone e responde "normal" para tudo. Há pouco tempo, era o mesmo filho que voltava da escola narrando o recreio inteiro.
 
-O que muda é o jeito de chegar perto. Menos perguntas em sequência, mais presença nos momentos comuns: o caminho de carro, a louça, o meme compartilhado. E, quando ele finalmente falar, ouvir antes de consertar.
+Esse afastamento costuma fazer parte do crescimento. O adolescente está construindo opiniões, amizades e um jeito próprio de estar no mundo, e isso não quer dizer que ele deixou de precisar de você. [REVISAR]
 
-Fique atento apenas quando o silêncio vira isolamento de tudo e de todos, por semanas. Nesse caso, vale conversar com um profissional.
+O que muda é o caminho até ele. Menos perguntas em sequência, mais presença nos momentos comuns. E, quando ele finalmente falar, ouvir antes de consertar.
 
-Qual foi a última coisa que seu filho te contou sem você perguntar? Conta aqui.
+Se o silêncio vier junto de isolamento, perda de interesse ou mudanças no sono e no humor, vale procurar ajuda profissional.
 
-Se você ou alguém próximo estiver em sofrimento, ligue 188 (CVV) ou, em emergência, 192 (SAMU).
+Qual foi a última coisa que seu filho te contou sem você perguntar?
+
+Para apoio emocional, o CVV atende pelo 188. Em caso de emergência, ligue 192 (SAMU).
 
 #Adolescência #PsiquiatriaInfantil #RelaçãoEntrePaisEFilhos
