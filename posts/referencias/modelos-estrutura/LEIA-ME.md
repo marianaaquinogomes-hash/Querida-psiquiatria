@@ -53,3 +53,8 @@ Cabeçalho e rodapé originais desfocados nas imagens. Ao usar, aplicar sempre o
 | 25-DESIGNER-palavra-gigante-faixa-foto-pilulas | Palavra gigante esmaecida ao fundo, título, faixa de foto de ponta a ponta, pílulas e frase final grande. |
 | 26-DESIGNER-creme-texto-repetido-caixa-rosa | Creme. Texto pequeno repetido como textura, título central com Cretina e caixa rosa com frase. |
 | 27-DESIGNER-foto-inteira-caixas-grade | Foto inteira com caixas translúcidas em grade (pergunta + chamadas), bom para encerramento. |
+
+## Inspiração externa (dez/2026)
+| Arquivo | Estrutura |
+|---|---|
+| ../inspiracoes/capa-foto-inteira-blocos-destacados.webp | Foto inteira da pessoa, textos mínimos nos cantos, frase pequena em Poppins à esquerda (partes em negrito) e frase grande em blocos com fundo destacado (pêssego), última palavra em Cretina. Usada na capa 6/7 do anúncio da Canela. |
