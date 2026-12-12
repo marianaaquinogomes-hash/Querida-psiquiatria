@@ -1,6 +1,6 @@
 # Reels aprofundado: Pulseira guia, segurança ou exagero?
 
-**Duração:** cerca de 2 min 30 s (Reels longo). O vídeo também pode virar uma **série de 3 Reels de 50 a 60 s**; os cortes estão marcados com ✂️.
+**Duração:** cerca de 3 min 30 s (Reels longo). O vídeo também pode virar uma **série de 3 Reels de 50 a 60 s**; os cortes estão marcados com ✂️.
 **Formato:** 1080 × 1920, falando para a câmera. **Tom:** calmo, curioso, sem tomar partido.
 Toda afirmação médica está marcada com [REVISAR]. As fontes estão em `posts/carrosseis/2026-12-pulseira-guia/referencias.md`.
 
