@@ -2,7 +2,10 @@
 
 Slides: 1) Capa · 2) Poucos acessórios dividem tanto a internet · 3) O que diz quem critica · 4) O que diz quem defende · 5) Para quem, quando e como? · 6) E o que a ciência diz? · 7) O que sabemos, em três frentes · 8) Quando costuma fazer sentido · 9) Quando pode virar problema · 10) Se a sua família decidir usar · 11) E você?
 
-## Base científica (enviada pela Dra.) e o que conferir [REVISAR]
+## Base científica
+Ver `referencias.md` (pesquisa com fontes e nível de confiança).
+
+## Notas anteriores [REVISAR]
 - Não há estudos longitudinais ou ensaios controlados sobre dano psicológico ou atraso no desenvolvimento causado pela pulseira guia. As recomendações vêm da teoria do desenvolvimento (autorregulação pela interação e pela linguagem).
 - Representantes da AAP (Conselho de Prevenção de Lesões) teriam afirmado não haver pesquisa específica sobre o impacto emocional. Conferir a fonte exata antes de citar no post (por isso não aparece nos slides).
 - CPSC (EUA): sem registro de índices significativos de acidentes graves nem recalls massivos. Conferir; não citado nos slides.
