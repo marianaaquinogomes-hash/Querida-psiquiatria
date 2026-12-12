@@ -40,7 +40,7 @@ def item(n,t,l,top):
     return f'<div class="a" style="left:{l}px;top:{top}px;width:430px;height:250px;box-sizing:border-box;background:#fff;border-radius:34px;padding:28px 30px;box-shadow:0 12px 26px rgba(40,15,22,.08);z-index:8"><div class="Rb" style="font-size:64px;color:{ROSE};-webkit-text-stroke:2px {ROSE}">{n}</div><div class="P" style="font-size:34px;line-height:1.2;margin-top:8px">{t}</div></div>'
 P[8]=pg('creme',f'''<div class="a Rb" style="left:90px;top:200px;width:900px;font-size:84px;z-index:8">Se a sua família<br>decidir {cwm('usar:',100)}</div>
 {item('1','Explique por que ela precisa ficar perto.',90,470)}{item('2','Use só onde o risco é alto.',560,470)}
-{item('3','Prefira modelos que não puxem só o punho.',90,750)}{item('4','Continue treinando o andar de mãos dadas.',560,750)}
+{item('3','Prefira mochila-guia a cabo preso no punho.',90,750)}{item('4','Continue treinando o andar de mãos dadas.',560,750)}
 {T('A pulseira pode ajudar. <b>Não substitui a presença.</b>',90,1060,900,40,None,'center')}''')
 P[9]=pg('rosa2',f'''{ring('foto-1.jpg',620,150,370,600,'50% 25%')}
 {H('E você?',90,180,500,104)}
@@ -48,4 +48,18 @@ P[9]=pg('rosa2',f'''{ring('foto-1.jpg',620,150,370,600,'50% 25%')}
 <div class="a C" style="left:96px;top:820px;font-size:76px;color:{ROSE};-webkit-text-stroke:.9px {ROSE}">conta nos comentários</div>
 {T('Manda para aquela amiga que tem opinião forte sobre isso.',90,960,900,34)}
 {logo2(90,1100)}''',None)
-POST={'pulseira-guia':P}
+
+def card(n,tt,t,top):
+    return f'<div class="a" style="left:90px;top:{top}px;width:900px;box-sizing:border-box;background:#fff;border-radius:34px;padding:26px 36px;box-shadow:0 12px 26px rgba(40,15,22,.08);z-index:8;display:flex;gap:28px;align-items:flex-start"><div class="Rb" style="font-size:70px;color:{ROSE};-webkit-text-stroke:2px {ROSE};line-height:1">{n}</div><div class="P" style="font-size:31px;line-height:1.25"><b>{tt}</b><br>{t}</div></div>'
+A=pg('creme',f"""{reptext('o que a ciência diz? o que a ciência diz?',60,1110,960,4,26,.14)}
+<div class="a Rb" style="left:0;top:250px;width:1080px;text-align:center;font-size:84px;line-height:1.02;z-index:8">E o que a<br>{cw('ciência',110)} diz?</div>
+{box('Não há estudos que mostrem que a pulseira guia causa <b>dano emocional</b> ou <b>atraso no desenvolvimento</b>.<br>Também não há estudos que mostrem que ela é <b>inofensiva</b>.',130,560,820,PESSEGO,VINHO,38,40,'34px 46px')}
+{T('O que existe: teoria do desenvolvimento, dados de segurança e pesquisas sobre fuga no autismo.',140,940,800,36,None,'center')}""")
+B=pg('rosa2',f"""<div class="a Rb" style="left:90px;top:170px;width:900px;font-size:76px;z-index:8">O que sabemos,<br>em {cw('três frentes:',92).replace('style="','style="margin-left:14px;',1)}</div>
+{card('1','Desenvolvimento.','A criança aprende limites na interação e na linguagem. Contenção usada sempre não ensina a avaliar o perigo.',420)}
+{card('2','Corpo.','Puxões bruscos no braço podem causar a “pronação dolorosa”, um deslocamento parcial no cotovelo.',660)}
+{card('3','Fuga no autismo.','Pesquisas mostram que cerca de metade das crianças autistas já tentou fugir depois dos 4 anos.',900)}
+{T('Ou seja: a questão raramente é o objeto. <b>É como e quando ele é usado.</b>',110,1140,860,38,None,'center')}""")
+Q={1:P[1],2:P[2],3:P[3],4:P[4],5:P[5],6:A,7:B,8:P[6],9:P[7],10:P[8],11:P[9]}
+POST={'pulseira-guia':Q}
+
