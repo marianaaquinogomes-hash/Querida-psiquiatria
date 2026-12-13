@@ -125,19 +125,25 @@ Todos os procedimentos usam **a mesma data e horário da consulta** (seção 4).
 **Procedimento 1 (sempre):**
 1. No quadro do prontuário, clique nos **3 tracinhos (☰) > Procedimentos** e clique no **ícone da maleta**.
 2. Na nova página, clique na **estrelinha (★)** para abrir os procedimentos favoritos.
+   Os favoritos têm exatamente estes 4 nomes:
+   - CONSULTA DOMICILIAR PED
+   - PROF DE ENSINO SUPERIOR
+   - INVASOES
+   - GTT
+   Use **somente** esses itens. Se algum não aparecer, ou se aparecer com nome diferente, **me pergunte** antes de escolher.
 3. Selecione **CONSULTA DOMICILIAR PED**.
 4. Confira data/horário e clique em **Salvar**.
 
 **Procedimento 2 (sempre):**
 Repita: **☰ > Procedimentos > maleta > estrelinha** e acrescente:
-- **VISITA DE PROFISSIONAL DE ENSINO SUPERIOR**. Use o item dos favoritos com esse nome. Se não achar um item com esse nome ou achar mais de um parecido, **me pergunte** antes de escolher.
+- **PROF DE ENSINO SUPERIOR**.
 - Confira data/horário e clique em **Salvar**.
 
 **Procedimento 3 (somente se houver ostomia):**
 Repita: **☰ > Procedimentos > maleta > estrelinha** e acrescente:
-- **INVASÕES**: quando o paciente tem **TQT e GTT**.
+- **INVASOES**: quando o paciente tem **TQT e GTT**.
 - **GTT**: quando o paciente tem **somente GTT**.
-- **Paciente SEM traqueostomia e SEM gastrostomia:** **NÃO** lance nenhum procedimento de ostomia. Não lance "INVASÕES", "GTT" nem "CUIDADOS COM OSTOMIAS".
+- **Paciente SEM traqueostomia e SEM gastrostomia:** **NÃO** lance nenhum procedimento de ostomia. Não lance "INVASOES" nem "GTT".
 - **Paciente com somente TQT** ou qualquer outra situação não listada acima: **NÃO lance nada e me pergunte.**
 - Confira data/horário e clique em **Salvar**.
 
@@ -159,7 +165,7 @@ Depois de salvar a evolução e os procedimentos no Sarah, registre a **mesma ev
 3. Transcrevo e organizo o que você enviou. Listo para você **tudo o que ficou ilegível ou faltando**.
 4. Mostro o **rascunho da evolução + procedimentos que serão lançados**.
 5. Após seu "OK", entro no sistema, registro a evolução e salvo.
-6. Lanço os procedimentos: CONSULTA DOMICILIAR PED + VISITA DE PROFISSIONAL DE ENSINO SUPERIOR + o procedimento de ostomia, só se houver. Salvo cada um.
+6. Lanço os procedimentos: CONSULTA DOMICILIAR PED + PROF DE ENSINO SUPERIOR + o procedimento de ostomia, só se houver. Salvo cada um.
 7. Confiro se todos os procedimentos estão com a data e o horário da visita.
 8. Acrescento a mesma evolução no arquivo do paciente no Drive (seção 9).
 9. Confirmo para você o que foi salvo (paciente, data/hora, procedimentos). Se der algum erro na tela, descrevo o erro exatamente como apareceu.
