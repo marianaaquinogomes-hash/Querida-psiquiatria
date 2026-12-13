@@ -72,7 +72,7 @@
 - **Fixar** o capítulo 1 no perfil enquanto a série está no ar. Ao final, fixar o capítulo 3.
 - **Primeiro comentário** de cada capítulo: "📌 Capítulo 1: [link] · Capítulo 2: [link]".
 - **Capas iguais** (mesmo fundo, mesma etiqueta e selo com o número) para formar uma sequência na grade.
-- **Story no dia** de cada capítulo: "Saiu o capítulo 2 da série 👀", com o figurinha de link para o Reels.
+- **Story no dia** de cada capítulo: "Saiu o capítulo 2 da série 👀", com a figurinha de link para o Reels.
 - **Story na véspera**, com caixinha de perguntas: "O que você quer saber sobre a pulseira guia?" As respostas viram ganchos de retorno ("vocês perguntaram…"). Use só perguntas reais que chegarem.
 - **Destaque** "Séries" com os stories de cada capítulo.
 - Se o seu Instagram oferecer a opção de agrupar Reels em série ou playlist, adicione os 3 vídeos.
