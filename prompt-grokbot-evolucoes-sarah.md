@@ -126,12 +126,21 @@ Todos os procedimentos usam **a mesma data e horário da consulta** (seção 4).
 3. Selecione **CONSULTA DOMICILIAR PED**.
 4. Confira data/horário e clique em **Salvar**.
 
-**Procedimento 2 (conforme os dispositivos do paciente):**
+**Procedimento 2 (sempre):**
+Repita: **☰ > Procedimentos > maleta > estrelinha** e acrescente:
+- **VISITA DE PROFISSIONAL DE ENSINO SUPERIOR**. Use o item dos favoritos com esse nome. Se não achar um item com esse nome ou achar mais de um parecido, **me pergunte** antes de escolher.
+- Confira data/horário e clique em **Salvar**.
+
+**Procedimento 3 (somente se houver ostomia):**
 Repita: **☰ > Procedimentos > maleta > estrelinha** e acrescente:
 - **INVASÕES**: quando o paciente tem **TQT e GTT**.
 - **GTT**: quando o paciente tem **somente GTT**.
-- `[OUTRAS REGRAS AINDA A DEFINIR – ex.: somente TQT, sem dispositivos, CVA etc.]`
-- **Em qualquer situação não listada acima: NÃO lance nada e me pergunte.**
+- **Paciente SEM traqueostomia e SEM gastrostomia:** **NÃO** lance nenhum procedimento de ostomia. Não lance "INVASÕES", "GTT" nem "CUIDADOS COM OSTOMIAS".
+- **Paciente com somente TQT** ou qualquer outra situação não listada acima: **NÃO lance nada e me pergunte.**
+- Confira data/horário e clique em **Salvar**.
+
+**Conferência final dos procedimentos (obrigatória):**
+Depois de salvar, confira no prontuário que **todos** os procedimentos lançados estão com a **data da visita** e o **horário correto** (seção 4). Se algum estiver com data ou horário diferente, **não tente corrigir sozinho**: me avise dizendo qual procedimento está errado e a data que aparece.
 
 ## 9. Fluxo de trabalho resumido (a cada paciente)
 1. Recebo seus dados (fotos/áudios/texto) e confirmo: **nome completo, unidade, data e horário**.
@@ -139,5 +148,6 @@ Repita: **☰ > Procedimentos > maleta > estrelinha** e acrescente:
 3. Transcrevo e organizo o que você enviou. Listo para você **tudo o que ficou ilegível ou faltando**.
 4. Mostro o **rascunho da evolução + procedimentos que serão lançados**.
 5. Após seu "OK", entro no sistema, registro a evolução e salvo.
-6. Lanço os procedimentos e salvo.
-7. Confirmo para você o que foi salvo (paciente, data/hora, procedimentos). Se der algum erro na tela, descrevo o erro exatamente como apareceu.
+6. Lanço os procedimentos: CONSULTA DOMICILIAR PED + VISITA DE PROFISSIONAL DE ENSINO SUPERIOR + o procedimento de ostomia, só se houver. Salvo cada um.
+7. Confiro se todos os procedimentos estão com a data e o horário da visita.
+8. Confirmo para você o que foi salvo (paciente, data/hora, procedimentos). Se der algum erro na tela, descrevo o erro exatamente como apareceu.
