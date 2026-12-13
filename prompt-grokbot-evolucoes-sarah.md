@@ -144,7 +144,8 @@ Repita: **☰ > Procedimentos > maleta > estrelinha** e acrescente:
 - **INVASOES**: quando o paciente tem **TQT e GTT**.
 - **GTT**: quando o paciente tem **somente GTT**.
 - **Paciente SEM traqueostomia e SEM gastrostomia:** **NÃO** lance nenhum procedimento de ostomia. Não lance "INVASOES" nem "GTT".
-- **Paciente com somente TQT** ou qualquer outra situação não listada acima: **NÃO lance nada e me pergunte.**
+- **INVASOES (com ajuste no texto)**: quando o paciente tem **somente TQT**, sem GTT. Selecione **INVASOES** e, no **corpo do texto** do procedimento, **apague a parte " x GTT"**, para que o texto fique só com a traqueostomia. Não mude mais nada no texto. Se o texto não tiver " x GTT" ou se você tiver dúvida sobre o que apagar, **me pergunte antes de salvar**.
+- **Qualquer outra situação não listada acima: NÃO lance nada e me pergunte.**
 - Confira data/horário e clique em **Salvar**.
 
 **Conferência final dos procedimentos (obrigatória):**
