@@ -24,8 +24,11 @@ Q[3]=pg('rosa2',f'''<div class="a P" style="left:0;top:180px;width:1080px;text-a
 {pillrow(['sono desregulado','ansiedade','dificuldade de aprendizagem','conflitos ou bullying na escola','tristeza persistente','dores frequentes','<b style="background:#F4C3BE;border-radius:28px;padding:6px 22px 9px;margin:-6px -22px -9px">anemia</b>'],430,38,'#FFFFFF',VINHO,True,90,900)}
 {box('<b>Nem tudo é emocional.</b> A anemia, por exemplo, pode deixar a criança cansada, sem disposição e com dificuldade de concentração. Por isso, a avaliação começa pelo corpo também. [REVISAR]'.replace(' [REVISAR]',''),110,870,860,AMEIXA,CREME,32,36,'28px 40px')}
 {T('Geralmente, não é um motivo só.',90,1180,900,36,None,'center',8,'font-weight:600')}''')
-Q[4]=pg('salvia',f'''{cloud(130,300,820,160,VINHO,34)}
-<div class="a Rb" style="left:0;top:335px;width:1080px;text-align:center;font-size:62px;color:{CREME};-webkit-text-stroke:2px {CREME};z-index:9">Sinais para<span style="margin-left:20px"></span>{cw('observar',76,PESSEGO)}</div>
+Q[4]=pg('salvia',f'''<div class="a" style="left:0;top:290px;width:1080px;display:flex;justify-content:center;z-index:9"><div style="position:relative;transform:rotate(-2deg)">
+<div style="position:absolute;left:14px;top:14px;right:-14px;bottom:-14px;border:4px solid {VINHO};border-radius:999px"></div>
+<div class="Rb" style="position:relative;background:{PESSEGO};border-radius:999px;padding:26px 64px 34px;font-size:64px;color:{VINHO};-webkit-text-stroke:2px {VINHO};white-space:nowrap">Sinais para<span style="margin-left:22px"></span>{cw('observar',80,AMEIXA)}</div>
+<div class="C" style="position:absolute;left:-46px;top:-30px;font-size:60px;color:{ROSE}">✦</div><div class="C" style="position:absolute;right:-50px;bottom:-40px;font-size:46px;color:{AMEIXA}">✦</div>
+</div></div>
 {card('1','Dor de barriga ou de cabeça','na manhã de aula, que melhora no fim de semana.',90,560)}
 {card('2','Sono bagunçado:','demora para dormir, acorda cansada.',560,560)}
 {card('3','Evita falar da escola','ou muda de assunto.',90,850)}
