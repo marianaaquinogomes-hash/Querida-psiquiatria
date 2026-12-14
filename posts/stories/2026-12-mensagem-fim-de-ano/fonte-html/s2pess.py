@@ -3,13 +3,13 @@ import subprocess
 def tape(l,t,w,rot,c='rgba(209,220,204,.85)'):
     return f'<div class="a" style="left:{l}px;top:{t}px;width:{w}px;height:56px;background:{c};transform:rotate({rot}deg);z-index:11;box-shadow:0 2px 4px rgba(0,0,0,.06)"></div>'
 def star(l,t,fs,c): return f'<div class="a C" style="left:{l}px;top:{t}px;font-size:{fs}px;color:{c};z-index:12">✦</div>'
-body=f'''<div class="a C" style="left:0;top:210px;width:1080px;text-align:center;font-size:74px;color:{AMEIXA};-webkit-text-stroke:.9px {AMEIXA};z-index:9">dezembro também</div>
-<div class="a Rb" style="left:0;top:330px;width:1080px;text-align:center;font-size:118px;line-height:1.02;color:{VINHO};-webkit-text-stroke:2.5px {VINHO};z-index:9">é feito disso</div>
-{star(110,250,56,ROSE)}{star(930,420,44,AMEIXA)}
-<div class="a" style="left:150px;top:600px;width:780px;background:#fff;padding:14px;border-radius:26px;transform:rotate(-2.5deg);box-shadow:0 24px 48px rgba(40,15,22,.22);z-index:10"><img src="{I}print-anon.png" style="width:100%;display:block;border-radius:16px"></div>
-{tape(110,600,200,-38)}{tape(800,580,200,32,'rgba(244,195,190,.9)')}
-<div class="a C" style="left:0;top:1640px;width:1080px;text-align:center;font-size:66px;color:{AMEIXA};-webkit-text-stroke:.8px {AMEIXA};z-index:9">orgulho dela 💗</div>
-{star(170,1660,40,ROSE)}{star(860,1650,52,AMEIXA)}'''
+body=f'''<div class="a C" style="left:0;top:440px;width:1080px;text-align:center;font-size:80px;color:{AMEIXA};-webkit-text-stroke:.9px {AMEIXA};z-index:9">dezembro também</div>
+<div class="a Rb" style="left:0;top:560px;width:1080px;text-align:center;font-size:124px;line-height:1.02;color:{VINHO};-webkit-text-stroke:2.5px {VINHO};z-index:9">é feito disso</div>
+{star(110,480,56,ROSE)}{star(930,670,44,AMEIXA)}
+<div class="a" style="left:80px;top:880px;width:920px;background:#fff;padding:14px;border-radius:26px;transform:rotate(-2.5deg);box-shadow:0 24px 48px rgba(40,15,22,.22);z-index:10"><img src="{I}print-mae.png" style="width:100%;display:block;border-radius:16px"></div>
+{tape(40,890,200,-35)}{tape(860,840,200,30,'rgba(244,195,190,.9)')}
+<div class="a C" style="left:0;top:1510px;width:1080px;text-align:center;font-size:72px;color:{AMEIXA};-webkit-text-stroke:.8px {AMEIXA};z-index:9">orgulho dela 💗</div>
+{star(200,1530,40,ROSE)}{star(850,1520,52,AMEIXA)}'''
 h=pg('rosa2',body,None).replace('id="post" style="','id="post" style="height:1920px;',1)
 open(S+'pess1.html','w').write(h)
 subprocess.run(['node',S+'shotstory.js',S+'pess1.html',S+'pess1.png'],check=True)
