@@ -215,4 +215,4 @@ Fotos da ovelhinha (pasta `posts/marca/canela-ovelhinha/`) usadas em `2026-12-ca
 
 ## Mensagem de fim de ano + faltas escolares (dez/2026)
 Sem memes de terceiros. `stories/2026-12-mensagem-fim-de-ano`: canela-escola-mochila (story 1) e dra10 em arco (story 3). `carrosseis/2026-12-faltas-escolares`: canela-escola-mochila (slides 1 e 8) e canela-quarto-fone (slide 2).
-- `carrosseis/2026-12-mensagem-fim-de-ano-post`, slide 2: n072 (criança de mochila rosa andando, Drive 1D_VOBkSS7JFn5eFkURKnNjbww77jaIX_), recortada e ampliada.
+- `carrosseis/2026-12-mensagem-fim-de-ano-post`, slide 2: n075 (duas crianças de bicicleta, Drive 165bKDHX-HdP-VDQFvSBBGo42oYV43muN). A n072 foi testada e trocada, então continua livre.
