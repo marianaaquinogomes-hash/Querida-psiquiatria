@@ -8,8 +8,8 @@ body=f'''<div class="a C" style="left:0;top:330px;width:1080px;text-align:center
 {star(110,370,56,ROSE)}{star(930,560,44,AMEIXA)}
 <div class="a" style="left:80px;top:740px;width:920px;background:#fff;padding:14px;border-radius:26px;transform:rotate(-2.5deg);box-shadow:0 24px 48px rgba(40,15,22,.22);z-index:10"><img src="{I}print-mae.png" style="width:100%;display:block;border-radius:16px"></div>
 {tape(40,750,200,-35)}{tape(860,700,200,30,'rgba(244,195,190,.9)')}
-<div class="a P" style="left:130px;top:1330px;width:820px;text-align:center;font-size:38px;line-height:1.4;color:{VINHO};z-index:9">Foi um ano de muitos desafios: dias difíceis, recomeços e <b>muita coragem para continuar.</b> Chegar até aqui, no tempo dela, é uma conquista enorme.</div>
-<div class="a C" style="left:0;top:1640px;width:1080px;text-align:center;font-size:72px;color:{AMEIXA};-webkit-text-stroke:.8px {AMEIXA};z-index:9">orgulho dela 💗</div>
+<div class="a P" style="left:110px;top:1310px;width:860px;text-align:center;font-size:36px;line-height:1.4;color:{VINHO};z-index:9">Foi um ano de muitos desafios, recomeços e muita coragem. Ver meus pacientes conseguindo ir para o ensino médio, se formando no curso de inglês, é uma <b>gratificação enorme.</b></div>
+<div class="a C" style="left:0;top:1640px;width:1080px;text-align:center;font-size:72px;color:{AMEIXA};-webkit-text-stroke:.8px {AMEIXA};z-index:9">orgulho de cada um 💗</div>
 {star(200,1660,40,ROSE)}{star(850,1650,52,AMEIXA)}'''
 h=pg('rosa2',body,None).replace('id="post" style="','id="post" style="height:1920px;',1)
 open(S+'pess1.html','w').write(h)
