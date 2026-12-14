@@ -9,7 +9,7 @@ Ligado ao story `stories/2026-12-mensagem-fim-de-ano`. A mensagem da mãe aparec
 4. Sinais para observar (4 cards) [REVISAR].
 5. Vinho: "Antes de cobrar presença, vale entender a ausência."
 6. O que a família pode fazer (4 cards).
-7. "Uma recuperação também é avanço", com a sua resposta à mãe.
+7. "Uma recuperação também é avanço", com o recorte do print da sua resposta (só o seu balão).
 8. Fechamento: salvar e compartilhar, com a Canela e o símbolo do logo.
 
 ## Legenda
