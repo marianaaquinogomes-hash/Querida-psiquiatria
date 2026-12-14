@@ -30,7 +30,7 @@ ST['2']=pg('creme',f'''{reptext('cada passo conta · cada passo conta ·',60,150
 {TOQ()}''',None)
 ST['3']=pg('salvia',f'''{arch('dra10-arco.png',290,200,500,720,'50% 20%')}
 <div class="a Rb" style="left:0;top:990px;width:1080px;text-align:center;font-size:80px;line-height:1.05;z-index:8">Obrigada a cada família<br>que{cwm('confia',100)}<span style="margin-left:16px">no</span> caminho.</div>
-{T('Que 2027 venha com mais conquistas, no tempo de cada criança. 💗',140,1250,800,38,None,'center')}
+{T('Que 2027 venha com mais conquistas, no tempo de cada criança ou adolescente. 💗',140,1250,800,38,None,'center')}
 <div class="a" style="left:0;top:1470px;width:1080px;display:flex;justify-content:center;z-index:12"><img src="file://{S}simbolo.png" style="height:80px"></div>
 <div class="a P" style="left:0;top:1600px;width:1080px;text-align:center;font-size:28px;line-height:1.45;color:{VINHO};z-index:9"><b>Dra. Mariana Aquino</b><br>Médica pediatra · Pós-graduada em Psiquiatria Infantil<br>CRM 52-1253247 · RQE 59.816</div>''',None)
 import subprocess

@@ -19,7 +19,7 @@ Q[2]=pg('creme',f'''{reptext('cada passo conta · cada passo conta ·',60,90,960
 {T('Para uma criança ou adolescente, terminar o ano depois de tantos desafios já é uma vitória.',140,1060,800,34,None,'center')}''')
 Q[3]=pg('salvia',f'''{arch('dra10-arco.png',90,180,420,620,'50% 20%')}
 <div class="a Rb" style="left:560px;top:290px;width:450px;font-size:68px;line-height:1.08;z-index:8">Obrigada a cada família que{cwm('confia',86)} no caminho.</div>
-{T('Que 2027 venha com mais conquistas, no tempo de cada criança. 💗',560,640,430,32)}
+{T('Que 2027 venha com mais conquistas, no tempo de cada criança ou adolescente. 💗',560,640,430,32)}
 <div class="a" style="left:0;top:950px;width:1080px;display:flex;justify-content:center;z-index:12"><img src="file://{S}simbolo.png" style="height:76px"></div>
 <div class="a P" style="left:0;top:1060px;width:1080px;text-align:center;font-size:28px;line-height:1.45;color:{VINHO};z-index:9"><b>Dra. Mariana Aquino</b><br>Médica pediatra · Pós-graduada em Psiquiatria Infantil<br>CRM 52-1253247 · RQE 59.816</div>''',None)
 POST={'mensagem-post':Q}
