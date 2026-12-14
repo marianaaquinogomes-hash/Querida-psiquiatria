@@ -19,16 +19,14 @@ ST['1']=pg('rosa2',f'''{HEAD}
 <div class="a P" style="left:0;top:300px;width:1080px;text-align:center;font-size:44px;z-index:9">fim de ano tem dessas</div>
 {ads('mensagens',0,370,1080,150)}
 <div class="a C" style="left:0;top:560px;width:1080px;text-align:center;font-size:80px;color:{AMEIXA};-webkit-text-stroke:.9px {AMEIXA};z-index:9">que aquecem o coração</div>
-{shot('print-anon.png',100,680,680,-2)}
-{sticker('canela-escola-mochila.png',800,1250,220,270,'50% 45%',6)}
-{T('Compartilhado com autorização da família. Nome retirado.',90,1680,700,24,None,'left',9,'opacity:.75')}
+{shot('print-anon.png',136,690,780,-2)}
 {TOQ()}''',None)
 ST['2']=pg('creme',f'''{reptext('cada passo conta · cada passo conta ·',60,150,960,3,26,.13)}
 <div class="a P" style="left:0;top:300px;width:1080px;text-align:center;font-size:40px;z-index:9">o que eu desejo para ela,<br>e para cada criança que acompanho:</div>
 {msg(M3,110,450,860,True,44,None,-1.5)}
 {sticker('canela-escola-mochila.png',400,800,280,330,'50% 45%',4)}
-<div class="a Rb" style="left:0;top:1180px;width:1080px;text-align:center;font-size:84px;line-height:1.05;z-index:8">Um ano difícil<br>não define<br>uma{cwm('criança.',104)}</div>
-{T('Passar de ano, depois de um ano com tantos desafios, também é uma grande conquista.',140,1540,800,36,None,'center')}
+<div class="a Rb" style="left:0;top:1180px;width:1080px;text-align:center;font-size:84px;line-height:1.05;z-index:8">Um ano difícil<br>não define<br>um{cwm('adolescente.',104)}</div>
+{T('Para uma criança ou adolescente, terminar o ano depois de tantos desafios já é uma vitória.',140,1540,800,36,None,'center')}
 {TOQ()}''',None)
 ST['3']=pg('salvia',f'''{arch('dra10-arco.png',290,200,500,720,'50% 20%')}
 <div class="a Rb" style="left:0;top:990px;width:1080px;text-align:center;font-size:80px;line-height:1.05;z-index:8">Obrigada a cada família<br>que{cwm('confia',100)}<span style="margin-left:16px">no</span> caminho.</div>
@@ -43,4 +41,4 @@ for k,h in ST.items():
     subprocess.run(['node',S+'shotstory.js',S+f'ev-st{k}.html',S+f'ev-st{k}.png'],check=True)
 W=Image.new('RGB',(3*540+40,960),'white')
 for i,k in enumerate(ST): W.paste(Image.open(S+f'ev-st{k}.png').convert('RGB').resize((540,960)),(i*560,0))
-W.save(S+'ev-st-chk6.png')
+W.save(S+'ev-st-chk7.png')

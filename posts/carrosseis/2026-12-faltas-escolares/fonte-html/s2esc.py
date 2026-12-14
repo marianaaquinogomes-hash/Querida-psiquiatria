@@ -9,8 +9,7 @@ def shot(f,l,t,w,rot=0,z=9):
 def card(n,tt,t,l,top,w=430,h=260):
     return f'<div class="a" style="left:{l}px;top:{top}px;width:{w}px;height:{h}px;box-sizing:border-box;background:#fff;border-radius:34px;padding:26px 30px;box-shadow:0 12px 26px rgba(40,15,22,.08);z-index:8"><div class="Rb" style="font-size:58px;color:{ROSE};-webkit-text-stroke:2px {ROSE};line-height:1">{n}</div><div class="P" style="font-size:30px;line-height:1.22;margin-top:10px"><b>{tt}</b> {t}</div></div>'
 Q={}
-Q[1]=pg('rosa2',f'''{msg('Tenho uma notícia boa: <b>ela passou de ano!</b> 💗',90,190,620,False,38,'MENSAGEM DE UMA MÃE',-2)}
-{sticker('canela-escola-mochila.png',700,150,300,370,'50% 45%',5)}
+Q[1]=pg('rosa2',f'''{msg('Tenho uma notícia boa: <b>ela passou de ano!</b> 💗',140,230,800,False,46,'MENSAGEM DE UMA MÃE',-2)}
 {T('Mensagens assim me fazem lembrar de quantas crianças chegam ao fim do ano depois de muitas faltas na escola.',90,610,900,38,None,'left',8)}
 {ads('Quando a criança<br>falta muito à escola',0,800,1080,96)}
 <div class="a C" style="left:0;width:1080px;text-align:center;font-size:64px;color:{AMEIXA};-webkit-text-stroke:.8px {AMEIXA};z-index:9;top:1090px">o que isso pode estar dizendo?</div>
@@ -44,7 +43,7 @@ Q[6]=pg('creme',f'''<div class="a Rb" style="left:90px;top:190px;width:900px;fon
 Q[7]=pg('rosa',f'''{ghost('conquista',30,280)}
 <div class="a Rb" style="left:0;top:250px;width:1080px;text-align:center;font-size:84px;line-height:1.05;z-index:8">Uma recuperação<br>também é{cwm('avanço.',104)}</div>
 {shot('print-resposta.png',170,500,740,1.5)}
-{T('Para uma criança que faltou muito, terminar o ano já é vitória. O próximo passo é ela acreditar que consegue.',130,1010,820,36,None,'center')}''')
+{T('Para uma criança ou adolescente que faltou muito, terminar o ano já é uma vitória. O próximo passo é ela acreditar que consegue.',130,1010,820,36,None,'center')}''')
 Q[8]=pg('creme',f'''<div class="a Rb" style="left:0;top:260px;width:1080px;text-align:center;font-size:84px;line-height:1.05;z-index:8">Conhece alguém<br>vivendo um ano<br>escolar {cw('difícil?',104)}</div>
 {sticker('canela-escola-mochila.png',370,620,340,400,'50% 45%',-4)}
 {T('<b>Salve</b> este post e <b>compartilhe</b> com quem precisa ouvir que um ano difícil não define uma criança.',120,1080,840,34,None,'center')}

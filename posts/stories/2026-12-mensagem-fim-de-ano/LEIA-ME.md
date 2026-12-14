@@ -2,7 +2,7 @@
 
 Sequência de 3 stories (1080 × 1920):
 1. "Fim de ano tem dessas mensagens que aquecem o coração": **o print da conversa** (autorizado pela Dra.), recortado e com o nome da criança desfocado.
-2. Destaque da resposta ("acreditando um pouquinho mais em si mesma") + "Um ano difícil não define uma criança."
+2. Destaque da resposta ("acreditando um pouquinho mais em si mesma") + "Um ano difícil não define um adolescente."
 3. Agradecimento às famílias, com foto, símbolo do logo, formação, CRM e RQE.
 
 ## Antes de postar

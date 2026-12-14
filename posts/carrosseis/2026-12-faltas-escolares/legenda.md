@@ -3,7 +3,7 @@
 Ligado ao story `stories/2026-12-mensagem-fim-de-ano`. A mensagem da mãe aparece recriada e anônima só na capa e no slide 7. A mãe autorizou; mesmo assim, nenhum nome ou dado sensível aparece.
 
 ## Slides
-1. Capa: balão "Tenho uma notícia boa: ela passou de ano!" + título adesivo "Quando a criança falta muito à escola" + Canela de mochila.
+1. Capa: balão "Tenho uma notícia boa: ela passou de ano!" + título adesivo "Quando a criança falta muito à escola" (sem a ovelhinha).
 2. "Faltar muito costuma ser um sinal, não preguiça."
 3. O que pode estar por trás: sono, ansiedade, dificuldade de aprendizagem, conflitos ou bullying, tristeza, dores frequentes e **anemia** (destacada), com o box "Nem tudo é emocional" [REVISAR].
 4. Sinais para observar (4 cards) [REVISAR].
