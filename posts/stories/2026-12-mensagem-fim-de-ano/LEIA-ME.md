@@ -6,7 +6,7 @@ Sequência de 3 stories (1080 × 1920):
 3. Agradecimento às famílias, com foto, símbolo do logo, formação, CRM e RQE.
 
 ## Antes de postar
-- **Pedir autorização por escrito à mãe.** O story 1 diz "Mensagem compartilhada com autorização da família". Não poste sem ela; se não tiver a autorização, peça para eu tirar essa frase e a mensagem.
+- **Autorização:** a mãe autorizou (dez/2026). Mesmo assim, a pedido da Dra., nenhuma identificação vai para as artes ou para o repositório: nomes, foto, data, escola, diagnóstico e tratamento ficam de fora.
 - A conversa foi **recriada**: sem foto, sem os nomes da mãe e da filha, sem data ou horário e sem os trechos religiosos. **O print original não foi salvo no repositório.**
 - O CFM (Resolução 2.336/2023) permite repostar depoimentos de pacientes, mas não de forma repetida, com sobriedade e garantindo o anonimato.
 - Sugestão de figurinha no story 3: caixinha "Qual foi a conquista do seu filho este ano?"

@@ -1,6 +1,6 @@
 # Quando a criança falta muito à escola (8 slides)
 
-Ligado ao story `stories/2026-12-mensagem-fim-de-ano`. A mensagem da mãe aparece recriada e anônima só na capa e no slide 7. Antes de postar, peça a autorização dela.
+Ligado ao story `stories/2026-12-mensagem-fim-de-ano`. A mensagem da mãe aparece recriada e anônima só na capa e no slide 7. A mãe autorizou; mesmo assim, nenhum nome ou dado sensível aparece.
 
 ## Slides
 1. Capa: balão "Tenho uma notícia boa: ela passou de ano!" + título adesivo "Quando a criança falta muito à escola" + Canela de mochila.
