@@ -14,7 +14,7 @@ Q[1]=pg('rosa2',f'''<div class="a P" style="left:0;top:120px;width:1080px;text-a
 Q[2]=pg('creme',f'''{reptext('cada passo conta · cada passo conta ·',60,90,960,2,24,.13)}
 <div class="a P" style="left:0;top:170px;width:1080px;text-align:center;font-size:36px;line-height:1.3;z-index:9">o que eu desejo para ela,<br>e para cada criança que acompanho:</div>
 {msg('Espero que ela termine esse ciclo <b>acreditando um pouquinho mais em si mesma.</b> 💗',120,300,840,40,-1.5)}
-{sticker('n075.jpg',90,620,260,320,'50% 60%',-4)}
+{sticker('n020.jpg',90,620,260,320,'50% 40%',-4)}
 <div class="a Rb" style="left:400px;top:640px;width:600px;font-size:76px;line-height:1.05;z-index:8">Um ano difícil<br>não define<br>um<span style="margin-left:18px"></span>{cw('adolescente.',90)}</div>
 {T('Para uma criança ou adolescente, terminar o ano depois de tantos desafios já é uma vitória.',140,1060,800,34,None,'center')}''')
 Q[3]=pg('salvia',f'''{arch('dra10-arco.png',90,180,420,620,'50% 20%')}
