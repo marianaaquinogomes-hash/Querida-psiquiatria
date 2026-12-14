@@ -3,8 +3,8 @@ import subprocess
 def tape(l,t,w,rot,c='rgba(209,220,204,.85)'):
     return f'<div class="a" style="left:{l}px;top:{t}px;width:{w}px;height:56px;background:{c};transform:rotate({rot}deg);z-index:11;box-shadow:0 2px 4px rgba(0,0,0,.06)"></div>'
 def star(l,t,fs,c): return f'<div class="a C" style="left:{l}px;top:{t}px;font-size:{fs}px;color:{c};z-index:12">✦</div>'
-body=f'''<div class="a C" style="left:0;top:210px;width:1080px;text-align:center;font-size:74px;color:{AMEIXA};-webkit-text-stroke:.9px {AMEIXA};z-index:9">tem mensagem que</div>
-<div class="a Rb" style="left:0;top:320px;width:1080px;text-align:center;font-size:96px;line-height:1.02;color:{VINHO};-webkit-text-stroke:2.5px {VINHO};z-index:9">faz o ano inteiro<br>valer a pena</div>
+body=f'''<div class="a C" style="left:0;top:210px;width:1080px;text-align:center;font-size:74px;color:{AMEIXA};-webkit-text-stroke:.9px {AMEIXA};z-index:9">dezembro também</div>
+<div class="a Rb" style="left:0;top:330px;width:1080px;text-align:center;font-size:118px;line-height:1.02;color:{VINHO};-webkit-text-stroke:2.5px {VINHO};z-index:9">é feito disso</div>
 {star(110,250,56,ROSE)}{star(930,420,44,AMEIXA)}
 <div class="a" style="left:150px;top:600px;width:780px;background:#fff;padding:14px;border-radius:26px;transform:rotate(-2.5deg);box-shadow:0 24px 48px rgba(40,15,22,.22);z-index:10"><img src="{I}print-anon.png" style="width:100%;display:block;border-radius:16px"></div>
 {tape(110,600,200,-38)}{tape(800,580,200,32,'rgba(244,195,190,.9)')}
