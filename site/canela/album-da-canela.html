@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O pequeno grande álbum da Canela · Querida Psiquiatria</title>
+<meta name="description" content="As memórias da Canela, a ovelhinha da Querida Psiquiatria, contadas por ela mesma.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Nunito+Sans:wght@400;700&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+/* =====================================================================
+   SEÇÃO "O PEQUENO GRANDE ÁLBUM DA CANELA"
+   Tudo desta seção usa o prefixo .album- para não interferir no resto
+   do site. Para colar na página da Canela, copie:
+   1) este bloco <style>, 2) a <section class="album">, 3) o <script> do fim.
+   ===================================================================== */
+.album{
+  --album-creme:#F7F1EA; --album-papel:#FFFDF9; --album-rosa:#F6C7BF; --album-rosa-claro:#FBE4DF;
+  --album-salvia:#D3DDD2; --album-salvia-esc:#8FA38C; --album-vinho:#431F2B; --album-ameixa:#9B506E;
+  --album-texto:#4A3A3E;
+  background:var(--album-creme);
+  color:var(--album-texto);
+  font-family:'Nunito Sans',system-ui,sans-serif;
+  padding:72px 16px 88px;
+  position:relative; overflow:hidden;
+}
+.album *{box-sizing:border-box}
+.album-topo{text-align:center;max-width:640px;margin:0 auto 56px}
+.album-sobre{font-family:'Sacramento',cursive;font-size:2.2rem;color:var(--album-ameixa);line-height:1}
+.album-titulo{font-family:'Fraunces',Georgia,serif;font-weight:700;color:var(--album-vinho);
+  font-size:clamp(2rem,6vw,3.3rem);line-height:1.08;margin:.15em 0 .3em}
+.album-sub{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:500;color:var(--album-ameixa);font-size:1.15rem}
+
+/* linha do tempo */
+.album-linha{list-style:none;margin:0 auto;padding:0;max-width:1000px;position:relative}
+.album-linha::before{content:"";position:absolute;top:8px;bottom:8px;left:22px;
+  border-left:3px dotted var(--album-ameixa);opacity:.45}
+.album-memoria{position:relative;padding-left:64px;margin-bottom:64px}
+.album-marca{position:absolute;left:0;top:0;width:47px;height:47px;border-radius:50%;
+  background:var(--album-papel);border:2px solid var(--album-rosa);display:grid;place-items:center;
+  color:var(--album-ameixa);box-shadow:0 4px 10px rgba(67,31,43,.08);z-index:2}
+.album-marca svg{width:22px;height:22px}
+.album-data{font-family:'Caveat',cursive;font-weight:600;font-size:1.7rem;color:var(--album-ameixa);line-height:1.1;margin:6px 0 14px}
+
+.album-polaroid{background:#fff;padding:12px 12px 0;border-radius:4px;max-width:340px;
+  box-shadow:0 14px 30px rgba(67,31,43,.14),0 2px 6px rgba(67,31,43,.08);
+  transform:rotate(var(--giro,-2deg));margin:0 0 22px}
+.album-polaroid img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:2px;background:var(--album-rosa-claro)}
+.album-polaroid figcaption{font-family:'Sacramento',cursive;font-size:1.9rem;color:var(--album-ameixa);
+  text-align:center;padding:6px 6px 10px;line-height:1.2}
+.album-fita{position:absolute;width:96px;height:28px;background:rgba(211,221,210,.85);top:-12px;left:50%;
+  transform:translateX(-50%) rotate(-4deg);box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.album-polaroid{position:relative}
+
+.album-texto h3{font-family:'Fraunces',Georgia,serif;font-weight:700;color:var(--album-vinho);font-size:1.6rem;line-height:1.15;margin:0 0 .4em}
+.album-texto p{font-size:1.05rem;line-height:1.7;margin:0;max-width:34em}
+
+/* página ainda não preenchida */
+.album-vazia{max-width:560px;margin:8px auto 0;text-align:center;position:relative}
+.album-vazia-moldura{background:var(--album-papel);border:2px dashed var(--album-rosa);border-radius:6px;
+  padding:16px 16px 0;max-width:300px;margin:0 auto 26px;transform:rotate(1.5deg)}
+.album-vazia-foto{aspect-ratio:4/5;border-radius:2px;background:repeating-linear-gradient(45deg,var(--album-rosa-claro) 0 12px,#fff 12px 24px);
+  display:grid;place-items:center;color:var(--album-ameixa)}
+.album-vazia-foto svg{width:44px;height:44px;opacity:.6}
+.album-vazia-moldura span{display:block;font-family:'Sacramento',cursive;font-size:1.8rem;color:var(--album-ameixa);padding:6px 0 10px}
+.album-vazia p{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:500;font-size:1.25rem;color:var(--album-vinho);line-height:1.5}
+.album-assinatura{margin-top:40px;text-align:center;font-family:'Sacramento',cursive;font-size:2.3rem;color:var(--album-ameixa);line-height:1.2}
+
+/* enfeites */
+.album-estrela{position:absolute;color:var(--album-salvia-esc);font-size:22px;opacity:.7;pointer-events:none}
+
+/* aparecimento ao rolar */
+.album-anima{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.album-anima.album-visivel{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.album-anima{opacity:1;transform:none;transition:none}}
+
+/* computador: linha no centro, foto e texto alternados */
+@media (min-width:860px){
+  .album{padding:96px 32px 110px}
+  .album-linha::before{left:50%;transform:translateX(-50%)}
+  .album-memoria{padding-left:0;display:grid;grid-template-columns:1fr 1fr;column-gap:96px;align-items:center;margin-bottom:84px}
+  .album-marca{left:50%;top:50%;transform:translate(-50%,-50%)}
+  .album-polaroid{margin:0 0 0 auto;justify-self:end}
+  .album-texto{justify-self:start}
+  .album-memoria:nth-child(even) .album-polaroid{grid-column:2;grid-row:1;justify-self:start;margin:0}
+  .album-memoria:nth-child(even) .album-texto{grid-column:1;grid-row:1;justify-self:end;text-align:right}
+  .album-memoria:nth-child(even) .album-texto p{margin-left:auto}
+  .album-vazia{margin-top:24px}
+}
+</style>
+</head>
+<body style="margin:0;background:#F7F1EA">
+
+<!-- ============ INÍCIO DA SEÇÃO: O PEQUENO GRANDE ÁLBUM DA CANELA ============ -->
+<section class="album" id="album-da-canela" aria-labelledby="album-titulo">
+  <span class="album-estrela" style="top:48px;left:8%">✦</span>
+  <span class="album-estrela" style="top:140px;right:10%;color:#F6C7BF">✦</span>
+
+  <header class="album-topo album-anima">
+    <p class="album-sobre">memórias de uma infância</p>
+    <h2 class="album-titulo" id="album-titulo">O pequeno grande álbum da Canela</h2>
+    <p class="album-sub">Toda infância tem uma história para contar.</p>
+  </header>
+
+  <ol class="album-linha">
+
+    <!--
+      COMO ACRESCENTAR UMA NOVA MEMÓRIA (toda semana):
+      1. Coloque a foto original em img/ (ex.: img/05-nome-da-memoria.jpg).
+      2. Copie um bloco <li class="album-memoria">…</li> inteiro e cole
+         logo depois da última memória (antes do comentário "FIM DAS MEMÓRIAS").
+      3. Troque a data, a foto, o texto alternativo (alt), a anotação, o título e o texto.
+      4. Opcional: mude o giro da polaroid em style="--giro:2deg" (entre -3deg e 3deg).
+      A alternância esquerda/direita no computador acontece sozinha.
+    -->
+
+    <li class="album-memoria album-anima">
+      <span class="album-marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+      <figure class="album-polaroid" style="--giro:-2.5deg">
+        <span class="album-fita" aria-hidden="true"></span>
+        <img src="img/01-nasci.jpg" alt="Canela bebê, enroladinha, no colo de um abraço" loading="lazy" width="900" height="1125">
+        <figcaption>primeiro abraço ♡</figcaption>
+      </figure>
+      <div class="album-texto">
+        <p class="album-data">04 de dezembro de 2026</p>
+        <h3>O dia em que nasci</h3>
+        <p>Cheguei ao mundo numa sexta-feira de dezembro, pequenininha e enroladinha num abraço. Ainda não tinha nome, mas já tinha colo. E, para começar uma história, colo é tudo de que a gente precisa.</p>
+      </div>
+    </li>
+
+    <li class="album-memoria album-anima">
+      <span class="album-marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span>
+      <figure class="album-polaroid" style="--giro:2deg">
+        <span class="album-fita" aria-hidden="true"></span>
+        <img src="img/02-primeiro-retratinho.jpg" alt="Canela bebê sentadinha com o seu paninho, num quarto cor-de-rosa" loading="lazy" width="900" height="1125">
+        <figcaption>eu e meu paninho</figcaption>
+      </figure>
+      <div class="album-texto">
+        <p class="album-data">05 de dezembro de 2026</p>
+        <h3>Meu primeiro retratinho</h3>
+        <p>No dia seguinte, tiraram a minha primeira foto. Eu, meu paninho e um quarto cor-de-rosa. Ainda estava aprendendo a ser eu, mas já fiz pose.</p>
+      </div>
+    </li>
+
+    <li class="album-memoria album-anima">
+      <span class="album-marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>
+      <figure class="album-polaroid" style="--giro:-1.5deg">
+        <span class="album-fita" aria-hidden="true"></span>
+        <img src="img/03-lar-doce-lar.jpg" alt="Canela chegando em casa pela primeira vez" loading="lazy" width="900" height="1125">
+        <figcaption>cheguei!</figcaption>
+      </figure>
+      <div class="album-texto">
+        <p class="album-data">06 de dezembro de 2026</p>
+        <h3>Lar, doce lar!</h3>
+        <p>Atravessei a porta de casa pela primeira vez. Tudo era novo: os cheiros, os barulhinhos, os rostos. E, aos pouquinhos, aquele lugar foi virando o meu lugar.</p>
+      </div>
+    </li>
+
+    <li class="album-memoria album-anima">
+      <span class="album-marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></svg></span>
+      <figure class="album-polaroid" style="--giro:2.5deg">
+        <span class="album-fita" aria-hidden="true"></span>
+        <img src="img/04-prazer-canela.jpg" alt="Canela bebê de fralda, sentada no tapete, de braços abertos" loading="lazy" width="900" height="1125">
+        <figcaption>nome escolhido por vocês ♡</figcaption>
+      </figure>
+      <div class="album-texto">
+        <p class="album-data">minha primeira semana</p>
+        <h3>Prazer, eu sou a Canela!</h3>
+        <p>Antes, me chamavam de muitas coisas. Agora eu tenho nome, e ele foi escolhido com carinho por vocês. Canela tem cheiro de casa, de bolo no forno, de colo. Combina comigo, não acha?</p>
+      </div>
+    </li>
+
+    <!-- FIM DAS MEMÓRIAS: cole as novas memórias acima desta linha -->
+  </ol>
+
+  <div class="album-vazia album-anima">
+    <div class="album-vazia-moldura" aria-hidden="true">
+      <div class="album-vazia-foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+      <span>em breve…</span>
+    </div>
+    <p>Ainda tenho tanto para viver… As próximas páginas estão esperando pelas minhas descobertas.</p>
+  </div>
+
+  <p class="album-assinatura album-anima">Toda sexta tem um cheirinho de Canela por aqui. ♡</p>
+</section>
+<!-- ============ FIM DA SEÇÃO: O PEQUENO GRANDE ÁLBUM DA CANELA ============ -->
+
+<script>
+/* Aparecimento suave das memórias ao rolar a página (seção do álbum da Canela) */
+(function(){
+  var itens=document.querySelectorAll('.album .album-anima');
+  if(!('IntersectionObserver' in window)){itens.forEach(function(el){el.classList.add('album-visivel')});return;}
+  var obs=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('album-visivel'); obs.unobserve(e.target); } });
+  },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  itens.forEach(function(el){obs.observe(el)});
+})();
+</script>
+</body>
+</html>
