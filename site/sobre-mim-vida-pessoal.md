@@ -8,7 +8,7 @@ Sou filha da Katia e do Eduardo, duas pessoas muito especiais e sempre presentes
 
 Nasci em Nova Iguaçu e, aos 18 anos, me mudei para Petrópolis para fazer faculdade. Foi lá que conheci o Felipe, meu marido. Namoramos por seis anos até nos casarmos, em 2024. Ele também é médico, e a gente divide a vida, e a rotina corrida, muito bem. Somos felizes e, por enquanto, temos dois cachorrinhos. Ainda sonho em ter dois filhos.
 
-Hoje moramos no Rio de Janeiro, pela proximidade dos nossos trabalhos. Sempre que dá, a gente pega a estrada (ou o avião) para conhecer o Brasil, principalmente o Nordeste. Sou apaixonada por praia.
+Hoje moramos no Rio de Janeiro, pela proximidade dos nossos trabalhos. Adoramos viajar pelo Brasil, principalmente pelo Nordeste. Sou apaixonada por praia.
 
 Fui gordinha até os 27 anos e, com o tempo, aprendi a me olhar com mais carinho. Hoje lido muito melhor com o meu corpo.
 
