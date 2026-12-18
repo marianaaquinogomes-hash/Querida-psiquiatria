@@ -6,8 +6,10 @@ def linha(n,t):
 Q={}
 Q[1]=pg('rosa',f"""{bleed('cn-ceia.png','50% 100%')}
 {fade(0,500,'rgba(226,160,160,.45)')}
-{ads('bebê não é<br>amigo secreto',0,135,1080,106)}
-<div class="a C" style="left:0;top:355px;width:1080px;text-align:center;font-size:52px;color:{VINHO};-webkit-text-stroke:.9px {VINHO};z-index:9">pra ficar passando de mão em mão.</div>""",'top')
+{fade(1190,160,'rgba(240,235,231,.9)',True)}
+<div class="a P" style="left:0;top:95px;width:1080px;text-align:center;font-size:40px;color:{VINHO};z-index:9">recado para a família antes da ceia 🎄</div>
+{ads('bebê não é<br>amigo secreto',0,160,1080,106)}
+<div class="a C" style="left:0;top:380px;width:1080px;text-align:center;font-size:52px;color:{VINHO};-webkit-text-stroke:.9px {VINHO};z-index:9">pra ficar passando de mão em mão.</div>""")
 Q[2]=pg('creme',f"""<div class="a P" style="left:0;top:150px;width:1080px;text-align:center;font-size:40px;z-index:9">Previsão para a noite da Canela</div>
 <div class="a Rb" style="left:0;top:205px;width:1080px;text-align:center;font-size:96px;z-index:8">em{cwm('números',120)}</div>
 {tag('spoiler 🔮',850,110,PESSEGO,VINHO,30,8)}
