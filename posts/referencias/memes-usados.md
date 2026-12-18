@@ -219,3 +219,9 @@ Sem memes de terceiros. `stories/2026-12-mensagem-fim-de-ano`: canela-escola-moc
 
 ## IA no dever de casa (dez/2026)
 Sem fotos do acervo: capa é ilustração (celular + caderno). Nenhum meme usado.
+
+## Férias da medicação (dez/2026)
+| Foto | Onde |
+|---|---|
+| n054 — crianças na caixa d'água (Drive 1XPWN85-Evdpu8Uxg_H_e2J18SHt1fS5w) | capa |
+| n087 — pernas com adesivos (Drive 1acj6oJLdVCWdEikZIzE39QCur_i_Q7wR) | slide 6 |
