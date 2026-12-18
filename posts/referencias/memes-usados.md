@@ -225,3 +225,11 @@ Sem fotos do acervo: capa é ilustração (celular + caderno). Nenhum meme usado
 |---|---|
 | n054 — crianças na caixa d'água (Drive 1XPWN85-Evdpu8Uxg_H_e2J18SHt1fS5w) | capa |
 | n087 — pernas com adesivos (Drive 1acj6oJLdVCWdEikZIzE39QCur_i_Q7wR) | slide 6 |
+
+## Choro do fim de tarde (dez/2026) — imagens da Canela enviadas pela Dra.
+| Imagem | Onde |
+|---|---|
+| Canela chorando no colo da mãe (pôr do sol) | capa |
+| mãe exausta sentada no chão com a Canela, xícara de chá | slide 5 |
+| Canela dormindo sozinha no berço | slide 7 |
+| Não usada: mãe debruçada no berço olhando a Canela dormir | — |
