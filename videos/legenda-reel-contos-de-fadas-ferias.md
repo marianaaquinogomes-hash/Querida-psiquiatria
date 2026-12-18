@@ -5,3 +5,8 @@ Uma rotina leve ajuda todo mundo. Não precisa ser um cronograma de escola: hor�
 Manda esse vídeo para quem está dividindo as férias com você.
 
 #FériasEscolares #RotinaInfantil #OrientaçãoParental
+
+
+Música: "Fluffing a Duck" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
