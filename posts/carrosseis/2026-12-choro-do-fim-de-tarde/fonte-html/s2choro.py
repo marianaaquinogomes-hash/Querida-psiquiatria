@@ -37,7 +37,7 @@ Q[4]=pg('salvia',f'''<div class="a P" style="left:90px;top:160px;font-size:40px;
 <div class="a" style="left:720px;top:430px;background:{CREME};padding:12px 12px 0;transform:rotate(5deg);box-shadow:0 18px 34px rgba(40,15,22,.22);z-index:9"><div style="width:270px;height:270px;overflow:hidden"><img src="{I}cc-dorme.png" style="width:100%;height:100%;object-fit:cover;object-position:42% 66%"></div><div class="C" style="height:62px;text-align:center;font-size:34px;line-height:62px;color:{AMEIXA}">e depois, passa</div></div>
 <div class="a C" style="left:940px;top:370px;font-size:56px;color:{ROSE};transform:rotate(8deg);z-index:10">zZz</div>
 {T('É mais comum <b>no fim da tarde e à noite</b>. E muitas vezes não existe um “problema” para resolver.',90,790,900,36)}
-<div class="a C" style="left:60px;top:1000px;width:960px;text-align:center;font-size:62px;line-height:1.1;color:{AMEIXA};-webkit-text-stroke:.8px {AMEIXA};z-index:9">é o jeito dela dizer:<br>o mundo está grande demais.</div>''')
+<div class="a C" style="left:40px;top:925px;width:1000px;text-align:center;font-size:56px;line-height:1.1;color:{AMEIXA};-webkit-text-stroke:.8px {AMEIXA};z-index:9">é o jeito dela dizer:<br>“o mundo está grande demais<br>e eu ainda não estou<br>entendendo nada.”</div>''')
 Q[5]=pg('rosa',f'''{bleed('cc-exausta.png','50% 100%')}
 {fade(1170,180,'rgba(240,235,231,.92)',True)}
 {fade(0,560,'rgba(226,160,160,.6)')}
