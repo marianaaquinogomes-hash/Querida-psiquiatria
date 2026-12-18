@@ -51,11 +51,10 @@ Q[6]=pg('creme',f'''<div class="a Rb" style="left:0;top:170px;width:1080px;text-
 <div style="background:#fff;border-radius:28px;padding:22px 26px"><b>Revezem.</b> Quem está no limite sai um pouco.</div></div>
 {box('Se sentir que está perdendo a paciência, coloque o bebê <b>deitado de barriga para cima no berço</b> e se afaste alguns minutos para respirar.<br><b style="color:'+PESSEGO+';font-size:40px;display:block;margin-top:12px">Nunca sacuda um bebê.</b>',90,720,900,AMEIXA,CREME,32,34,'30px 44px')}
 {T('🩺 Choro diferente do habitual, com febre, vômitos ou recusa para mamar: <b>procure o pediatra.</b>',90,1110,900,30,None,'center')}''')
-Q[7]=pg('rosa',f'''{bleed('cc-dorme.png','50% 60%')}
-{fade(0,420,'rgba(226,160,160,.55)')}
-<div class="a Rb" style="left:70px;top:120px;width:760px;font-size:68px;line-height:1.06;color:{VINHO};z-index:9">E na sua casa, o fim de tarde também era assim?</div>
-<div class="a C" style="left:80px;top:370px;font-size:64px;color:{VINHO};-webkit-text-stroke:.9px {VINHO};transform:rotate(-3deg);z-index:9">conta nos comentários</div>
-<div class="a" style="left:0;top:1040px;width:1080px;height:310px;background:{CREME};border-radius:60px 60px 0 0;z-index:10"></div>
-<div class="a P" style="left:0;top:1000px;width:1080px;display:flex;justify-content:center;z-index:12"><span style="background:{AMEIXA};color:{CREME};font-size:32px;padding:20px 44px;border-radius:999px;box-shadow:0 12px 24px rgba(40,15,22,.2)">📌 salva e envia para quem está nessa fase 💕</span></div>
-<div class="a" style="left:0;top:1105px;width:1080px;display:flex;justify-content:center;align-items:center;gap:24px;z-index:12"><img src="file://{S}simbolo.png" style="height:64px"><div class="P" style="font-size:24px;line-height:1.4;color:{VINHO}"><b>Dra. Mariana Aquino</b><br>Médica pediatra · Pós-graduada em Psiquiatria Infantil<br>CRM 52-1253247 · RQE 59.816</div></div>''')
+Q[7]=pg('rosa2',f'''<div class="a Rb" style="left:0;top:120px;width:1080px;text-align:center;font-size:66px;line-height:1.06;color:{VINHO};z-index:9">E na sua casa, o fim de tarde<br>também era assim?</div>
+<div class="a C" style="left:0;top:285px;width:1080px;text-align:center;font-size:64px;color:{AMEIXA};-webkit-text-stroke:.9px {AMEIXA};transform:rotate(-2deg);z-index:9">conta nos comentários</div>
+<div class="a" style="left:110px;top:400px;width:860px;height:640px;border-radius:60px;overflow:hidden;border:12px solid #fff;box-shadow:0 24px 44px rgba(40,15,22,.2);transform:rotate(-1.5deg);z-index:6"><img src="{I}cc-berco.png" style="width:100%;height:100%;object-fit:cover;object-position:50% 62%"></div>
+<div class="a C" style="left:770px;top:1000px;font-size:58px;color:{ROSE};z-index:9">✦</div><div class="a C" style="left:80px;top:380px;font-size:46px;color:{AMEIXA};z-index:9">✦</div>
+<div class="a P" style="left:0;top:1075px;width:1080px;display:flex;justify-content:center;z-index:12"><span style="background:{AMEIXA};color:{CREME};font-size:32px;padding:18px 44px;border-radius:999px;box-shadow:0 12px 24px rgba(40,15,22,.2)">📌 salva e envia para quem está nessa fase 💕</span></div>
+<div class="a" style="left:0;top:1170px;width:1080px;display:flex;justify-content:center;align-items:center;gap:24px;z-index:12"><img src="file://{S}simbolo.png" style="height:58px"><div class="P" style="font-size:22px;line-height:1.35;color:{VINHO}"><b>Dra. Mariana Aquino</b><br>Médica pediatra · Pós-graduada em Psiquiatria Infantil<br>CRM 52-1253247 · RQE 59.816</div></div>''',None)
 POST={'choro-fim-de-tarde':Q}

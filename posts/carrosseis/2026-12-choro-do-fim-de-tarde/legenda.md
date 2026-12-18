@@ -1,5 +1,5 @@
 # Carrossel: o choro do fim de tarde (dez/2026)
-Texto dos slides enviado pela Dra. Imagens da Canela enviadas pela Dra. (choro no colo: capa; mãe exausta sentada: slide 5; Canela dormindo: slide 7). A imagem da mãe debruçada no berço ficou de reserva.
+Texto dos slides enviado pela Dra. Imagens da Canela enviadas pela Dra. (choro no colo: capa; mãe exausta sentada: slide 5; mãe debruçada no berço olhando a Canela dormir: slide 7). A Canela dormindo sozinha no berço saiu (parecia velório).
 
 ## [REVISAR] afirmações médicas
 - Slide 4: o choro aumenta nas primeiras semanas, tem pico por volta de 6 a 8 semanas, é mais comum no fim da tarde e à noite e depois diminui.

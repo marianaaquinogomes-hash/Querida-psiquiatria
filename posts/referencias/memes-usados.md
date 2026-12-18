@@ -231,5 +231,5 @@ Sem fotos do acervo: capa é ilustração (celular + caderno). Nenhum meme usado
 |---|---|
 | Canela chorando no colo da mãe (pôr do sol) | capa |
 | mãe exausta sentada no chão com a Canela, xícara de chá | slide 5 |
-| Canela dormindo sozinha no berço | slide 7 |
-| Não usada: mãe debruçada no berço olhando a Canela dormir | — |
+| mãe debruçada no berço olhando a Canela dormir | slide 7 |
+| Não usada: Canela dormindo sozinha no berço (a Dra. achou com cara de velório; evitar enquadramento fechado com ela deitada e coberta) | — |
