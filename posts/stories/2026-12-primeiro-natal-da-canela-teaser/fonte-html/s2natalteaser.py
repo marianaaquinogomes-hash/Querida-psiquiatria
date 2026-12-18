@@ -7,7 +7,7 @@ body=f'''<div class="a P" style="left:0;top:170px;width:1080px;text-align:center
 <div class="a" style="left:250px;top:800px;background:{CREME};padding:16px 16px 0;transform:rotate(-4deg);box-shadow:0 26px 50px rgba(0,0,0,.4);z-index:8"><div style="width:540px;height:540px;overflow:hidden;position:relative"><div style="width:100%;height:100%;background:url({I}cn-ceia.png) no-repeat;background-size:1400px auto;background-position:-690px -1010px"></div></div><div class="C" style="height:96px;text-align:center;font-size:52px;line-height:96px;color:{AMEIXA}">essa carinha diz tudo…</div></div>
 {star(160,830,50,PESSEGO)}{star(880,1360,42,ROSE)}
 {pillrow(['14 colos?','23 beijinhos?','0 cochilos?'],1500,36,AMEIXA,CREME,True,90,900)}
-{hand('o que vai acontecer nessa ceia?<br>amanhã eu conto 💗',0,1615,60,PESSEGO,-2,1080,'center')}'''
+{hand('o que vai acontecer nessa ceia?<br>hoje, mais tarde, eu conto 💗',0,1610,56,PESSEGO,-2,1080,'center')}'''
 h=pg('vinho',body,None).replace('id="post" style="','id="post" style="height:1920px;',1)
 open(S+'nteaser.html','w').write(h)
 subprocess.run(['node',S+'shotstory.js',S+'nteaser.html',S+'nteaser.png'],check=True)

@@ -1,4 +1,4 @@
-# Carrossel: o primeiro Natal da Canela (para postar em 19/12/2026)
+# Carrossel: o primeiro Natal da Canela (para postar em 18/12/2026, sexta)
 Texto enviado pela Dra., ajustado para o futuro (o Natal ainda vai acontecer).
 Imagens da Canela enviadas pela Dra.: ceia com gorrinho vermelho (capa) e pais protegendo a Canela (slide 5; recorte do rostinho dela dormindo no slide 7).
 
