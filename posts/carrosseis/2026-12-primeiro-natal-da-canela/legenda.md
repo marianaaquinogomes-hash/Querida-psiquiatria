@@ -3,7 +3,7 @@ Versão anterior, mais suave, em `versao-1-suave/`.
 Imagens da Canela enviadas pela Dra.: ceia com gorrinho vermelho (capa) e pais protegendo a Canela (slide 5; recorte do rostinho dela dormindo no slide 7).
 
 ## Roteiro (tom provocativo, tempo futuro)
-1. "recado para a família antes da ceia 🎄" / **bebê não é amigo secreto** / *pra ficar passando de mão em mão.*
+1. **bebê não é amigo secreto** / *pra ficar passando de mão em mão.*
 2. "Previsão para a noite da Canela em números" (etiqueta "spoiler 🔮"): 14 colos, 23 beijinhos, 1 tio com perfume forte, 8 flashes, 0 cochilos. "E, no fim da noite, alguém ainda vai dizer: *“nossa, que bebê chorão!”*"
 3. "Imagina passar horas numa festa barulhenta, sem poder ir embora, sendo passado de colo em colo por gente que você nunca viu." **Cansou só de imaginar?** Agora imagina isso com *três semanas de vida.*
 4. **Não é manha. Não é “mal-acostumada”.** Sinais de superestimulação. *é o corpinho dela dizendo: “chega por hoje”.*

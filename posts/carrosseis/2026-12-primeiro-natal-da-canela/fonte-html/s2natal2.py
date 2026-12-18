@@ -5,10 +5,9 @@ def linha(n,t):
     return f'<div style="display:flex;align-items:baseline;gap:22px;padding:15px 0;border-bottom:3px dotted #D9C3BE"><span class="Rb" style="flex:none;width:130px;text-align:right;font-size:72px;color:{AMEIXA};-webkit-text-stroke:2px {AMEIXA}">{n}</span><span class="P" style="font-size:36px">{t}</span></div>'
 Q={}
 Q[1]=pg('rosa',f"""{bleed('cn-ceia.png','50% 100%')}
-{fade(0,540,'rgba(226,160,160,.6)')}
-<div class="a P" style="left:0;top:100px;width:1080px;text-align:center;font-size:40px;color:{VINHO};z-index:9">recado para a família antes da ceia 🎄</div>
-{ads('bebê não é<br>amigo secreto',0,160,1080,100)}
-<div class="a C" style="left:0;top:368px;width:1080px;text-align:center;font-size:54px;color:{VINHO};-webkit-text-stroke:.9px {VINHO};z-index:9">pra ficar passando de mão em mão.</div>""",'top')
+{fade(0,500,'rgba(226,160,160,.45)')}
+{ads('bebê não é<br>amigo secreto',0,135,1080,106)}
+<div class="a C" style="left:0;top:355px;width:1080px;text-align:center;font-size:52px;color:{VINHO};-webkit-text-stroke:.9px {VINHO};z-index:9">pra ficar passando de mão em mão.</div>""",'top')
 Q[2]=pg('creme',f"""<div class="a P" style="left:0;top:150px;width:1080px;text-align:center;font-size:40px;z-index:9">Previsão para a noite da Canela</div>
 <div class="a Rb" style="left:0;top:205px;width:1080px;text-align:center;font-size:96px;z-index:8">em{cwm('números',120)}</div>
 {tag('spoiler 🔮',850,110,PESSEGO,VINHO,30,8)}
