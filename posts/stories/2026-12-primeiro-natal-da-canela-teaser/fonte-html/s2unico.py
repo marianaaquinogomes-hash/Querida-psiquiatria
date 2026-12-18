@@ -6,7 +6,8 @@ b=f'''<div class="a P" style="left:0;top:170px;width:1080px;text-align:center;fo
 {etq('e hoje tem Canela em dobro 🎄',410)}
 {pol('cn-ceia.png',60,560,420,520,'52% 72%','o primeiro Natal',-5)}
 {pol('cc-choro.png',580,640,420,520,'48% 70%','o choro da tarde',5)}
-{hand('a ceia com<br>recém-nascido<br><span style="font-size:42px">manda pra família toda 👀</span>',30,1250,54,VINHO,-3,520,'center')}
+{hand('a ceia com<br>recém-nascido',30,1250,54,VINHO,-3,520,'center')}
+<div class="a P" style="left:50px;top:1390px;width:480px;box-sizing:border-box;background:{CREME};color:{VINHO};font-size:32px;font-weight:700;line-height:1.25;text-align:center;padding:14px 20px 16px;border-radius:10px;transform:rotate(-3deg);box-shadow:6px 6px 0 {AMEIXA};z-index:10">esse é para mandar<br>para a família toda 👀</div>
 {arrow('M280 1240 C 270 1200, 260 1180, 250 1170','M232 1196 L 250 1166 L 270 1194',VINHO,5)}
 {hand('por que piora no<br>fim da tarde<br>e à noite? 🌙',540,1330,54,VINHO,3,520,'center')}
 {arrow('M800 1320 C 805 1290, 805 1280, 800 1260','M782 1286 L 800 1256 L 820 1284',VINHO,5)}
