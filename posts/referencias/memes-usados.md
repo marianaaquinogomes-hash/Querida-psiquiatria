@@ -233,3 +233,9 @@ Sem fotos do acervo: capa é ilustração (celular + caderno). Nenhum meme usado
 | mãe exausta sentada no chão com a Canela, xícara de chá | slide 5 |
 | mãe debruçada no berço olhando a Canela dormir | slide 7 |
 | Canela dormindo sozinha no berço (polaroid pequena, "e depois, passa") | slide 4 — em tela cheia no fechamento a Dra. achou com cara de velório; evitar |
+
+## Primeiro Natal da Canela (dez/2026) — imagens enviadas pela Dra.
+| Imagem | Onde |
+|---|---|
+| Canela de gorrinho vermelho e carinha assustada no colo, ceia ao fundo | capa |
+| pais protegendo a Canela (pai com a mão levantada) | slide 5 e recorte redondo do rostinho no slide 7 |
