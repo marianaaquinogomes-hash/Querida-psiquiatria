@@ -2,7 +2,7 @@
 Texto dos slides enviado pela Dra. Imagens da Canela enviadas pela Dra. (choro no colo: capa; mãe exausta sentada: slide 5; mãe debruçada no berço olhando a Canela dormir: slide 7). Canela dormindo sozinha: polaroid pequena no slide 4 ("e depois, passa").
 
 ## [REVISAR] afirmações médicas
-- Slide 4: o choro aumenta nas primeiras semanas, tem pico por volta de 6 a 8 semanas, é mais comum no fim da tarde e à noite e depois diminui.
+- Slide 4: curva fisiológica do choro (aumenta nas primeiras semanas, pico por volta de 6 a 8 semanas, depois diminui; gráfico ilustrativo, sem valores reais); mais comum no fim da tarde e à noite; na maioria das vezes não é doença, e sim imaturidade neurológica e dificuldade de autorregulação (sistema nervoso amadurecendo, sobrecarga ao longo do dia, choro como descarga e comunicação).
 - Slide 6: medidas de acalmar; colocar o bebê de barriga para cima no berço e se afastar; nunca sacudir; sinais de alerta (choro diferente, febre, vômitos, recusa para mamar).
 
 ## Legenda
