@@ -28,5 +28,6 @@ Qual foi o tijolinho de hoje aí na sua casa? Me conta nos comentários 🧱💗
 
 ---
 
-## [REVISAR] antes de postar
-- Slide 3: "mais de um milhão de novas conexões por segundo". O número costuma ser atribuído ao Center on the Developing Child (Harvard). Confirmar a fonte e a redação atual antes de publicar.
+## Fonte verificada
+- Slide 3: "mais de um milhão de novas conexões por segundo" confere com o Center on the Developing Child (Harvard University), página "Brain Architecture", seção Fast Facts: "More than 1 million new neural connections are formed every second in the first few years of life." https://developingchild.harvard.edu/key-concept/brain-architecture/ (consultada em 23/12/2026)
+- Observação: alguns materiais mais antigos citam "700 a 1.000 conexões por segundo". A página atual do Centro usa "mais de 1 milhão".
