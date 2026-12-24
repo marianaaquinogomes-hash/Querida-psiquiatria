@@ -5,7 +5,8 @@ Padrão: 17h30, exceto onde indicado. Agência fica com terça e quinta; os carr
 
 | Data | Dia | Horário | Post | Origem |
 |---|---|---|---|---|
-| 24/12 | Qui | até 15h (hoje) | A família fala, a criança escuta | próprio |
+| 24/12 | Qui | até 15h | A família fala, a criança escuta | próprio |
+| 24/12 | Qui | postado | Tijolo por tijolo | próprio |
 | 24/12 | Qui | 17h30 a 18h | Reels "Mensagem de Natal para as famílias" (capa: Feliz Natal! Nos vemos em 2027) | agência |
 | 25/12 | Sex | 17h30 a 20h | O que ela vai lembrar deste Natal (substitui o estático da agência) | próprio |
 | 28/12 | Seg | 17h30 | O que este ano ensinou | próprio |
@@ -17,7 +18,7 @@ Padrão: 17h30, exceto onde indicado. Agência fica com terça e quinta; os carr
 | 11/01 | Seg | 17h30 | Férias precisam de algum chão | próprio |
 | 12/01 | Ter | 17h30 | Comparações entre irmãos | agência |
 | 14/01 | Qui | 17h30 | Sono e humor nas férias | agência |
-| 18/01 | Seg | 17h30 | Tijolo por tijolo (+ stories de nutrição no mesmo dia) | próprio |
+| 18/01 | Seg | 17h30 | livre | |
 | 21/01 | Qui | 17h30 | Dormir mal não fica só na noite | próprio |
 | 26/01 | Ter | 17h30 | A volta às aulas começa antes do primeiro dia | próprio |
 
