@@ -4,9 +4,9 @@ Ordem: 1 capa · 2 o cérebro ainda está cansado · 3 durante o dia aparecem ·
 
 ## Legenda
 
-Sete da manhã. A mochila está pronta, o café na mesa, e a criança já chorou porque a meia "está esquisita". Às dez, a professora manda recado: não parou quieta na roda. À tarde, qualquer "não" vira tempestade.
+Dez da manhã. A criança já chorou porque a meia "está esquisita", brigou com o irmão por causa do copo e largou o desenho no meio porque "não está dando certo". À tarde, qualquer "não" vira tempestade.
 
-É fácil olhar para esse dia e enxergar só o comportamento. Mas, muitas vezes, a história começou bem antes, na noite anterior. E em muitas outras noites parecidas.
+É fácil olhar para esse dia e enxergar só o comportamento. Mas, muitas vezes, a história começou bem antes: na noite anterior, e em muitas outras noites parecidas.
 
 Antes de tirar conclusões, vale observar por uma ou duas semanas: a que horas ele dorme, quantas vezes acorda, como amanhece. Anotar ajuda. E levar essas anotações para a conversa com o pediatra ajuda ainda mais.
 
