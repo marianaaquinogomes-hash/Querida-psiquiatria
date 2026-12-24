@@ -1,6 +1,6 @@
 # Calendário de postagens: 24/12/2026 a 31/01/2027
 
-Junta os posts da agência (Tiz: planejamento de 25/12 e de janeiro) com os carrosséis prontos no repositório.
+Junta os posts da agência (Tiz: planejamento de dezembro, com o post 8 movido para 25/12, e de janeiro) com os carrosséis prontos no repositório.
 Padrão: 17h30, exceto onde indicado. Agência fica com terça e quinta; os carrosséis próprios ocupam a segunda (ritmo seg/ter/qui).
 
 | Data | Dia | Horário | Post | Origem |
@@ -8,8 +8,9 @@ Padrão: 17h30, exceto onde indicado. Agência fica com terça e quinta; os carr
 | 24/12 | Qui | até 15h (hoje) | A família fala, a criança escuta | próprio |
 | 25/12 | Sex | 10h a 12h | Mensagem de Natal (estático, post 8) | agência |
 | 26/12 | Sáb | 17h30 | O que ela vai lembrar deste Natal (legenda pós-Natal) | próprio |
-| 29/12 | Ter | 17h30 | O que este ano ensinou | próprio |
-| 31/12 e 01/01 | | | sem post no feed | |
+| 28/12 | Seg | 17h30 | O que este ano ensinou | próprio |
+| 29/12 | Ter | 17h30 | Nem todo tédio precisa ser resolvido ("Mãe, não tenho nada pra fazer") | agência |
+| 31/12 | Qui | 12h a 15h | Ano-Novo: "Que, em 2027, nossas crianças tenham mais espaço para serem crianças" (estático) | agência |
 | 04/01 | Seg | 17h30 | Menos pressa, mais presença | próprio |
 | 05/01 | Ter | 17h30 | Telas e a irritação na hora de desligar | agência |
 | 07/01 | Qui | 17h30 | A criança que só explode em casa | agência |
