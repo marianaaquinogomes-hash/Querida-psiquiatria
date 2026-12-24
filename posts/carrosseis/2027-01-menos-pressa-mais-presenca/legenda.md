@@ -10,6 +10,6 @@ Não é falta de força de vontade. Quase nenhuma família muda tudo de uma vez.
 
 O que costuma funcionar é escolher pouco e repetir. Um gesto pequeno, todo dia, que a criança possa reconhecer como de vocês. E, nos dias em que nada sai como o planejado, voltar no dia seguinte sem precisar recomeçar do zero.
 
-Se quiser, escolha uma única meta da lista e me conta nos comentários qual vai ser a de vocês 💗
+Qual pequeno gesto você quer levar para 2027 junto com seu filho? Me conta nos comentários 💗
 
 #AnoNovoEmFamília #ParentalidadeReal #SaúdeEmocionalInfantil
