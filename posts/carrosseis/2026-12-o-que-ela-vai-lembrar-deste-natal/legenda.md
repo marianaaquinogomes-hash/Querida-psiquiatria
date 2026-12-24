@@ -2,15 +2,15 @@
 
 Ordem: 1 capa · 2 ceia perfeita · 3 mágico · 4 o clima · 5 sobrecarregadas · 6 pequenos espaços · 7 ausências · 8 final
 
-## Legenda
+## Legenda (versão para postar depois do Natal, 26/12)
 
-Dez da noite do dia 24. O assado atrasou, alguém procura o carregador pela terceira vez, a mesa ainda não está posta e a criança corre pela sala com o laço do presente na cabeça.
+A ceia passou. Sobrou louça na pia, papel de presente embaixo do sofá e uma criança que, no meio da noite, quis mais colo do que brinquedo.
 
-No meio de tanta coisa para dar certo, é fácil esquecer que ela não está avaliando a decoração nem o cardápio. Ela está sentindo a casa: o tom de voz, a pressa, o abraço que veio ou não veio.
+Talvez o assado tenha atrasado, a foto não tenha saído com todo mundo sorrindo e alguém tenha chorado antes da meia-noite. Tudo bem. A criança não estava avaliando a decoração nem o cardápio. Ela estava sentindo a casa: o tom de voz, a pressa, o abraço que veio ou não veio.
 
-Às vezes, menos perfeição significa mais Natal. Um canto calmo, limites respeitados e espaço para a saudade de quem não está.
+E ainda tem o Ano-Novo pela frente. Dá tempo de guardar um canto calmo, respeitar os limites dela e abrir espaço para a saudade de quem não está.
 
-Que a sua noite tenha mais presença do que pressa. 🎄
+O que você acha que ela vai lembrar deste Natal? 🎄
 
 Para apoio emocional, o CVV atende pelo 188. Em caso de emergência, ligue 192 (SAMU).
 
