@@ -2,7 +2,7 @@
 
 Ordem: 1 capa · 2 ceia perfeita · 3 mágico · 4 o clima · 5 sobrecarregadas · 6 pequenos espaços · 7 ausências · 8 final
 
-## Legenda (versão para postar depois do Natal, 26/12)
+## Legenda (versão para a noite de Natal, 25/12)
 
 A ceia passou. Sobrou louça na pia, papel de presente embaixo do sofá e uma criança que, no meio da noite, quis mais colo do que brinquedo.
 

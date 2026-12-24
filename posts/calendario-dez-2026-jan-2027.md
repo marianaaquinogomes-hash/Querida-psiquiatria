@@ -7,8 +7,7 @@ Padrão: 17h30, exceto onde indicado. Agência fica com terça e quinta; os carr
 |---|---|---|---|---|
 | 24/12 | Qui | até 15h (hoje) | A família fala, a criança escuta | próprio |
 | 24/12 | Qui | 17h30 a 18h | Reels "Feliz Natal! Nos vemos em 2027" | agência |
-| 25/12 | Sex | 10h a 12h | Mensagem de Natal (estático, post 8) | agência |
-| 26/12 | Sáb | 17h30 | O que ela vai lembrar deste Natal (legenda pós-Natal) | próprio |
+| 25/12 | Sex | 17h30 a 20h | O que ela vai lembrar deste Natal (substitui o estático da agência) | próprio |
 | 28/12 | Seg | 17h30 | O que este ano ensinou | próprio |
 | 29/12 | Ter | 17h30 | Nem todo tédio precisa ser resolvido ("Mãe, não tenho nada pra fazer") | agência |
 | 31/12 | Qui | 12h a 15h | Ano-Novo: "Que, em 2027, nossas crianças tenham mais espaço para serem crianças" (estático) | agência |
