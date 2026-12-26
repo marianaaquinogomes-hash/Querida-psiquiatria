@@ -260,3 +260,4 @@ Sem fotos do acervo: capa é ilustração (celular + caderno). Nenhum meme usado
 | colo-pai-choro.png | slide 4 |
 | colo-pais-sofa.png | slide 5 |
 | colo-pai-adulto-no-colo-da-avo.png | slide 6 |
+| abraco.png (em arco) + foto-9 recortada da Dra. | slide 7 (fechamento) |

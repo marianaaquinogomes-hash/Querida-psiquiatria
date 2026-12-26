@@ -38,3 +38,16 @@ pg(5,f'''<div class="a bub" style="left:80px;top:95px;width:400px;font-size:36px
 pg(6,f'''<div class="a stk" style="left:40px;right:40px;top:110px;text-align:center;font-size:76px;line-height:1.05">Ninguém chega aos 30 anos pedindo colo para dormir.</div>
 <div class="a C" style="left:0;right:0;top:350px;text-align:center;font-size:66px;color:{AMEIXA}">Ou chega? 😅</div>
 <div class="a" style="left:0;right:0;top:450px;text-align:center"><span class="pill" style="background:{AMEIXA};color:#fff;font-size:30px;font-weight:700;box-shadow:0 10px 22px rgba(66,30,40,.2)">💬 marca quem não larga o bebê</span></div>''')
+# 7 fechamento
+pg(7,f'''<div class="a" style="left:70px;right:70px;top:80px;height:300px;background:{CREME};border-radius:40px;transform:rotate(-1.5deg);box-shadow:0 16px 34px rgba(66,30,40,.16)"></div>
+<div class="a" style="left:420px;top:62px;width:240px;height:44px;background:{SALV};opacity:.9;transform:rotate(3deg)"></div>
+<div class="a R" style="left:0;right:0;top:125px;text-align:center;font-size:124px;line-height:1;color:{VINHO}">Colo é cuidado</div>
+<div class="a C" style="left:40px;right:40px;top:266px;text-align:center;font-size:52px;line-height:1;color:{AMEIXA};white-space:nowrap">e quem cuida também precisa de colo</div>
+<img class="a" src="sw1.png" style="left:900px;top:330px;width:170px">
+<img class="a" src="sw2.png" style="left:30px;top:800px;width:110px">
+<div class="a" style="left:120px;top:440px;width:340px;height:440px;transform:rotate(-3deg)">
+ <div style="position:absolute;left:18px;top:18px;width:340px;height:440px;border-radius:170px 170px 26px 26px;background:{VINHO}"></div>
+ <div style="position:absolute;inset:0;border-radius:170px 170px 26px 26px;border:12px solid #fff;overflow:hidden;background:url(abraco.png) center 30%/cover;box-sizing:border-box"></div></div>
+<img class="a" src="dra.png" style="right:0;bottom:0;width:560px">
+<div class="a" style="left:60px;top:930px;width:470px;background:{AMEIXA};color:#fff;font-size:34px;line-height:1.3;padding:26px 34px;border-radius:30px;box-sizing:border-box;box-shadow:0 12px 26px rgba(66,30,40,.2)">Qual palpite sobre colo você mais ouviu?</div>
+<div class="a" style="left:70px;top:1165px;display:flex;align-items:center;gap:22px"><img src="simbolo-logo.png" style="height:66px;opacity:.85"><div style="font-size:25px;line-height:1.35"><b>Dra. Mariana Aquino</b><br>Psiquiatria Infantil<br>CRM 52-1253247</div></div>''',bg='#F9C5CF',foot=False)
