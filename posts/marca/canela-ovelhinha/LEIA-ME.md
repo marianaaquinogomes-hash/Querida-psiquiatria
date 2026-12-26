@@ -27,3 +27,9 @@ Registre em `posts/referencias/memes-usados.md` onde cada foto for usada, para v
 | palpite-louca.png | Mãe cansada com a Canela no colo, louça e roupa acumuladas |
 | palpite-marmita.png | Avó chegando na porta com marmita |
 | canela-arco.png | Canela bebê com paninho, recortada em arco (fundo transparente) |
+| colo-avo-apontando-berco.png | Avó apontando o berço; mãe com a Canela no colo |
+| colo-mae-abraco.png | Mãe abraçando a Canela de olhos fechados (close) |
+| colo-sombra-vila.png | Canela deitada no tapete, sombra de "vilã" na parede |
+| colo-pai-choro.png | Pai acalmando a Canela chorando |
+| colo-pais-sofa.png | Mãe e pai segurando a Canela juntos no sofá |
+| colo-pai-adulto-no-colo-da-avo.png | Pai adulto deitado no colo da avó; mãe com a Canela na poltrona |

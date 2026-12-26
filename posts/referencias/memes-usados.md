@@ -250,3 +250,13 @@ Sem fotos do acervo: capa é ilustração (celular + caderno). Nenhum meme usado
 | palpite-louca.png | slide 5 |
 | palpite-marmita.png | slide 6 |
 | canela-arco.png (Canela com paninho, em arco) | fechamento, slide 7 |
+
+## Vai ficar mal-acostumada (08/01/2027) — imagens enviadas pela Dra.
+| Imagem | Onde |
+|---|---|
+| colo-avo-apontando-berco.png | capa |
+| colo-mae-abraco.png | slide 2 |
+| colo-sombra-vila.png | slide 3 |
+| colo-pai-choro.png | slide 4 |
+| colo-pais-sofa.png | slide 5 |
+| colo-pai-adulto-no-colo-da-avo.png | slide 6 |

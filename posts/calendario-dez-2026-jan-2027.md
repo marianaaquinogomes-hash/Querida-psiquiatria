@@ -15,6 +15,7 @@ Padrão: 17h30, exceto onde indicado. Agência fica com terça e quinta; os carr
 | 04/01 | Seg | 17h30 | Menos pressa, mais presença | próprio |
 | 05/01 | Ter | 17h30 | Telas e a irritação na hora de desligar | agência |
 | 07/01 | Qui | 17h30 | A criança que só explode em casa | agência |
+| 08/01 | Sex | 17h30 | Vai ficar mal-acostumada (Canela) | próprio |
 | 11/01 | Seg | 17h30 | Férias precisam de algum chão | próprio |
 | 12/01 | Ter | 17h30 | Comparações entre irmãos | agência |
 | 14/01 | Qui | 17h30 | Sono e humor nas férias | agência |
