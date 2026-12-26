@@ -1,9 +1,9 @@
 # Carrossel: 28 dias de vida e a Canela já ouviu tudo isso (7 slides)
 
 ## Sequência
-1. Capa: "28 dias de vida" / e a Canela já ouviu tudo isso 🐑
+1. Capa: "28 dias de vida" / e a Canela já ouviu tudo isso 🐑 (balões: É a cara do pai! · Tá magrinha, hein? · Só um beijinho! · Dorme quando ela dormir! · Colo demais vicia!)
 2. "É a cara do pai. Da mãe não tem nada!" / A mãe, que carregou por nove meses: 🙂
-3. "Tá magrinha. Será que esse leite sustenta?" / Quem responde isso é a balança da consulta, não o olhar da visita.
+3. (foto da avó preocupada) "Tá magrinha. Será que esse leite sustenta?" / Quem responde isso é a balança da consulta, não o olhar da visita.
 4. "Deixa eu dar um beijinho, eu nem tô gripada." / Beijo em recém-nascido pode transmitir infecções, mesmo de quem não tem sintomas.
 5. "Dorme quando o bebê dorme!" / E a louça, a roupa e o banho? Quem quer ajudar pega a louça.
 6. Para 2027: menos palpite, mais marmita. / Manda para quem vai visitar um bebê.

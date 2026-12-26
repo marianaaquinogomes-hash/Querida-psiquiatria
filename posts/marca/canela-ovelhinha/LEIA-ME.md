@@ -20,10 +20,10 @@ Nome escolhido pelos seguidores em votação (dez/2026). Ilustrações enviadas 
 
 Registre em `posts/referencias/memes-usados.md` onde cada foto for usada, para variar entre posts.
 | canela-fralda-tapete.png | Canela bebê de fralda, sentada no tapete, braços abertos |
-| palpite-visitas-sofa.png | Mãe com a Canela no colo; duas visitas conversando ao fundo |
-| palpite-cara-do-pai.png | Mãe, pai e avó no sofá, avó opinando |
-| palpite-balanca.png | Canela na balança, mãe e pediatra |
+| palpite-visitas-sofa.png | Mãe com a Canela no colo e cinco balões de fala vazios |
+| palpite-cara-do-pai.png | Mãe com a Canela e três visitas debruçadas olhando |
+| palpite-balanca.png | Avó com a mão no queixo, preocupada, olhando a Canela |
 | palpite-beijinho.png | Mãe com a mão levantada, avó querendo dar beijo |
-| palpite-louca.png | Mãe cochilando, Canela no berço, avó lavando a louça |
-| palpite-marmita.png | Avó levando marmitas para a mãe |
+| palpite-louca.png | Mãe cansada com a Canela no colo, louça e roupa acumuladas |
+| palpite-marmita.png | Avó chegando na porta com marmita |
 | canela-arco.png | Canela bebê com paninho, recortada em arco (fundo transparente) |

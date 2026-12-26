@@ -243,7 +243,7 @@ Sem fotos do acervo: capa é ilustração (celular + caderno). Nenhum meme usado
 ## 28 dias de vida: palpites das visitas (dez/2026) — imagens enviadas pela Dra.
 | Imagem | Onde |
 |---|---|
-| palpite-visitas-sofa.png (mãe com a Canela, visitas ao fundo) | capa |
+| palpite-visitas-sofa.png (balões de fala preenchidos com palpites) | capa |
 | palpite-cara-do-pai.png | slide 2 |
 | palpite-balanca.png | slide 3 |
 | palpite-beijinho.png | slide 4 |
