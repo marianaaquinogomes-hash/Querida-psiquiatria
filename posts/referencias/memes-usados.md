@@ -262,7 +262,7 @@ Sem fotos do acervo: capa é ilustração (celular + caderno). Nenhum meme usado
 | colo-pai-adulto-no-colo-da-avo.png | slide 6 |
 | colo-mae-abraco.png (recorte em arco) + foto-9 recortada da Dra. | slide 7 (fechamento) |
 
-## Janeiro Branco com a Canela (22/01/2027) — imagens enviadas pela Dra.
+## Janeiro Branco com a Canela (15/01/2027) — imagens enviadas pela Dra.
 | Imagem | Onde |
 |---|---|
 | jb-mae-chorando-visitas.png | capa |

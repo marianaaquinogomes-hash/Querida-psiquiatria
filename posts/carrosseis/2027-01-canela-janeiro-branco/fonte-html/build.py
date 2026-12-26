@@ -29,7 +29,7 @@ pg(3,f'''<div class="a" style="left:80px;right:80px;top:105px;text-align:center;
 # 4
 P=lambda t:f'<span class="pill" style="background:#fff;font-size:25px;font-weight:700;padding:9px 22px;margin:5px;display:inline-block;box-shadow:0 8px 18px rgba(66,30,40,.12)">{t}</span>'
 pg(4,f'''<div class="a" style="left:0;right:0;top:95px;text-align:center;font-size:32px">A Canela já tem</div>
-<div class="a R" style="left:0;right:0;top:136px;text-align:center;font-size:84px;line-height:1">7 semanas.</div>
+<div class="a R" style="left:0;right:0;top:136px;text-align:center;font-size:84px;line-height:1">6 semanas.</div>
 <div class="a" style="left:150px;right:150px;top:232px;text-align:center;line-height:1.2">{P("tristeza que não passa")}{P("culpa")}{P("ansiedade intensa")}{P("falta de prazer")}</div>
 <div class="a C" style="left:0;right:0;top:372px;text-align:center;font-size:56px;color:{AMEIXA}">merecem avaliação.</div>''')
 # 5

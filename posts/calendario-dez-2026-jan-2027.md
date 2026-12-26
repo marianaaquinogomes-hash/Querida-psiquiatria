@@ -19,9 +19,9 @@ Padrão: 17h30, exceto onde indicado. Agência fica com terça e quinta; os carr
 | 11/01 | Seg | 17h30 | Férias precisam de algum chão | próprio |
 | 12/01 | Ter | 17h30 | Comparações entre irmãos | agência |
 | 14/01 | Qui | 17h30 | Sono e humor nas férias | agência |
+| 15/01 | Sex | 17h30 | Janeiro Branco com a Canela | próprio |
 | 18/01 | Seg | 17h30 | livre | |
 | 20/01 | Qua | 17h30 | Dormir mal não fica só na noite | próprio |
-| 22/01 | Sex | 17h30 | Janeiro Branco com a Canela | próprio |
 | 26/01 | Ter | 17h30 | A volta às aulas começa antes do primeiro dia | próprio |
 
 ## Teste de horário

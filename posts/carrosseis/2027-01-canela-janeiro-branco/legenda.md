@@ -1,10 +1,10 @@
-# Carrossel: Janeiro Branco com a Canela (7 slides) · sexta, 22/01/2027
+# Carrossel: Janeiro Branco com a Canela (7 slides) · sexta, 15/01/2027
 
 ## Sequência
 1. Capa: JANEIRO BRANCO 🤍 / "Chorando por quê, com um bebê lindo desses?"
 2. Todo mundo pergunta da Canela. Quase ninguém pergunta da mãe.
 3. Nos primeiros dias, chorar fácil é comum. O baby blues costuma passar em cerca de duas semanas.
-4. A Canela já tem 7 semanas. Tristeza que não passa, culpa, ansiedade intensa ou falta de prazer merecem avaliação.
+4. A Canela já tem 6 semanas. Tristeza que não passa, culpa, ansiedade intensa ou falta de prazer merecem avaliação.
 5. "Isso é frescura. No meu tempo a gente dava conta." Depressão pós-parto não é falta de amor nem de força. Tem tratamento.
 6. Hoje, pergunte: "E você, como está?" / manda para uma mãe
 7. Fechamento (cartão creme): Cuidar da mãe / também é cuidar do bebê / recorte da mãe com a Canela em arco + foto recortada da Dra. / CVV 188 e SAMU 192 / assinatura com CRM.
