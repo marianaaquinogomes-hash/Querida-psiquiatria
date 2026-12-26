@@ -38,8 +38,14 @@ pg(6,f'''<div class="a" style="left:0;right:0;top:105px;text-align:center"><span
 <div class="a stk" style="left:30px;right:30px;top:185px;text-align:center;font-size:92px;line-height:1.02">menos palpite,<br>mais marmita.</div>
 <div class="a" style="left:0;right:0;top:395px;text-align:center"><span class="pill" style="background:#fff;font-size:28px;font-weight:700;box-shadow:0 10px 22px rgba(66,30,40,.14)">📲 manda para quem vai visitar um bebê</span></div>''')
 # 7 fechamento
-pg(7,f'''<div class="a R" style="left:0;right:0;top:120px;text-align:center;font-size:84px;line-height:1">Visita boa</div>
-<div class="a C" style="left:0;right:0;top:210px;text-align:center;font-size:62px;color:{AMEIXA}">chega para cuidar de quem cuida</div>
-<div class="a" style="left:330px;top:325px;width:420px"><img src="arco.png" style="width:420px"></div>
-<div class="a" style="left:0;right:0;top:900px;text-align:center"><span style="display:inline-block;background:{AMEIXA};color:#fff;font-size:38px;line-height:1.3;padding:26px 50px;border-radius:34px">Qual palpite você mais ouviu<br>quando o bebê chegou?</span></div>
-<div class="a" style="left:0;right:0;top:1150px;display:flex;justify-content:center;align-items:center;gap:26px"><img src="simbolo-logo.png" style="height:70px;opacity:.8"><div style="font-size:26px;line-height:1.35"><b>Dra. Mariana Aquino</b><br>Psiquiatria Infantil<br>CRM 52-1253247</div></div>''',bg='#EDDCDC',foot=False)
+pg(7,f'''<div class="a R" style="left:0;right:0;top:110px;text-align:center;font-size:84px;line-height:1">Visita boa</div>
+<div class="a C" style="left:0;right:0;top:200px;text-align:center;font-size:62px;color:{AMEIXA}">chega para cuidar de quem cuida</div>
+<img class="a" src="sp1.png" style="left:-40px;top:250px;width:230px">
+<img class="a" src="sp2.png" style="left:470px;top:330px;width:150px">
+<img class="a" src="sp1.png" style="left:820px;top:300px;width:220px"><img class="a" src="sp2.png" style="left:640px;top:520px;width:130px">
+<div class="a" style="left:120px;top:360px;width:370px;transform:rotate(-3deg)"><img src="arco.png" style="width:370px"></div>
+<div class="a" style="left:560px;top:450px;font-size:58px;color:{AMEIXA}">♥</div>
+<div class="a" style="left:70px;top:840px;font-size:44px;color:{ROSE}">♥</div>
+<img class="a" src="dra.png" style="right:0;bottom:0;width:560px">
+<div class="a" style="left:60px;top:900px;width:470px;background:{AMEIXA};color:#fff;font-size:34px;line-height:1.3;padding:26px 34px;border-radius:30px;box-sizing:border-box;box-shadow:0 12px 26px rgba(66,30,40,.2)">Qual palpite você mais ouviu quando o bebê chegou?</div>
+<div class="a" style="left:70px;top:1150px;display:flex;align-items:center;gap:22px"><img src="simbolo-logo.png" style="height:66px;opacity:.85"><div style="font-size:25px;line-height:1.35"><b>Dra. Mariana Aquino</b><br>Psiquiatria Infantil<br>CRM 52-1253247</div></div>''',bg='#F9C5CF',foot=False)
