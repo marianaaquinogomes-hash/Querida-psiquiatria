@@ -7,6 +7,7 @@ body{{margin:0}} .s{{width:1080px;height:1350px;position:relative;overflow:hidde
 .foot{{position:absolute;top:42px;left:0;right:0;text-align:center;font-size:19px;letter-spacing:2px;color:{VINHO};opacity:.8}} .foot b{{font-weight:700}}
 .stk{{font-family:'Roca Two';color:{PESS};-webkit-text-stroke:14px {VINHO};paint-order:stroke fill;letter-spacing:1px}}
 .bub{{background:#fff;border:4px solid {VINHO};border-radius:46px;padding:26px 40px;font-size:40px;line-height:1.22;box-shadow:0 14px 30px rgba(66,30,40,.15)}}
+.tl{{position:absolute;bottom:-22px;width:38px;height:38px;background:#fff;border-right:4px solid {VINHO};border-bottom:4px solid {VINHO};transform:rotate(45deg);border-bottom-right-radius:6px}}
 .pill{{display:inline-block;border-radius:999px;padding:14px 34px}}
 .tex{{position:absolute;inset:0;pointer-events:none;opacity:.06;background:radial-gradient(circle at 1px 1px,#421E28 1px,transparent 1.4px) 0 0/6px 6px;mix-blend-mode:multiply}}
 '''
@@ -16,8 +17,7 @@ def pg(n,inner,bg=None,foot=True):
     open(S+f's{n}.html','w').write(f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="s">{b}<div class="tex"></div>{FOOT if foot else ""}{inner}</div></body></html>')
 # 1 capa
 pg(1,f'''<div class="a stk" style="left:30px;right:30px;top:130px;text-align:center;font-size:104px;line-height:1.02">Vai ficar<br>mal-acostumada</div>
-<div class="a bub" style="left:330px;top:380px;width:640px;font-size:33px;text-align:center;padding:20px 30px">"Larga essa menina no berço,<br><b>senão ela vicia em colo!</b>"</div>
-<div class="a" style="left:560px;top:485px;width:0;height:0;border-left:26px solid transparent;border-right:26px solid transparent;border-top:42px solid {VINHO};transform:rotate(8deg)"></div>''')
+<div class="a bub" style="left:330px;top:380px;width:640px;font-size:33px;text-align:center;padding:20px 30px">"Larga essa menina no berço,<br><b>senão ela vicia em colo!</b>"<i class="tl" style="left:230px"></i></div>''')
 # 2
 pg(2,f'''<div class="a" style="left:0;right:0;top:105px;text-align:center;font-size:34px">A Canela tem</div>
 <div class="a R" style="left:0;right:0;top:150px;text-align:center;font-size:96px;line-height:1">5 semanas.</div>
