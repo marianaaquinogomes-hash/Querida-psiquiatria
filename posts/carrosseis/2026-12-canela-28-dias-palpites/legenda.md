@@ -7,7 +7,7 @@
 4. "Deixa eu dar um beijinho, eu nem tô gripada." / Beijo em recém-nascido pode transmitir infecções, mesmo de quem não tem sintomas.
 5. "Dorme quando o bebê dorme!" / E a louça, a roupa e o banho? Quem quer ajudar pega a louça.
 6. Para 2027: menos palpite, mais marmita. / Manda para quem vai visitar um bebê.
-7. Fechamento (fundo no rosa das fotos, título em destaque num cartão creme, duas estrelas brancas): Visita boa chega para cuidar de quem cuida / Canela no arco + foto recortada da Dra. (foto-9) / Qual palpite você mais ouviu quando o bebê chegou? / assinatura com CRM.
+7. Fechamento (fundo no rosa das fotos, título em destaque num cartão creme, duas estrelas brancas): Visita boa chega para cuidar de quem cuida / recorte da mãe com a Canela (palpite-louca.png) em arco + foto recortada da Dra. (foto-9) / Qual palpite você mais ouviu quando o bebê chegou? / assinatura com CRM.
 
 ## [REVISAR] afirmações médicas
 - Slide 4: beijo em recém-nascido pode transmitir infecções mesmo de pessoas sem sintomas.

@@ -7,7 +7,7 @@
 4. "Deixa chorar que aprende." Nessa fase, ela se acalma com a ajuda de um adulto.
 5. "Então não posso largar nunca?" Pode. Colo não é prova de resistência: reveze e descanse.
 6. Ninguém chega aos 30 anos pedindo colo para dormir. Ou chega? 😅 / marca quem não larga o bebê
-7. Fechamento (cartão creme): Colo é cuidado / e quem cuida também precisa de colo / Canela no colo (abraco.png) em arco + foto recortada da Dra. / Qual palpite sobre colo você mais ouviu? / assinatura com CRM.
+7. Fechamento (cartão creme): Colo é cuidado / e quem cuida também precisa de colo / recorte da mãe com a Canela (colo-mae-abraco.png) em arco + foto recortada da Dra. / Qual palpite sobre colo você mais ouviu? / assinatura com CRM.
 
 ## [REVISAR] afirmações médicas
 - Slide 3: bebê de 5 semanas não faz chantagem; chora por necessidade.

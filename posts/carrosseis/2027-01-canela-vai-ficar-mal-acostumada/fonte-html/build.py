@@ -47,7 +47,7 @@ pg(7,f'''<div class="a" style="left:70px;right:70px;top:80px;height:300px;backgr
 <img class="a" src="sw2.png" style="left:30px;top:800px;width:110px">
 <div class="a" style="left:120px;top:440px;width:340px;height:440px;transform:rotate(-3deg)">
  <div style="position:absolute;left:18px;top:18px;width:340px;height:440px;border-radius:170px 170px 26px 26px;background:{VINHO}"></div>
- <div style="position:absolute;inset:0;border-radius:170px 170px 26px 26px;border:12px solid #fff;overflow:hidden;background:url(abraco.png) center 30%/cover;box-sizing:border-box"></div></div>
+ <div style="position:absolute;inset:0;border-radius:170px 170px 26px 26px;border:12px solid #fff;overflow:hidden;background:url(canela-crop.jpg) center/cover;box-sizing:border-box"></div></div>
 <img class="a" src="dra.png" style="right:0;bottom:0;width:560px">
 <div class="a" style="left:60px;top:930px;width:470px;background:{AMEIXA};color:#fff;font-size:34px;line-height:1.3;padding:26px 34px;border-radius:30px;box-sizing:border-box;box-shadow:0 12px 26px rgba(66,30,40,.2)">Qual palpite sobre colo você mais ouviu?</div>
 <div class="a" style="left:70px;top:1165px;display:flex;align-items:center;gap:22px"><img src="simbolo-logo.png" style="height:66px;opacity:.85"><div style="font-size:25px;line-height:1.35"><b>Dra. Mariana Aquino</b><br>Psiquiatria Infantil<br>CRM 52-1253247</div></div>''',bg='#F9C5CF',foot=False)
