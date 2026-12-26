@@ -33,3 +33,9 @@ Registre em `posts/referencias/memes-usados.md` onde cada foto for usada, para v
 | colo-pai-choro.png | Pai acalmando a Canela chorando |
 | colo-pais-sofa.png | Mãe e pai segurando a Canela juntos no sofá |
 | colo-pai-adulto-no-colo-da-avo.png | Pai adulto deitado no colo da avó; mãe com a Canela na poltrona |
+| jb-mae-chorando-visitas.png | Mãe com lágrima, Canela no colo, visitas olhando por trás do sofá |
+| jb-familia-celular-mae-sozinha.png | Família fotografando a Canela com celulares; mãe sozinha ao fundo |
+| jb-pai-segurando-mao.png | Pai segurando a mão da mãe chorosa, Canela no colo |
+| jb-mae-janela-chuva.png | Mãe triste olhando a chuva; pai com a Canela ao fundo |
+| jb-mae-conversa-medica.png | Mãe conversando com a médica (jaleco); pai com a Canela ao fundo |
+| jb-mae-avo-maos-dadas.png | Mãe e avó de mãos dadas; pai com a Canela ao fundo |
