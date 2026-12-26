@@ -239,3 +239,14 @@ Sem fotos do acervo: capa é ilustração (celular + caderno). Nenhum meme usado
 |---|---|
 | Canela de gorrinho vermelho e carinha assustada no colo, ceia ao fundo | capa |
 | pais protegendo a Canela (pai com a mão levantada) | slide 5 e recorte redondo do rostinho no slide 7 |
+
+## 28 dias de vida: palpites das visitas (dez/2026) — imagens enviadas pela Dra.
+| Imagem | Onde |
+|---|---|
+| palpite-visitas-sofa.png (mãe com a Canela, visitas ao fundo) | capa |
+| palpite-cara-do-pai.png | slide 2 |
+| palpite-balanca.png | slide 3 |
+| palpite-beijinho.png | slide 4 |
+| palpite-louca.png | slide 5 |
+| palpite-marmita.png | slide 6 |
+| canela-arco.png (Canela com paninho, em arco) | fechamento, slide 7 |
